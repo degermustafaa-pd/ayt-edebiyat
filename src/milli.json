@@ -1,0 +1,137 @@
+{
+ "id": "milli",
+ "intro": "1911'de Genç Kalemler ve Yeni Lisan makalesiyle başlar. Sade dil, hece, millî konular, Türkçülük öne çıkar.",
+ "tree": [
+  {
+   "title": "Genel özellikler",
+   "html": "<ul><li>Başlangıcı: <b>1911</b>'de Selanik'te yayımlanan <b>Genç Kalemler</b> dergisi ve <b>“Yeni Lisan”</b> makalesi (Ömer Seyfettin, Ali Canip, Ziya Gökalp).</li><li>Bu dönem 1911-1923 arası; Türkçülük ve millî bilinç ön plandadır.</li><li><b>Yeni Lisan</b> ilkeleri: İstanbul Türkçesi esas, Arapça-Farsça tamlama ve çokluk ekleri kalksın, halkın konuştuğu dil yazı dili olsun, yabancı kelimeler Türkçe ses yapısına uysun.</li><li>Konular: millî tarih, Anadolu, halk, köy, savaşlar (Balkan, I. Dünya, Kurtuluş), gelenekler.</li><li>Hece ölçüsü yaygınlaştı; halk edebiyatı ve Dede Korkut gibi kaynaklara dönüş.</li><li>Ziya Gökalp <b>Türkçülüğün</b> fikir babası; Türk Ocakları, Türk Yurdu, Halka Doğru, Yeni Mecmua gibi yayınlar.</li><li>Bu dönemde Millî Edebiyat zevk ve anlayışı dışında kalan sanatçılar da vardır: Mehmet Akif (İslamcılık), Yahya Kemal (Yeni Lisan'a katılmadı), Ahmet Haşim, Abdülhak Şinasi Hisar.</li></ul>"
+  },
+  {
+   "title": "Türlere göre",
+   "children": [
+    {
+     "title": "Şiir",
+     "html": "<ul><li>Hece ölçüsü hâkim; sade dil; halk şiiri nazım biçimleri (koşma, mani) kullanıldı.</li><li><b>Mehmet Emin Yurdakul</b> heceyi ilk kullananlardan: <b>“Cenge Giderken”</b> (1897) hece ile yazılmış millî şiirin ilk örneği.</li><li><b>Beş Hececiler</b> (Faruk Nafiz, Halit Fahri, Enis Behiç, Yusuf Ziya, Orhan Seyfi) heceyi şiir dili olarak yerleştirdi.</li><li>Memleket edebiyatı: Anadolu'yu, köyü işleyen şiirler (Faruk Nafiz <b>Han Duvarları</b>).</li><li>İslamcılık (Akif), Türkçülük (Gökalp, M. Emin), Batıcılık düşünce akımları şiire yansıdı.</li></ul>"
+    },
+    {
+     "title": "Hikâye",
+     "html": "<ul><li>Olay hikâyesi; Maupassant tarzı.</li><li>Konu: Anadolu, savaş, toplumsal sorunlar; mekân İstanbul dışına taşındı.</li><li><b>Ömer Seyfettin</b> millî hikâyeciliğin öncüsü; <b>Refik Halit</b> Anadolu'yu gerçekçi işleyen ilk hikâyeciler arasında (<i>Memleket Hikâyeleri</i>).</li><li>Halk dilinin ve ağız özelliklerinin kullanımı.</li></ul>"
+    },
+    {
+     "title": "Roman",
+     "html": "<ul><li>Gerçekçi; Anadolu, Kurtuluş Savaşı, yanlış Batılılaşma, aydın-halk çatışması.</li><li>İlk Kurtuluş Savaşı romanı: Halide Edip <b>Ateşten Gömlek</b>.</li><li>Yakup Kadri, Reşat Nuri, Halide Edip, Refik Halit, Aka Gündüz bu dönemde eser verdi.</li></ul>"
+    },
+    {
+     "title": "Tiyatro",
+     "html": "<ul><li><b>Darülbedayi</b> (1914, İstanbul Şehir Tiyatroları'nın temeli) kuruldu.</li><li>Bu kurumda sahnelenen ilk oyun: Hüseyin Suat Yalçın'ın uyarlaması <b>Çürük Temel</b>; ilk yerli oyun: Halit Fahri Ozansoy'un <b>Baykuş</b>'u.</li><li><b>Musahipzade Celal</b>: Osmanlı tarihinden mizahi komediler (İstanbul Efendisi, Aynaroz Kadısı).</li><li><b>İbnürrefik Ahmet Nuri</b>: Ceza Kanunu, Hepsi Birden; Halit Fahri (Baykuş), Yusuf Ziya (Binnaz), Faruk Nafiz (Canavar) manzum oyunlar yazdı.</li></ul>"
+    }
+   ]
+  },
+  {
+   "title": "Sanatçılar",
+   "children": [
+    {
+     "title": "Şiir",
+     "children": [
+      {
+       "title": "Mehmet Emin Yurdakul",
+       "html": "<p class=\"life\">1869-1944</p><ul><li><b>“Millî şair”</b>; hece ve sade dille millî şiirin öncüsü.</li><li><b>“Cenge Giderken”</b> şiiri (1897, “Ben bir Türk'üm dinim cinsim uludur”) hece ile yazılmış.</li><li>Didaktik, coşkulu; sanat değeri zayıf, fikir ön planda.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Türkçe Şiirler</b></li><li>Türk Sazı, Ey Türk Uyan, Tan Sesleri, Ordunun Destanı, Dicle Önünde, Turan'a Doğru, Zafer Yolunda, Mustafa Kemal</li></ul>",
+       "author": true
+      },
+      {
+       "title": "Ziya Gökalp",
+       "html": "<p class=\"life\">1876-1924</p><ul><li><b>Türkçülüğün</b> fikir babası, sosyolog; “Türkleşmek, İslamlaşmak, Muasırlaşmak”.</li><li>Şiirlerini fikirlerini yaymak için yazdı; hece, sade dil, halk şiiri biçimleri.</li><li>Dede Korkut, Oğuz destanları gibi kaynaklardan yararlandı; çocuklar için masal ve şiirler.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Şiir: <b>Kızıl Elma</b>, <b>Yeni Hayat</b>, <b>Altın Işık</b> (manzum masallar), Ziya Gökalp Külliyatı</li><li>Fikir: <b>Türkçülüğün Esasları</b>, Türkleşmek İslamlaşmak Muasırlaşmak, Türk Medeniyeti Tarihi</li></ul>",
+       "author": true
+      },
+      {
+       "title": "Mehmet Akif Ersoy",
+       "html": "<p class=\"life\">1873-1936</p><ul><li><b>İstiklal Marşı</b> şairi (1921, TBMM tarafından kabul edildi).</li><li><b>İslamcılık</b> düşüncesi; toplumcu, didaktik, gerçekçi.</li><li>Aruzu konuşma diline en başarılı yaklaştıran şair; <b>manzum hikâye</b> türünün ustası; şiire sokak dilini taşıdı.</li><li>Divan şiirinin sanat tekniklerini değil, sade Türkçeyi kullandı; mesnevi nazım biçimine yakın.</li><li>“Sanat toplum içindir.” Çanakkale Şehitlerine, Seyfi Baba, Küfe gibi şiirleri ünlüdür.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Safahat</b> (7 kitap: Safahat, Süleymaniye Kürsüsünde, Hakkın Sesleri, Fatih Kürsüsünde, Hatıralar, Asım, Gölgeler)</li><li><b>Asım</b> (Safahat'ın 6. kitabı; nesil çatışması)</li></ul>",
+       "author": true
+      },
+      {
+       "title": "Yahya Kemal Beyatlı",
+       "html": "<p class=\"life\">1884-1958</p><ul><li><b>Yeni Lisan</b>'a katılmadı; aruzu en başarılı kullanan son büyük şair, ancak dili konuşulan İstanbul Türkçesine dayalı.</li><li><b>“Mazi kökü üzerinde gelişen bir şiir”</b> (yeni klasisizm); şiirde biçim mükemmelliği, <b>Parnasizm</b> ve <b>klasisizm</b> etkisi.</li><li>İstanbul ve Osmanlı tarihi, ölüm, aşk, deniz; Malazgirt'ten başlayan tarih anlayışı.</li><li>Şiirlerini kitaplaştırmadı; ölümünden sonra yayımlandı. <b>“Eski Şiirin Rüzgârıyla”</b> divan tarzı şiirleri vardır.</li><li>Ünlü şiirleri: Sessiz Gemi, Açık Deniz, Süleymaniye'de Bayram Sabahı, Rindlerin Ölümü, Akıncılar, Mohaç Türküsü.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Kendi Gök Kubbemiz</b></li><li><b>Eski Şiirin Rüzgârıyla</b></li><li>Rubailer ve Hayyam'ı Türkçe Söyleyiş</li><li>Düzyazı: <b>Aziz İstanbul</b>, Eğil Dağlar, Siyasi Hikâyeler, Edebiyata Dair, Çocukluğum Gençliğim Siyasi ve Edebi Hatıralarım</li></ul>",
+       "author": true
+      },
+      {
+       "title": "Beş Hececiler",
+       "html": "<ul><li>Hece ölçüsünü Türk şiirinde yerleştiren beş şair: <b>Faruk Nafiz Çamlıbel, Halit Fahri Ozansoy, Enis Behiç Koryürek, Yusuf Ziya Ortaç, Orhan Seyfi Orhon</b>.</li><li>Aruzdan heceye geçişi temsil ederler; sade dil; Anadolu, memleket, aşk.</li><li>Topluluk bir süre sonra dağıldı; Faruk Nafiz <b>Sanat</b> şiiriyle bu anlayışı ilan etti.</li></ul>",
+       "children": [
+        {
+         "title": "Faruk Nafiz Çamlıbel",
+         "html": "<p class=\"life\">1898-1973</p><ul><li>Beş Hececilerin en önemlisi; <b>memleket edebiyatı</b>nın öncüsü.</li><li><b>“Sanat”</b> şiiri (Ey şair, bu duygular hayalin içinde gizli…) memleket edebiyatının bildirisi sayılır.</li><li><b>Han Duvarları</b>: Anadolu yolculuğu, gurbet.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Şiir: <b>Han Duvarları</b> (şiir), <b>Çoban Çeşmesi</b>, Dinle Neyden, Şarkın Sultanları, Gönülden Gönüle, Suda Halkalar, <b>Zindan Duvarları</b>, Akarsu</li><li>Tiyatro: <b>Akın</b>, Canavar, Özyurt, Kahraman (manzum), Yayla Kartalı (mensur)</li></ul>",
+         "author": true
+        },
+        {
+         "title": "Halit Fahri Ozansoy",
+         "html": "<p class=\"life\">1891-1971</p><ul><li>Önce Fecriati, sonra Beş Hececiler.</li><li>Tiyatro ve anı türünde de eser verdi.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Şiir: Rüya Yolları, Cenk Duyguları, Bulutlara Ninni, Paravan Arkasında</li><li>Tiyatro: <b>Baykuş</b> (Darülbedayi'de sahnelenen ilk yerli oyun), İlk Şair, Sönen Kandiller, Hayalet, Bir Dolaptır Dönüyor</li></ul>",
+         "author": true
+        },
+        {
+         "title": "Enis Behiç Koryürek",
+         "html": "<p class=\"life\">1891-1949</p><ul><li>Denizcilik, akıncılık, tarih ve tasavvuf konuları.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Miras, Güneşin Ölümü</li></ul>",
+         "author": true
+        },
+        {
+         "title": "Yusuf Ziya Ortaç",
+         "html": "<p class=\"life\">1895-1967</p><ul><li>Mizah dergisi <b>Akbaba</b>'yı çıkardı; sade dil ve hece.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Şiir: Akından Akına, Cen Kuşları, Yanardağ, Bir Selvi Gölgesi</li><li>Tiyatro: <b>Binnaz</b> (manzum), Nikâhta Keramet</li><li>Roman: Üç Katlı Ev, Göç</li></ul>",
+         "author": true
+        },
+        {
+         "title": "Orhan Seyfi Orhon",
+         "html": "<p class=\"life\">1890-1972</p><ul><li>Lirik aşk şiirleri; mizah dergisi Akbaba'yı Yusuf Ziya ile çıkardı.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Fırtına ve Kar, Peri Kızı ile Çoban Hikâyesi, Gönülden Sesler, O Beyaz Bir Kuştu</li></ul>",
+         "author": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Hikâye, roman, tiyatro",
+     "children": [
+      {
+       "title": "Ömer Seyfettin",
+       "html": "<p class=\"life\">1884-1920</p><ul><li><b>Millî hikâyeciliğin kurucusu</b>; Genç Kalemler'de <b>“Yeni Lisan”</b> makalesini yazdı.</li><li>Maupassant tarzı olay hikâyesi; sade, konuşma dili; sürprizli sonlar.</li><li>Konular: tarih (Osmanlı kahramanlıkları), çocukluk anıları, toplumsal eleştiri, Balkan Savaşı, yanlış Batılılaşma, kozmopolitlik.</li><li>Çocuklar ve gençler için en çok okunan hikâyeci.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Hikâye kitapları: Efruz Bey, Bahar ve Kelebekler, Harem, Gizli Mabet, Yüksek Ökçeler, Beyaz Lale, Bomba, Asilzadeler</li><li>Ünlü hikâyeleri: <b>Kaşağı</b>, <b>Forsa</b>, <b>Pembe İncili Kaftan</b>, <b>Diyet</b>, <b>Kesik Bıyık</b>, <b>Başını Vermeyen Şehit</b>, <b>And</b>, <b>Bomba</b>, <b>Yüksek Ökçeler</b>, <b>Falaka</b>, <b>Topuz</b>, <b>Primo Türk Çocuğu</b>, <b>Ferman</b>, <b>Teke Tek</b></li><li>Roman: <b>Ashab-ı Kehfimiz</b>, Efruz Bey</li></ul>",
+       "author": true
+      },
+      {
+       "title": "Refik Halit Karay",
+       "html": "<p class=\"life\">1888-1965</p><ul><li>Önce Fecriati'ye katıldı. Anadolu'yu gerçekçi işleyen ilk hikâyecilerden: <b>Memleket Hikâyeleri</b> (Sinop, Çorum, Bilecik sürgünleri).</li><li>“Kirpi” takma adıyla mizahi yazılar; usta üslup, canlı tasvir.</li><li>“150'likler” listesine girdi, sürgünde Suriye ve Hatay'ı anlatan <b>Gurbet Hikâyeleri</b>'ni yazdı.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Hikâye: <b>Memleket Hikâyeleri</b>, <b>Gurbet Hikâyeleri</b></li><li>Roman: <b>Yezidin Kızı</b>, <b>Çete</b>, <b>Sürgün</b>, Bugünün Saraylısı, İstanbul'un İç Yüzü, Nilgün, Yeraltında Dünya Var, Anahtar, Dişi Örümcek</li><li>Mizah: Kirpinin Dedikleri, Ay Peşinde, Guguklu Saat</li><li>Anı: Minelbab İlelmihrab, Bir Ömür Boyunca</li></ul>",
+       "author": true
+      },
+      {
+       "title": "Yakup Kadri Karaosmanoğlu",
+       "html": "<p class=\"life\">1889-1974</p><ul><li>Önce Fecriati; Millî Edebiyat ve Cumhuriyet dönemi romancısı.</li><li>Romanlarıyla <b>Tanzimat'tan Cumhuriyet'e Türk toplumunun panoraması</b>nı çizdi.</li><li>Kadro dergisinin kurucularından; gerçekçi, toplumcu.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Roman: <b>Kiralık Konak</b> (nesil çatışması), <b>Nur Baba</b> (Bektaşi tekkesi), <b>Hüküm Gecesi</b>, <b>Sodom ve Gomore</b> (işgal İstanbul'u), <b>Yaban</b> (Ahmet Celal, aydın-köylü çatışması), <b>Ankara</b>, <b>Bir Sürgün</b>, <b>Panorama</b>, Hep O Şarkı</li><li>Hikâye: Bir Serencam, Rahmet, Milli Savaş Hikâyeleri</li><li>Mensur şiir: <b>Erenlerin Bağından</b>, Okun Ucundan</li><li>Anı: Zoraki Diplomat, Anamın Kitabı, Vatan Yolunda, Politikada 45 Yıl, Gençlik ve Edebiyat Hatıraları</li><li>Biyografi: Atatürk</li></ul>",
+       "author": true
+      },
+      {
+       "title": "Halide Edip Adıvar",
+       "html": "<p class=\"life\">1884-1964</p><ul><li>Kurtuluş Savaşı'na katıldı (onbaşı, çavuş); Sultanahmet mitingindeki konuşmasıyla ünlü.</li><li>Romanlarında güçlü kadın kahramanlar, Kurtuluş Savaşı, mahalle kültürü.</li><li>İlk Kurtuluş Savaşı romanı: <b>Ateşten Gömlek</b>.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Roman: <b>Ateşten Gömlek</b>, <b>Vurun Kahpeye</b> (Aliye öğretmen), <b>Sinekli Bakkal</b> (Rabia), <b>Handan</b>, <b>Mev'ut Hüküm</b>, Raik'in Annesi, Yeni Turan, Seviye Talip, Kalp Ağrısı, Zeyno'nun Oğlu, Tatarcık, Döner Ayna, Akile Hanım Sokağı, Sonsuz Panayır</li><li>Hikâye: Harap Mabetler, Dağa Çıkan Kurt</li><li>Anı: <b>Mor Salkımlı Ev</b>, <b>Türk'ün Ateşle İmtihanı</b></li><li>Tiyatro: Kenan Çobanları, Maske ve Ruh</li></ul>",
+       "author": true
+      },
+      {
+       "title": "Reşat Nuri Güntekin",
+       "html": "<p class=\"life\">1889-1956</p><ul><li>Anadolu'yu, taşra hayatını gerçekçi işleyen romancı; müfettişlik yaptığı için Anadolu'yu iyi tanır.</li><li>Sade ve akıcı dil; mizah ve hiciv; idealist öğretmen tipi.</li><li>Romanlarının birçoğu filme alındı.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Roman: <b>Çalıkuşu</b> (Feride), <b>Yaprak Dökümü</b>, <b>Yeşil Gece</b>, <b>Acımak</b>, <b>Dudaktan Kalbe</b>, <b>Yaban Gülü</b>, Gizli El, Damga, Miskinler Tekkesi, Bir Kadın Düşmanı, Eski Hastalık, Değirmen, Kızılcık Dalları, Kavak Yelleri, Ateş Gecesi, Kan Davası</li><li>Tiyatro: <b>Hülleci</b>, Taş Parçası, Balıkesir Muhasebecisi, Bir Kadın Düşmanı, Eski Rüya, Tanrı Dağı Ziyafeti, Gazeteci Düşmanı</li><li>Gezi: <b>Anadolu Notları</b></li><li>Hikâye: Tanrı Misafiri, Leyla ile Mecnun, Olağan İşler, Sönmüş Yıldızlar</li></ul>",
+       "author": true
+      },
+      {
+       "title": "Aka Gündüz",
+       "html": "<p class=\"life\">1885-1958</p><ul><li>Hikâye, roman, tiyatro; Kurtuluş Savaşı ve Anadolu konuları; sade, abartılı-coşkulu üslup.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Roman: <b>Dikmen Yıldızı</b>, Odun Kökü, Yayla Kızı, Yaşamak Hakkı, Bir Şoförün Gizli Defteri</li><li>Tiyatro: Yarın Yine Gel, Mümin ve Kâfir, Bir Ölü Var</li><li>Hikâye: Bir Şoförün Gizli Defteri</li></ul>",
+       "author": true
+      },
+      {
+       "title": "Musahipzade Celal",
+       "html": "<p class=\"life\">1868-1959</p><ul><li>Osmanlı tarihinden konu alan <b>mizahi tiyatrolar</b>; geleneksel tiyatro (ortaoyunu) ögeleri.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>İstanbul Efendisi</b>, <b>Aynaroz Kadısı</b>, <b>Bir Kavuk Devrildi</b>, Mum Söndü, Kafes Arkasında, Lale Devri, Fermanlı Deli Hazretleri</li></ul>",
+       "author": true
+      },
+      {
+       "title": "İbnürrefik Ahmet Nuri Sekizinci",
+       "html": "<p class=\"life\">1874-1935</p><ul><li>Komedi ve vodvil yazarı; Darülbedayi'de çalıştı.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Ceza Kanunu, Hepsi Birden, Mirasyediler, Tamam Oldu</li></ul>",
+       "author": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

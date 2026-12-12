@@ -1,0 +1,452 @@
+{
+ "id": "cum-siir",
+ "intro": "Cumhuriyet şiiri topluluklara göre sorulur: Yedi Meşale, Garip, Hisar, Mavi, İkinci Yeni. Her topluluğun karşı çıktığı şey ve temsilcileri önemlidir.",
+ "tree": [
+  {
+   "title": "Genel özellikler",
+   "html": "<ul><li>1923'te Cumhuriyet'in ilanıyla başlar, günümüzde sürer.</li><li>İlk yıllarda (1940'a kadar) <b>memleket edebiyatı</b>; sonra bireysel yaklaşımlar ve farklı topluluklar etkili.</li><li>İlk yıllarda konu: Millî Mücadele, Anadolu, Atatürk, Türk tarihi. Sonra bireysel duygu ve sorunlar.</li><li>Dil sade, açık, anlaşılır. Önce hece ve dörtlük, sonra <b>serbest şiir</b>.</li><li>Realizm, varoluşçuluk, gerçeküstücülük (sürrealizm), modernizm, postmodernizm etkili.</li><li>Sıralama ezberi: <b>Saf şiir / Yedi Meşaleciler (1928)</b> → <b>Toplumcu şiir (1930'lar)</b> → <b>Garip (1941)</b> → <b>Hisarcılar (1950)</b> → <b>Maviciler (1952)</b> → <b>İkinci Yeni (1955 sonrası)</b> → <b>1960 sonrası toplumcu</b> → <b>1980 sonrası</b>.</li></ul>"
+  },
+  {
+   "title": "Saf (öz) şiir ve Yedi Meşaleciler",
+   "children": [
+    {
+     "title": "Saf şiir anlayışı",
+     "html": "<ul><li>Fransız şair <b>Paul Valéry</b> öncülüğünde; Türk edebiyatında ilk örnekler <b>Ahmet Haşim</b> ve <b>Yahya Kemal</b>.</li><li>“Şiir soylu bir sanattır.”, “Dil her şeyin üstündedir.”; sanat için sanat; sembolizm etkisi.</li><li>Biçim önemli, anlam geri planda; <b>müzikalite</b> ile hissettirir, sezdirir; öğretmez.</li><li>Temalar: aşk, yalnızlık, ölüm, çocukluk özlemi, rüya, masal, zaman.</li><li>Hece ve serbest ölçü.</li><li>Şairler: Yedi Meşaleciler, Ahmet Hamdi Tanpınar, Necip Fazıl, Asaf Halet Çelebi, Cahit Sıtkı, Ahmet Muhip Dıranas, Fazıl Hüsnü Dağlarca, Behçet Necatigil.</li></ul>"
+    },
+    {
+     "title": "Yedi Meşaleciler (1928)",
+     "html": "<ul><li>Cumhuriyet döneminin <b>bildiriyle ortaya çıkan ilk edebî topluluğu</b>.</li><li>Ortak kitapları <b>Yedi Meşale</b> (1928); dergileri <b>Meşale</b>.</li><li>Biri hikâyeci (Kenan Hulusi Koray), altısı şair: <b>Ziya Osman Saba, Yaşar Nabi Nayır, Cevdet Kudret Solok, Vasfi Mahir Kocatürk, Sabri Esat Siyavuşgil, Muammer Lütfi Bahşi</b>.</li><li>İlkeleri: <b>“samimilik, canlılık ve devamlı yenilik”</b>; sanat için sanat; sembolizm.</li><li><b>Beş Hececilere ve memleket edebiyatına karşı</b> çıktılar.</li><li>Şiire en sadık kalan: <b>Ziya Osman Saba</b> (Sebil ve Güvercinler, Geçen Zaman, Nefes Almak; hikâye: Mesut İnsanlar Fotoğrafhanesi).</li></ul>"
+    },
+    {
+     "title": "Ahmet Hamdi Tanpınar",
+     "html": "<p class=\"life\">1901-1962</p><ul><li>Sanat hayatına <b>Musul Akşamları</b> şiiriyle başladı.</li><li>Fransız sembolistleri, Ahmet Haşim ve Yahya Kemal'den etkilendi; Doğu-Batı sentezi.</li><li>Temalar: <b>zaman</b>, rüya, hayal, musiki, masal; aşk, ölüm.</li><li>Şiirlerini <b>hece</b> ile yazdı; ünlü şiirleri: <b>Bursa'da Zaman</b>, <b>Ne İçindeyim Zamanın</b>.</li><li>Roman, deneme ve edebiyat tarihinde de çok önemli (bkz. Cumhuriyet nesri).</li></ul><p class=\"wk\">Eserleri</p><ul><li>Şiir: <b>Şiirler</b> (tek şiir kitabı)</li><li>Roman: Huzur, Saatleri Ayarlama Enstitüsü, Sahnenin Dışındakiler, Mahur Beste, Aydaki Kadın</li><li>Deneme: Beş Şehir; Edebiyat tarihi: 19. Asır Türk Edebiyatı Tarihi</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Necip Fazıl Kısakürek",
+     "html": "<p class=\"life\">1905-1980</p><ul><li>Türk edebiyatının <b>mistik (gizemci)</b> şairi; sonra metafizik ve İslami şiire yöneldi (Abdülhakim Arvasi ile tanışma).</li><li>İlk şiirlerinde şehirdeki bireyin iç dünyası; <b>“Kaldırımlar Şairi”</b>.</li><li>Sanatı <b>“mutlak hakikati arama”</b> olarak tanımlar; poetikası <b>Çile</b>'nin sonundaki “Poetika” bölümünde.</li><li><b>Hece ölçüsü</b>; ölüm, korku, madde-ruh, Allah arayışı.</li><li>Ünlü şiirleri: Kaldırımlar, Sakarya Türküsü, Takvimdeki Deniz, Zindandan Mehmed'e Mektup, Beklenen, Çile.</li><li><b>Büyük Doğu</b> dergisini çıkardı; tiyatroları da önemli.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Şiir: <b>Örümcek Ağı</b>, <b>Kaldırımlar</b>, <b>Ben ve Ötesi</b>, <b>Sonsuzluk Kervanı</b>, <b>Çile</b></li><li>Tiyatro: <b>Bir Adam Yaratmak</b>, Tohum, Reis Bey, Para, Sabır Taşı, Ahşap Konak</li><li>Diğer: O ve Ben (anı), Babıâli</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Cahit Sıtkı Tarancı",
+     "html": "<p class=\"life\">1910-1956</p><ul><li><b>Otuz Beş Yaş</b> şiiriyle üne kavuştu.</li><li>Sembolizm etkisi; hece ve serbest ölçü; açık ve sade üslup; şiiri “kelimelerle güzel şekiller kurma sanatı” olarak gördü.</li><li>Temalar: <b>ölüm korkusu ve yaşama sevinci</b>, aşk, yalnızlık, çocukluk özlemi.</li><li>Ünlü şiirleri: Otuz Beş Yaş, Memleket İsterim, Abbas, Desem ki, Gün Eksilmesin Penceremden.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Şiir: <b>Ömrümde Sükût</b>, <b>Otuz Beş Yaş</b>, <b>Düşten Güzel</b>, <b>Sonrası</b></li><li>Mektup: Ziya'ya Mektuplar</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Ahmet Muhip Dıranas",
+     "html": "<p class=\"life\">1909-1980</p><ul><li><b>Serenad</b> ve <b>Fahriye Abla</b> şiirleriyle tanınır; Baudelaire ve sembolizm etkisi.</li><li>Anadolu, yurt güzellikleri, tarih ve doğa sevgisi.</li><li>Biçim, ölçü ve uyağa bağlı; hecenin 12'li, 13'lü kalıpları; <b>sone ve terzarima</b>.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Şiir: <b>Şiirler</b> (Ağrı, Olvido, Dağlara, Kar…)</li><li>Tiyatro: Gölgeler, O Böyle İstemezdi</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Asaf Halet Çelebi",
+     "html": "<p class=\"life\">1907-1958</p><ul><li><b>Sezgi şairi</b>; ilk şiirlerinde divan şiiri etkisi, sonra serbest şiir ve Batı teknikleri.</li><li>Masal havası; eski Doğu ve <b>Hint kültürü</b>; İslam tasavvufu ile Hint mistisizmini birleştirdi.</li><li>Gerçeküstücülüğe yakın; ses ve çağrışım.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Şiir: <b>He</b>, <b>Lâmelif</b>, <b>Om Mani Padme Hum</b></li><li>İnceleme: Mevlâna, Molla Cami, Eşrefoğlu Divanı, Gotama Buddha, Naima, Ömer Hayyam</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Fazıl Hüsnü Dağlarca",
+     "html": "<p class=\"life\">1914-2008</p><ul><li>Türk şiirinin en verimli şairlerinden; adını <b>Yavaşlayan Ölüm</b> şiiriyle duyurdu.</li><li>Önce hece, sonra serbest; sezgisel ve akılcı dönemler.</li><li>“<b>Türkçem benim ses bayrağım</b>”; sade, duru dil.</li><li>Asıl kişiliğini <b>Çocuk ve Allah</b>'ta buldu; ilk kitabı <b>Havaya Çizilen Dünya</b>.</li><li><b>Destan şairi</b>: Üç Şehitler Destanı, Çanakkale Destanı, Malazgirt Ulu Savaşı gibi yapma destanlar.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Havaya Çizilen Dünya</b>, <b>Çocuk ve Allah</b>, Çakırın Destanı, Toprak Ana, <b>Üç Şehitler Destanı</b>, Çanakkale Destanı, Yedi Memetler, Hiroşima, Asu, Sivaslı Karınca, Türk Olmak, Delice Böcek, Aç Yazı, İçimdeki Şiir Hayvanı</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Behçet Necatigil",
+     "html": "<p class=\"life\">1916-1979</p><ul><li><b>“Evler şairi”</b>; ev, aile, yakın çevre; orta sınıf insanının sıkıntıları.</li><li>Garip çizgisinde başladı; halk, divan ve Batı şiirinin özellikleriyle zenginleştirdi (Divançe).</li><li>Hece ve serbest; İkinci Yeni'ye yakın kapalı şiirleri de var.</li><li><b>Radyo oyunları</b> türünün öncüsü.</li><li>Kaynak eserleri: <b>Edebiyatımızda İsimler Sözlüğü</b>, <b>Edebiyatımızda Eserler Sözlüğü</b>.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Şiir: Kapalı Çarşı, Çevre, <b>Evler</b>, Eski Toprak, Arada, <b>Divançe</b>, İki Başına Yürümek, Yaz Dönemi, Zebra, Beyler</li><li>Radyo oyunu: Gece Aşevi, Yıldızlara Bakmak, Pencere</li></ul>",
+     "author": true
+    }
+   ]
+  },
+  {
+   "title": "Memleket edebiyatı (Millî Edebiyat zevkini sürdürenler)",
+   "children": [
+    {
+     "title": "Genel özellikler",
+     "html": "<ul><li>İlk örnekleri II. Meşrutiyet'ten sonra; kaynakları Ziya Gökalp ve Mehmet Emin Yurdakul.</li><li>Anadolu, memleket, geçmişin kahramanlıkları, Kurtuluş'un gururu; didaktik ve lirik.</li><li>Halk şiiri biçimleri, <b>hece ölçüsü</b>, mahallî söyleyişler, sade dil.</li><li>Bildirisi sayılan şiir: Faruk Nafiz <b>Sanat</b>. Benzer mesaj: Ahmet Kutsi Tecer <b>Orda Bir Köy Var Uzakta</b>.</li><li>Halit Fahri <b>Aruza Veda</b> şiiri: Beş Hececilerin aruzdan heceye geçiş şiiri.</li><li>En önemli grup: <b>Beş Hececiler</b> (bkz. Millî Edebiyat); en güçlü şairi Faruk Nafiz.</li></ul>"
+    },
+    {
+     "title": "Ahmet Kutsi Tecer",
+     "html": "<p class=\"life\">1901-1967</p><ul><li>Faruk Nafiz'in yolunda <b>köy havası</b> içinde memleket şiiri; türkü, destan, efsaneler.</li><li>Sade dil, az mecaz, daima hece.</li><li><b>Âşık Veysel</b>'i Sivas'ta düzenlediği <b>Âşıklar Bayramı</b> ile tüm Türkiye'ye tanıttı.</li><li>Ünlü şiirleri: <b>Orda Bir Köy Var Uzakta</b>, <b>Nerdesin</b>.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Şiir: Tüm Şiirleri (ölümünden sonra)</li><li>Tiyatro: <b>Köşebaşı</b>, Koçyiğit Köroğlu, Satılık Ev</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Kemalettin Kamu",
+     "html": "<p class=\"life\">1901-1948</p><ul><li><b>“Gurbet şairi”</b>: “Ben gurbette değilim, gurbet benim içimde.”</li><li>Bayburt'u işgal yüzünden terk etti; vatan ve gurbet şiirleri; hece, lirik-epik.</li><li>En tanınmış şiirleri: <b>Bingöl Çobanları</b>, <b>Gurbet</b>.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Gurbet, Gurbet Geceleri, Gurbette Renkler, Bingöl Çobanları</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Ömer Bedrettin Uşaklı",
+     "html": "<p class=\"life\">1904-1946</p><ul><li>Anadolu'yu <b>ressam duyarlılığıyla</b>, pastoral güzellikle anlattı (Artvin, Ardahan, Antakya).</li><li>Biçimde Beş Hececilere benzer, özde ayrılır; deniz, gurbet, tabiat.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Deniz Sarhoşları, Yayla Dumanı</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Halide Nusret Zorlutuna",
+     "html": "<p class=\"life\">1901-1984</p><ul><li>Önce aşk, sonra yurt güzellikleri, sonra mistik şiirler; heceyle ünlendi.</li><li>1983'te “ümmül muharrirat” (yazarların annesi) ilan edildi; <b>Git Bahar</b> şiiriyle tanınır.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Yayla Türküsü, Yurdumun Dört Bucağı, Ellerim Bomboş</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Zeki Ömer Defne",
+     "html": "<p class=\"life\">1903-1992</p><ul><li>Halk şiiri ile modern şiir arasında köprü; sade ve ince halk dili; lirizm.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Denizden Çalınmış Ülke (1971)</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Behçet Kemal Çağlar",
+     "html": "<p class=\"life\">1908-1969</p><ul><li>Tarih ve memleket şiirleri; <b>Onuncu Yıl Marşı</b>'nı (Faruk Nafiz ile) yazdı.</li><li><b>Ankaralı Âşık Ömer</b> mahlasıyla halk şiirleri; Çoban ve Ergenekon oyunları.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Erciyes'ten Kopan Çığ</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Arif Nihat Asya",
+     "html": "<p class=\"life\">1904-1975</p><ul><li><b>“Bayrak Şairi”</b> (Adana'nın kurtuluşu için yazdığı <b>Bayrak</b> şiiri).</li><li>Aruzla başladı, heceyle sürdürdü; <b>rubaileri</b> ünlü; serbest şiirleri de var.</li><li>Destani şiirler, mistik şiirler, yurt güzellemeleri.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Ayetler, Bir Bayrak Rüzgâr Bekliyor, Kökler ve Dallar, Emzikler, Dualar ve Âminler, Rubaiyyat-ı Ârif, Kıbrıs Rubaileri</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Orhan Şaik Gökyay",
+     "html": "<p class=\"life\">1902-1994</p><ul><li>Halk şiiri etkisinde ulusal, lirik-epik şiirler; en ünlüsü <b>Bu Vatan Kimin?</b></li><li>Dede Korkut üzerine çalışmalarıyla tanınır; şiirlerini kitaplaştırmadı.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Tüm Şiirleri (ölümünden sonra)</li><li>İnceleme: Dedem Korkudun Kitabı</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Mithat Cemal Kuntay",
+     "html": "<p class=\"life\">1885-1956</p><ul><li>Millî Edebiyat diline bağlı ama <b>aruz</b> kullandı; tarihî ve epik şiirler.</li><li>Akif ile <b>Acem Şahına</b>; kendi şiiri <b>Elhamra</b>.</li><li>Asıl şöhreti romanı <b>Üç İstanbul</b>.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Şiir: Türk'ün Şehnamesi</li><li>Roman: <b>Üç İstanbul</b></li></ul>",
+     "author": true
+    },
+    {
+     "title": "Necmettin Halil Onan",
+     "html": "<p class=\"life\">1902-1968</p><ul><li>Çanakkale Savaşı'nı anlatan <b>Bir Yolcuya</b> (“Dinle Yolcu”) şiiri hamaset edebiyatının güzide örneği.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Çakıl Taşları, Bir Yudum Daha</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Şükufe Nihal Başar",
+     "html": "<p class=\"life\">1896-1973</p><ul><li>Şiirde romantik, hikâye ve romanda realist; önce aruz sonra hece.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Yıldızlar ve Gölgeler, Hazan Rüzgârları, Sabah Kuşları, Şile Yolları</li></ul>",
+     "author": true
+    }
+   ]
+  },
+  {
+   "title": "Toplumcu şiir (1923-1960)",
+   "children": [
+    {
+     "title": "Genel özellikler",
+     "html": "<ul><li>Sovyet Rusya'daki <b>toplumcu gerçekçilik</b> 1930-1940 arasında yayıldı; Nâzım Hikmet'in etkisiyle 1940'lardan sonra şairler yetişti.</li><li>Marksizm ve sosyalizm; işçi, emekçi, köylü sınıfı; sanat toplumu değiştirme aracıdır.</li><li>Dergiler: <b>Aydınlık</b>, <b>Resimli Ay</b>.</li><li>Serbest şiir; ölçü, uyak, redif reddedildi; <b>söylev üslubu</b>; konuşma dili.</li><li>Bazıları <b>fütürizmden</b> (Marinetti; Rus temsilcisi Mayakovski) etkilendi.</li><li>Temalar: savaş karşıtlığı, barış, işçi hakları, yoksulluk; hayata iyimser bakış.</li><li>1940 öncesi: Nâzım Hikmet, Ercüment Behzat Lav, Hasan İzzettin Dinamo. 1940 sonrası: Attilâ İlhan, Rıfat Ilgaz, Ceyhun Atuf Kansu (ayrıca Enver Gökçe, A. Kadir, Arif Damar).</li></ul>"
+    },
+    {
+     "title": "Maviciler (1952-1956)",
+     "html": "<ul><li>Adını Ankara'da çıkan <b>Mavi</b> dergisinden alır.</li><li><b>Garip'e ve Orhan Veli'ye karşı</b>; şiir basit olamaz, zengin benzetmelerle derinlik olmalı.</li><li>Attilâ İlhan <b>“Sosyal Realizmin Münasebetleri yahut Başlangıç”</b> makalesiyle karşı çıkışı dile getirdi.</li><li>Dergi sonra toplumsal gerçekçiliğin (sosyal realizm) sözcüsü oldu.</li><li>Temsilciler: Attilâ İlhan, Orhan Duru, Ferit Edgü, Tahsin Yücel, Demir Özlü.</li></ul>"
+    },
+    {
+     "title": "Nâzım Hikmet Ran",
+     "html": "<p class=\"life\">1902-1963</p><ul><li>İlk şiirleri hece; sonra serbest şiir. <b>Toplumcu gerçekçi şiirin öncüsü</b>.</li><li><b>Fütürizm</b> (Mayakovski) etkisi; basamaklı dize düzeni.</li><li>İlk şiir kitabı <b>Güneşi İçenlerin Türküsü</b> (1928, Bakü); Türkiye'de basılan ilk kitabı <b>835 Satır</b> (1929).</li><li>Rubailer, Saat 21-22 Şiirleri'nde güçlü lirizm.</li><li><b>Kuvâyi Milliye</b> ve <b>Simavne Kadısı Oğlu Şeyh Bedreddin Destanı</b>'nda halk şiiri geleneğinden çağdaş biçimde yararlandı.</li><li><b>Memleketimden İnsan Manzaraları</b>: hikâye, destan, sinema, tiyatro tekniklerini birleştirir.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Şiir: Güneşi İçenlerin Türküsü, <b>835 Satır</b>, Jokond ile Si-Ya-U, Varan 3, 1+1=1, Sesini Kaybeden Şehir, Benerci Kendini Niçin Öldürdü, <b>Simavne Kadısı Oğlu Şeyh Bedreddin Destanı</b>, <b>Kuvâyi Milliye</b>, <b>Memleketimden İnsan Manzaraları</b>, Rubailer, Saat 21-22 Şiirleri</li><li>Tiyatro: Kafatası, Unutulan Adam, Ferhat ile Şirin, Bir Ölü Evi, Yusuf ile Menofis</li><li>Roman: Kan Konuşmaz, Yaşamak Güzel Şey Be Kardeşim</li><li>Çocuk: La Fontaine'den Masallar, Sevdalı Bulut</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Ercüment Behzat Lav",
+     "html": "<p class=\"life\">1903-1984</p><ul><li>Serbest ölçünün ilk uygulayıcılarından; dadaizm, fütürizm, kübizm, sürrealizm; ironi.</li></ul><p class=\"wk\">Eserleri</p><ul><li>S.O.S, Kaos, Açıl Kilidim Açıl, Mau Mau, Bir Anadolu Efsanesi: Üç Anadolu</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Hasan İzzettin Dinamo",
+     "html": "<p class=\"life\">1909-1989</p><ul><li>Önce Faruk Nafiz, sonra Nâzım Hikmet etkisi; hapishane, işsizlik, yoksulluk, özgürlük.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Şiir: Adsız Kitap, Deniz Feneri, Mapushanemden Şiirler, Gecekondumdan Şiirler, Sürgün Şiirleri</li><li>Roman: Kutsal İsyan, Kutsal Barış</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Attilâ İlhan",
+     "html": "<p class=\"life\">1925-2005</p><ul><li>Sosyal realizmin önemli ismi; Nâzım Hikmet etkisi; <b>Mavi hareketi</b>nin öncüsü.</li><li>Toplumcu kimliğin yanında bireyin duygu dünyası; çarpıcı benzetmeler, kendine özgü söz dizimi.</li><li><b>Cebbaroğlu Mehemmed</b> şiiriyle tanındı; toplumcu dönemin en önemli şiiri <b>Duvar</b>.</li><li>Konuşma dili, argo; büyük harf ve noktalama az; son dönemde halk ve divan şiirini modern yorumladı.</li><li>Ünlü şiirleri: Ben Sana Mecburum, Aysel Git Başımdan, Mahur Beste.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Şiir: <b>Duvar</b>, <b>Sisler Bulvarı</b>, <b>Yağmur Kaçağı</b>, <b>Ben Sana Mecburum</b>, Bela Çiçeği, Elde Var Hüzün, Kimi Sevsem Sensin, Tutuklunun Günlüğü</li><li>Roman: Sokaktaki Adam, Zenciler Birbirine Benzemez, Kurtlar Sofrası, Bıçağın Ucu, Sırtlan Payı, Yengecin Kıskacı, Dersaadet'te Sabah Ezanları</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Rıfat Ilgaz",
+     "html": "<p class=\"life\">1911-1993</p><ul><li>Önce bireysel, 1940'lardan itibaren toplumcu; Nâzım Hikmet etkisi.</li><li>Mizah ve yergi; şairanelikten uzak; toplumcu şiirlerini <b>Yarenlik</b>'te (1943) topladı.</li><li>Mizahi romanı <b>Hababam Sınıfı</b> ile çok tanınır.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Şiir: <b>Sınıf</b>, Yarenlik, Devam, Yaşadıkça, Karakılçık, Üsküdar'da Sabah Oldu, Soluk Soluğa</li><li>Roman: <b>Hababam Sınıfı</b>, Karartma Geceleri, Pijamalılar, Sarı Yazma, Halime Kaptan</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Ceyhun Atuf Kansu",
+     "html": "<p class=\"life\">1919-1978</p><ul><li>Önce hece ve halk şiiri etkisi, sonra toplumcu ve serbest.</li><li>Anadolu, millî duygular; yoksulluğu <b>çocuklar</b> üzerinden işledi; <b>Dünyanın Bütün Çiçekleri</b> şiiriyle tanınır.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Haziran Defteri, Bir Çocuk Bahçesinde, Bağbozumu Sofrası, Çocuklar Gemisi, Yanık Hava</li></ul>",
+     "author": true
+    }
+   ]
+  },
+  {
+   "title": "Garip (Birinci Yeni)",
+   "children": [
+    {
+     "title": "Genel özellikler",
+     "html": "<ul><li><b>1941</b>'de Orhan Veli Kanık, Melih Cevdet Anday ve Oktay Rifat ortak kitap <b>Garip</b>'i yayımladı; ön sözü Orhan Veli yazdı.</li><li>Kapak şeridi: <b>“Bu kitap sizi alışılmış şeylerden şüpheye davet edecektir.”</b></li><li>Ölçü ve uyağı reddettiler: <b>serbest şiir</b>; söz sanatlarına ve <b>şairaneliğe</b> karşı çıktılar.</li><li><b>Sıradan insan</b> ve günlük kaygıları; “nasır, çorap, cımbız, salata” gibi gündelik kelimeler.</li><li>Çoğunluğun anlayacağı şiir; şiirin müzik ve resimle bağını kopardılar; söyleyiş değil <b>anlam</b> önemli.</li><li>Bilinçaltı ile saf ve basit şiir: <b>sürrealizme</b> yakınlık; mizah, ironi, parodi; küçük insanın hikâyesi.</li><li>Politik şiirden uzak durdular. İkinci Yeni çıkınca <b>Birinci Yeni</b> diye anıldı.</li></ul>"
+    },
+    {
+     "title": "Orhan Veli Kanık",
+     "html": "<p class=\"life\">1914-1950</p><ul><li>Garip'in öncüsü ve ön sözünün yazarı; sonra halk şiiri ve deyişlerinden yararlandı (Destan Gibi).</li><li>Ünlü şiirleri: İstanbul'u Dinliyorum, Anlatamıyorum, Kitabe-i Seng-i Mezar (Süleyman Efendi), Bedava.</li><li>La Fontaine ve Batı klasiklerinden çeviriler; Yaprak dergisini çıkardı.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Şiir: <b>Garip</b>, <b>Vazgeçemediğim</b>, <b>Destan Gibi</b>, <b>Yenisi</b>, <b>Karşı</b></li><li>Öykü: Hoşgör Köftecisi</li><li>Çeviri: Hamlet, Venedik Taciri, Scapin'in Dolapları, Tartuffe, La Fontaine Masalları</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Melih Cevdet Anday",
+     "html": "<p class=\"life\">1915-2002</p><ul><li>Garip sonrasında toplumcu, sonra düşünsel ve mitolojik şiire (Kolları Bağlı Odysseus, Gılgamış) yöneldi.</li><li>Şiir, oyun, roman, deneme türlerinde eser verdi.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Şiir: <b>Rahatı Kaçan Ağaç</b>, Telgrafhane, Yan Yana, Kolları Bağlı Odysseus, Göçebe Denizin Üstünde, Teknenin Ölümü, Sözcükler, Ölümsüzlük Ardında Gılgamış</li><li>Oyun: İçerdekiler, Ölümsüzler, Mikado'nun Çöpleri</li><li>Roman: Aylaklar, Gizli Emir, Raziye, Isa'nın Güncesi</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Oktay Rifat Horozcu",
+     "html": "<p class=\"life\">1914-1988</p><ul><li>Garip'ten sonra halk şiirinden (Âşık Merdiveni, Karga ile Tilki), sonra İkinci Yeni'ye yakın imgeli şiire (Perçemli Sokak) geçti.</li><li>Tiyatro yazarı olarak da önemli.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Şiir: Yaşayıp Ölmek Aşk ve Avarelik Üstüne Şiirler, Güzelleme, Aşağı Yukarı, Karga ile Tilki, <b>Perçemli Sokak</b>, Âşık Merdiveni, Elleri Var Özgürlüğün, Çobanıl Şiirler</li><li>Oyun: <b>Çil Horoz</b>, Atlarla Filler, Birtakım İnsanlar, Kadınlar Arasında, Yağmur Sıkıntısı</li><li>Roman: Danişment, Bir Kadının Penceresinden, Bir Cigara İçimi</li></ul>",
+     "author": true
+    }
+   ]
+  },
+  {
+   "title": "Garip dışında yenilik arayanlar ve Hisarcılar",
+   "children": [
+    {
+     "title": "Garip dışında yenilik arayanlar",
+     "html": "<ul><li>1940-1960 arası, herhangi bir topluluğa bağlı olmadan bireysel şiir yazan şairler.</li><li>Hem geleneği hem yeniliği dengeleyen, lirik ve imgeli şiir.</li><li>Temsilciler: <b>Cahit Külebi</b>, Fazıl Hüsnü Dağlarca, Behçet Necatigil, <b>Bedri Rahmi Eyüboğlu</b>, Cahit Sıtkı Tarancı, Ahmet Muhip Dıranas, Ziya Osman Saba, Ümit Yaşar Oğuzcan, Necati Cumalı, Ahmed Arif.</li></ul>"
+    },
+    {
+     "title": "Cahit Külebi",
+     "html": "<p class=\"life\">1917-1997</p><ul><li>Anadolu'yu, köyü ve <b>Kurtuluş Savaşı</b>'nı lirik, sade bir dille işledi; halk şiiri ve türkü havası.</li><li>Ünlü şiirleri: Hikâye, Türkü, Yurdumu Özledim, Tokat Türküsü.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Adamın Biri</b>, <b>Rüzgâr</b>, <b>Atatürk Kurtuluş Savaşı'nda</b>, Yeşeren Otlar, Süt, Türk Mavisi</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Bedri Rahmi Eyüboğlu",
+     "html": "<p class=\"life\">1911-1975</p><ul><li>Ressam şair; halk şiiri, türkü ve motiflerle renkli, coşkulu şiirler.</li><li>Ünlü şiiri: <b>Karadut</b>; Garip'e yakın söyleyiş.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Yaradana Mektuplar, Tuz, Karadut, Dol Karabakır Dol, Canım Anadolu</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Ahmed Arif",
+     "html": "<p class=\"life\">1927-1991</p><ul><li>Toplumcu, lirik ve epik; Doğu Anadolu ağzı ve halk söyleyişi.</li><li>Tek kitabı <b>Hasretinden Prangalar Eskittim</b>.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Hasretinden Prangalar Eskittim</b></li></ul>",
+     "author": true
+    },
+    {
+     "title": "Hisarcılar (1950)",
+     "html": "<ul><li><b>Hisar</b> dergisi (1950) çevresinde toplandılar.</li><li>Millî ve manevi değerlere bağlı; geleneği ve <b>Türk şiirinin bütünlüğünü</b> savunurlar.</li><li>Garip'in aşırılıklarına ve toplumcu şiire karşı; ölçülü yenilik, hece ve serbest; sade dil.</li><li>Temsilciler: <b>Mehmet Çınarlı, Munis Faik Ozansoy, İlhan Geçer, Gültekin Samanoğlu, Yavuz Bülent Bakiler, Bahattin Karakoç, Nevzat Yalçın, Mustafa Necati Karaer, Coşkun Ertepınar</b>, Mehmet Kaplan (eleştiri), Mustafa Kutlu (hikâye).</li></ul>"
+    }
+   ]
+  },
+  {
+   "title": "İkinci Yeni",
+   "children": [
+    {
+     "title": "Genel özellikler",
+     "html": "<ul><li>Belirli ilkelerle kurulmuş bir topluluk değildir; 1950'lerin ortasında genç şairler <b>Pazar Postası</b>'nda yazdı.</li><li>Adını eleştirmen <b>Muzaffer Erdost</b> koydu (Garip'ten sonra ikinci yenilik).</li><li><b>Garip'e tepki</b>; dadaizm ve sürrealizm etkisi.</li><li>Dil iletişim değil estetik malzeme; konuşma diline sırt çevirdiler, söz dizimini bozdular, alışılmamış bağdaştırmalar, yeni sözcükler.</li><li><b>İmge</b> esaslı, kapalı, anlamsızlığa varan şiir; anlam değil söyleyiş önemli; konu ve olay şiirden atıldı.</li><li>Müzik ve resimden yararlandılar; halk şiirinden ve folklordan uzak; aydın kesime hitap.</li><li>Politik şiirden uzak; <b>yalnızlık, yabancılaşma, bunalım</b>.</li></ul>"
+    },
+    {
+     "title": "İlhan Berk",
+     "html": "<p class=\"life\">1918-2008</p><ul><li>Önce toplumcu, sonra İkinci Yeni'nin öncülerinden; dilde ve biçimde sürekli deneyci.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Şiir: Güneşi Yakanların Selamı, İstanbul, Günaydın Yeryüzü, Türkiye Şarkısı, Köroğlu, Galile Denizi, Çivi Yazısı, Otağ, <b>Mısırkalyoniğne</b>, Âşıkane, Şenlikname, Atlas, Deniz Eskisi, Galata, Pera</li><li>Düzyazı: El Yazılarına Vuruyor Güneş, Uzun Bir Adam</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Turgut Uyar",
+     "html": "<p class=\"life\">1927-1985</p><ul><li>Hece ile başladı; İkinci Yeni'nin en güçlü şairlerinden; bireyin bunalımı, şehir.</li><li>Ünlü şiiri: Göğe Bakma Durağı.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Şiir: <b>Arz-ı Hal</b>, Türkiyem, <b>Dünyanın En Güzel Arabistanı</b>, Tütünler Islak, Her Pazartesi, Divan, Toplandılar, Kayayı Delen İncir, Büyük Saat</li><li>Düzyazı: Bir Şiirden, Korkulu Ustalık</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Edip Cansever",
+     "html": "<p class=\"life\">1928-1986</p><ul><li>İkinci Yeni'nin öncülerinden; <b>tiyatro tekniklerini</b> şiire taşıdı (Nerde Antigone, Tragedyalar).</li><li>Uzun şiir; yabancılaşma, varoluş; ünlü kitap <b>Ben Ruhi Bey Nasılım</b>.</li></ul><p class=\"wk\">Eserleri</p><ul><li>İkindi Üstü, Dirlik Düzenlik, <b>Yerçekimli Karanfil</b>, Umutsuzlar Parkı, Petrol, Nerde Antigone, Tragedyalar, Çağrılmayan Yakup, Kirli Ağustos, <b>Ben Ruhi Bey Nasılım</b>, Bezik Oynayan Kadınlar, Oteller Kenti</li><li>Düzyazı: Şiiri Şiirle Ölçmek</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Cemal Süreya",
+     "html": "<p class=\"life\">1931-1990</p><ul><li>İkinci Yeni'nin kuramcılarından; aşk ve erotizm, ironi, sözcük oyunları.</li><li><b>Papirüs</b> dergisini çıkardı.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Şiir: <b>Üvercinka</b>, Göçebe, <b>Beni Öp Sonra Doğur Beni</b>, Sevda Sözleri, Güz Bitiği, Sıcak Nal</li><li>Düzyazı: Şapkam Dolu Çiçekle, Günübirlik, 99 Yüz</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Ece Ayhan",
+     "html": "<p class=\"life\">1931-2002</p><ul><li>İkinci Yeni'nin en kapalı şairi; tarihe “sivil” bakış, dışlanmış insanlar.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Şiir: Kınar Hanım'ın Denizleri, Bakışsız Bir Kedi Kara, Ortodoksluklar, Devlet ve Tabiat, Yort Savul, Zambaklı Padişah, Çanakkaleli Melâhat'a İki El Mektup</li><li>Düzyazı: Başıbozuk Günceler, Aynalı Denemeler</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Sezai Karakoç",
+     "html": "<p class=\"life\">1933-2021</p><ul><li>İkinci Yeni içinde değerlendirilir ama <b>İslami ve metafizik</b> duyarlılık taşır; <b>Diriliş</b> dergisi ve düşüncesi.</li><li>Ünlü şiirleri: <b>Monna Rosa</b>, Leyla ile Mecnun, Hızırla Kırk Saat.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Şiir: Körfez, <b>Şahdamar</b>, Sesler, <b>Hızırla Kırk Saat</b>, Taha'nın Kitabı, Gül Muştusu, Zamana Adanmış Sözler, Âyinler, Leyla ile Mecnun, Alınyazısı Saati, Monna Rosa</li><li>Düzyazı: Diriliş Neslinin Amentüsü, Edebiyat Yazıları</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Ülkü Tamer",
+     "html": "<p class=\"life\">1937-2018</p><ul><li>İkinci Yeni şairi; masalsı, mitolojik ögeler; sonra daha sade.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Şiir: Soğuk Otların Altında, Gök Onları Yanıltmaz, Ezra ile Gary, Virgülün Başından Geçenler, Sıragöller, Yanardağın Üstündeki Kuş</li><li>Öykü: Alleben Öyküleri</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Özdemir Asaf",
+     "html": "<p class=\"life\">1923-1981</p><ul><li>İkinci Yeni'ye yakın ama bağımsız; kısa, nükteli, düşündürücü şiirler; <b>Yuvarlak Masa</b> yayınevi.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Dünya Kaç Köşe, Yumuşaklık Yağmurları, Sen Sen Sen, Benlerin Sen'leri</li></ul>",
+     "author": true
+    }
+   ]
+  },
+  {
+   "title": "Dinî, geleneğe duyarlı ve metafizik modern şiir",
+   "children": [
+    {
+     "title": "Genel özellikler",
+     "html": "<ul><li>Divan ve tekke şiirinin tasavvufi geleneğinin modern devamı; Cumhuriyet döneminde öncüsü <b>Necip Fazıl</b>.</li><li>Kur'an, hadis, peygamber kıssaları, mistisizm kaynak.</li><li>Tasavvuf, ölüm, günah, kaygı, rahmet temaları; kapalı, içe dönük, imgeye yaslanan anlatım.</li><li>Geleneksel ve modern şiirin sentezi; genellikle serbest ölçü.</li><li>Temsilciler: Necip Fazıl, Sezai Karakoç, Asaf Halet Çelebi, İsmet Özel, Cahit Zarifoğlu, Erdem Bayazıt, Nuri Pakdil, Ebubekir Eroğlu.</li></ul>"
+    },
+    {
+     "title": "Cahit Zarifoğlu",
+     "html": "<p class=\"life\">1940-1987</p><ul><li>Mistik-metafizik şiir; çocuk edebiyatında da önemli.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Şiir: İşaret Çocukları, <b>Yedi Güzel Adam</b>, Menziller, Korku ve Yakarış</li><li>Hikâye: İns</li><li>Roman: Savaş Ritimleri Değirmendir</li><li>Çocuk: Serçekuş, Katıraslan, Ağaçkakanlar, Yürekdede ile Padişah</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Erdem Bayazıt",
+     "html": "<p class=\"life\">1939-2009</p><ul><li>İslami duyarlılık, eylem ve dava şiiri.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Şiir: Sebeb Ey, Risaleler, Gelecek Zaman Risalesi</li><li>Gezi: İpek Yolundan Afganistan'a</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Ebubekir Eroğlu",
+     "html": "<p class=\"life\">1950-2002</p><ul><li>Metafizik duyarlılık; şiir üzerine incelemeler.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Şiir: Kuşluk Saatleri, Kayıpların Şarkısı, Şahitsiz Vakitler, Berzah, İçkale</li><li>İnceleme: Modern Türk Şiirinin Doğası</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Nuri Pakdil",
+     "html": "<p class=\"life\">1934-2019</p><ul><li><b>Edebiyat</b> dergisini çıkardı; şiir, deneme, oyun.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Şiir: Osmanlı Simitçiler Kasidesi</li><li>Deneme: Batı Notları, Bir Yazarın Notları</li><li>Oyun: Umut, Korku</li></ul>",
+     "author": true
+    }
+   ]
+  },
+  {
+   "title": "1960 sonrası toplumcu şiir",
+   "children": [
+    {
+     "title": "Genel özellikler",
+     "html": "<ul><li>1960'larda siyasi ve toplumsal gelişmelerle İkinci Yeni'den uzaklaşıldı; İkinci Yeni “bireyci, burjuva şiiri” diye eleştirildi.</li><li>En büyük etki: <b>Nâzım Hikmet</b>.</li><li><b>Ant</b> dergisinde <b>“Devrimci Şairler Savaş Açıyor”</b> bildirisi.</li><li>Dergiler: Yeni Gerçek, Ant, Devinim, Halkın Dostları, Gelecek, Yansıma, Militan.</li><li>Marksist dünya görüşü; umut, isyan, devrim, direnme; <b>slogan üslubu</b>; açık anlatım.</li><li>İşçi sınıfı, kentleşme, kadın hakları; geleneksel ses ve ritimden yararlanma.</li></ul>"
+    },
+    {
+     "title": "İsmet Özel",
+     "html": "<p class=\"life\">1944-</p><ul><li>Önce toplumcu, 1970'lerin sonunda <b>İslami</b> çizgiye geçti.</li><li>Güçlü imgeler, isyan ve meydan okuma.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Şiir: Geceleyin Bir Koşu, <b>Evet İsyan</b>, Cinayetler Kitabı, Celladıma Gülümserken, Erbain, Bir Yusuf Masalı</li><li>Deneme: <b>Üç Mesele</b>, Şiir Okuma Kılavuzu</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Ataol Behramoğlu",
+     "html": "<p class=\"life\">1942-</p><ul><li>Toplumcu, lirik ve epik şiirler; Rus edebiyatından çeviriler.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Bir Ermeni General, Bir Gün Mutlaka, Yolculuk Özlem Cesaret ve Kavga Şiirleri, Kuşatmada, <b>Mustafa Suphi Destanı</b>, İyi Bir Yurttaş Aranıyor, Kızıma Mektuplar, Bebeklerin Ulusu Yok</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Gülten Akın",
+     "html": "<p class=\"life\">1933-2015</p><ul><li>Önce İkinci Yeni'ye yakın bireysel şiirler, sonra toplumcu; kadın, göç, kentleşme; ağıt ve türkü biçimleri.</li><li>Ünlü şiiri: “Ah kimselerin vakti yok / durup ince şeyleri anlamaya.”</li></ul><p class=\"wk\">Eserleri</p><ul><li>Rüzgâr Saati, <b>Kestim Kara Saçlarımı</b>, Sığda, Kırmızı Karanfil, Maraş'ın ve Ökkeş'in Destanı, Ağıtlar ve Türküler, Seyran Destanı, İlahiler, Sevda Kalıcıdır, Sonra İşte Yaşlandım</li><li>Deneme: Şiiri Düzde Kuşatmak</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Süreyya Berfe",
+     "html": "<p class=\"life\">1943-2024</p><ul><li>Toplumcu kuşağın şairi; çocuk kitapları da var.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Gün Ola, Savrulan, Hayat ile Şiir, Nâbiga, Seni Seviyorum, Çıkrık</li><li>Çocuk: Çocukça, Eksik Alfabe</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Refik Durbaş",
+     "html": "<p class=\"life\">1944-2018</p><ul><li>Emekçi, çırak, kent yoksulları.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Kuş Tufanı, Hücremde Ay Işığı, <b>Çırak Aranıyor</b>, Çaylar Şirketten, Nereye Uçar Gökyüzü, Düşler Şairi</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Özkan Mert",
+     "html": "<p class=\"life\">1944-</p><ul><li>Toplumcu, sonra yurt dışında (Stockholm) yazdığı şiirler.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Kuracağız Her Şeyi Yeniden, Kırlangıçlar Kırlangıçlar, Irgatoğlu Atçalı Kel Mehmet, Stockholm'de Mavi Saatler</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Nihat Behram",
+     "html": "<p class=\"life\">1946-</p><ul><li>Militan, mücadeleci şiir.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Şiir: Hayatımız Üstüne Şiirler, Dövüşe Dövüşe Yürünecek, Militan Şiirler</li><li>Roman: Gurbet, Miras</li></ul>",
+     "author": true
+    }
+   ]
+  },
+  {
+   "title": "1980 sonrası şiir",
+   "children": [
+    {
+     "title": "Genel özellikler",
+     "html": "<ul><li>“Türk şiiri bir bütündür, ayrım gözetmeden sahiplenilmelidir.”</li><li>Tema: <b>kent kimliği, şehirleşme</b>; politik konular geri planda, bireysel kaygılar önde.</li><li><b>Çok seslilik</b> belirleyici özellik; yapı ve söyleyiş içerikten önemli.</li><li>İkinci Yeni'ye özgü uzak çağrışımlar, imgeler; şiir düzyazıya yaklaştı.</li><li>Dergiler: Üç Çiçek, Poetika, Şiir Atı, Fanatik, Sombahar, Broy, Yönelişler.</li></ul>"
+    },
+    {
+     "title": "Haydar Ergülen",
+     "html": "<p class=\"life\">1956-</p><ul><li>İmgeci şiirin güçlü temsilcisi; yalnızlık, hüzün, kardeşlik.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Karşılığını Bulamamış Sorular, Sokak Prensesi, Sırat Şiirleri, Eskiden Terzi, Nar, Hafız ve Semender</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Hüseyin Atlansoy",
+     "html": "<p class=\"life\">1962-</p><ul><li>İslami duyarlılık, mistik-metafizik; şehir ve modernizm eleştirisi; Sezai Karakoç çizgisi.</li></ul><p class=\"wk\">Eserleri</p><ul><li>İntihar İlacı, Balkon Çıkmazında Efendilik Tarihi, Şehir Konuşmaları, İlk Sözler, Kaçak Yolcu</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Sedat Umran",
+     "html": "<p class=\"life\">1925-2013</p><ul><li><b>Leke</b> (1970) ile eşya sembolizmi; “Eşyanın Şairi”; Haşim ve Necip Fazıl etkisi.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Meş'aleler, <b>Leke</b>, Gittin Taş Atarak Denizlerime, Kara Işıldak, Parmak Uçlarımdaki Yangın</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Ahmet Erhan",
+     "html": "<p class=\"life\">1958-2013</p><ul><li>Ölüm ve Akdeniz ayırıcı izlekleri; lirizm ve ironi.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Alacakaranlıktaki Ülke, Yaşamın Ufuk Çizgisi - Akdeniz Lirikleri, Ateşi Çalmayı Deneyenler İçin, Deniz, Unutma Adını!</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Sunay Akın",
+     "html": "<p class=\"life\">1962-</p><ul><li>Garip yazma stilini sürdürür; sözcük oyunları, esprili ve ironik üslup.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Makiler, Antik Acılar, Kaza Süsü, 62 Tavşanı</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Lale Müldür",
+     "html": "<p class=\"life\">1956-</p><ul><li>Mistik-metafizik eğilim; İngilizce kelimeler, sözcük tekrarları, az noktalama.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Uzak Fırtına, Seriler Kitabı, Kuzey Defterleri, Güneş Tutulması</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Metin Altıok",
+     "html": "<p class=\"life\">1941-1993</p><ul><li>Lirik, melankolik; kentli bireyin yabancılaşması; rubai ve gazel gibi biçimler de.</li><li>1993 Sivas olaylarında hayatını kaybetti.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Gezgin, Yerleşik Yabancı, Kendinin Avcısı, Küçük Tragedyalar, Gerçeğin Öte Yakası</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Enis Batur",
+     "html": "<p class=\"life\">1952-</p><ul><li>Doğu ve Batı birikimiyle girift şiir; deneme, roman, gezi gibi her türde eser.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Bir Ortaçağ Yalnızlığı, Nil, Sarnıç, Neyin Nesisin Sen, Kandil</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Şükrü Erbaş",
+     "html": "<p class=\"life\">1953-</p><ul><li>Bireyden topluma; halk şiiri ve folklordan beslenen söyleyiş.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Küçük Acılar, Aykırı Yaşamak, Yolculuk, Kimliksiz Değişim, Bütün Mevsimler Güz</li></ul>",
+     "author": true
+    }
+   ]
+  },
+  {
+   "title": "Cumhuriyet dönemi halk şiiri",
+   "children": [
+    {
+     "title": "Genel özellikler",
+     "html": "<ul><li>Usta-çırak ilişkisi ve saz eşliği sürdü; hece, dörtlük, son dörtlükte mahlas.</li><li>Geleneksel konuların yanında güncel konular; sade dil.</li><li>Önceki dönemlerden farklı olarak şiirlerde <b>başlık</b> kullanıldı.</li><li>Konya ve Sivas'ta <b>Âşıklar Bayramı</b>.</li><li>Temsilciler: Âşık Veysel, Âşık Feymani, Abdurrahim Karakoç, Ali İzzet Özkan, Sefil Selimi, Âşık Daimi, Murat Çobanoğlu, Şeref Taşlıova, Âşık Mahzuni Şerif, Neşet Ertaş.</li></ul>"
+    },
+    {
+     "title": "Âşık Veysel Şatıroğlu",
+     "html": "<p class=\"life\">1894-1971</p><ul><li>20. yüzyılın en ünlü halk ozanı; çiçek hastalığı ve kaza ile iki gözünü kaybetti.</li><li>Ahmet Kutsi Tecer'in Sivas'taki <b>Âşıklar Bayramı</b> ile tanındı.</li><li>Toprak sevgisi, Atatürk, Cumhuriyet, kardeşlik; ünlü: “Uzun ince bir yoldayım”, “Benim sadık yârim kara topraktır”.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Dostlar Beni Hatırlasın</b> (Ümit Yaşar Oğuzcan derledi)</li><li>Sazımdan Sesler, Deyişler</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Âşık Feymani",
+     "html": "<p class=\"life\">1942-</p><ul><li>Asıl adı Osman Taşkaya; Karacaoğlan geleneği; atasözü, deyim, alkış-kargışla zengin söyleyiş.</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Abdurrahim Karakoç",
+     "html": "<p class=\"life\">1932-2012</p><ul><li>Önce millî, sonra İslami söylem; <b>taşlamaları</b>yla tanınır.</li><li>Ünlü şiirleri: <b>Mihriban</b>, Unutursun Mihriban'ım, Dosta Doğru, Hakim Beg.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Hasan'a Mektuplar, El Kulakta, Dosta Doğru, Kan Yazısı, Suları Islatamadım</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Âşık Ali İzzet Özkan",
+     "html": "<p class=\"life\">1902-1981</p><ul><li>Toplumsal-siyasi konular ve aşk; Mühür Gözlüm, Şu Sazıma Bir Düzen Ver.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Türk'ün Sazından, Âşık Ali İzzet Ağlıyor, Kitap Küçük Dert Büyük, Mühür Gözlüm</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Sefil Selimi",
+     "html": "<p class=\"life\">1933-2003</p><ul><li>Sivaslı; <b>lebdeğmez</b> ve karşılaşma ustası.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Yâr Badesi, Çoban Narı, Yalın Kat</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Âşık Daimi",
+     "html": "<p class=\"life\">1932-1983</p><ul><li>Asıl adı İsmail Aydın, Erzincanlı; insan sevgisi, hoşgörü.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Ne Ağlarsın, Seherde Bir Bağa Girdim, Bir Seher Vaktinde</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Âşık Murat Çobanoğlu",
+     "html": "<p class=\"life\">1940-2005</p><ul><li>Karslı; atışma ustası; Kars'ta Âşıklar Kahvesi açtı; <b>Kiziroğlu Mustafa Bey</b> türküsüyle ünlü.</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Şeref Taşlıova",
+     "html": "<p class=\"life\">1938-2014</p><ul><li>Karslı; UNESCO “yaşayan insan hazinesi”; Biri Anadolu Biri Atatürk şiiri.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Gönül Bahçesi</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Âşık Mahzuni Şerif",
+     "html": "<p class=\"life\">1940-2002</p><ul><li>Kahramanmaraş Afşin; toplumsal eleştiri; Dom Dom Kurşunu, Çeşmi Siyahım, Yalan Dünya.</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Neşet Ertaş",
+     "html": "<p class=\"life\">1938-2012</p><ul><li><b>“Bozkırın Tezenesi”</b>; abdal geleneğinin en önemli temsilcisi; “Garip” mahlası.</li><li>Gönül Dağı, Zahidem, Neredesin Sen, Kendim Ettim Kendim Buldum.</li></ul>",
+     "author": true
+    }
+   ]
+  }
+ ]
+}
