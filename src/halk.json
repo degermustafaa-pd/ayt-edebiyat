@@ -1,0 +1,185 @@
+{
+ "id": "halk",
+ "intro": "Anonim, âşık tarzı ve dinî-tasavvufi halk şiiri; nazım biçimleri ve tüm MEB sanatçıları.",
+ "tree": [
+  {
+   "title": "Genel özellikler",
+   "html": "<ul><li>İslamiyet öncesi Türk şiirinin devamıdır; halkın içinden çıkan ozanlarca söylenir.</li><li>Ölçü <b>hece</b> (7, 8, 11'li); nazım birimi <b>dörtlük</b>; çoğunlukla <b>yarım kafiye</b> ve redif.</li><li>Sade halk dili, somut benzetmeler; şiirlere başlık konmaz.</li><li>Aşk, gurbet, ayrılık, kahramanlık, ölüm, tasavvuf.</li><li>Üç kola ayrılır: <b>anonim halk şiiri, âşık tarzı halk şiiri, dinî-tasavvufi halk şiiri</b>.</li></ul>"
+  },
+  {
+   "title": "Anonim halk şiiri",
+   "children": [
+    {
+     "title": "Mani",
+     "html": "<ul><li>Halk edebiyatının <b>en yaygın</b> biçimi; tek dörtlük, <b>7'li hece</b>, <b>aaxa</b>.</li><li>İlk iki dize doldurma, asıl anlam son iki dizede.</li><li>Türleri: <b>düz mani</b>; <b>kesik (cinaslı) mani</b> (ilk dize 7 heceden az, cinaslı kafiye); <b>yedekli (artık) mani</b> (dörtten fazla dize); <b>deyiş mani</b> (karşılıklı).</li></ul>"
+    },
+    {
+     "title": "Türkü",
+     "html": "<ul><li>Kendine özgü ezgisi olan anonim biçim; <b>bent</b> ve her bendin sonunda tekrarlanan <b>kavuştak</b>tan oluşur.</li><li>7, 8, 11'li hece. Ezgisine göre bozlak, hoyrat, kayabaşı, divan gibi adlar alır.</li></ul>"
+    },
+    {
+     "title": "Ninni ve ağıt",
+     "html": "<ul><li><b>Ninni:</b> çocuğu uyutmak için söylenir.</li><li><b>Ağıt:</b> ölenin ardından söylenir; İslamiyet öncesindeki karşılığı sagu, divandaki mersiye.</li></ul>"
+    }
+   ]
+  },
+  {
+   "title": "Âşık tarzı halk şiiri",
+   "children": [
+    {
+     "title": "Genel özellikler",
+     "html": "<ul><li>Saz (bağlama) eşliğinde şiir söyleyen âşıkların oluşturduğu gelenek; 16. yy'da gelişti.</li><li>Saz çalmadan hazırlıklı yazan: <b>kalem şairi</b>; doğaçlama söyleyen: <b>meydan şairi</b>.</li><li>Son dörtlükte mahlas: <b>tapşırma</b>. Şiirlerin toplandığı defter: <b>cönk</b>.</li><li>Usta-çırak ilişkisiyle yetişirler; <b>atışma</b> (karşılıklı doğaçlama), <b>muamma</b>, <b>lebdeğmez</b> gelenekleri.</li><li>Aruzla da söylediler: <b>divan, selis, semai, vezn-i aher, satranç, kalenderi</b>.</li></ul>"
+    },
+    {
+     "title": "Koşma",
+     "html": "<ul><li>En yaygın âşık biçimi; <b>11'li hece</b>, 3-5 dörtlük, kafiye abab (ya da xaxa) cccb dddb.</li><li>Konusuna göre: <b>güzelleme</b> (aşk, doğa; Karacaoğlan), <b>koçaklama</b> (yiğitlik; Köroğlu, Dadaloğlu), <b>taşlama</b> (eleştiri; Seyrani, Dertli), <b>ağıt</b>.</li><li>İslamiyet öncesindeki karşılığı koşuk, divandaki gazel.</li></ul>"
+    },
+    {
+     "title": "Semai",
+     "html": "<ul><li>Koşmayla aynı kafiye düzeni; farkı <b>8'li hece</b> ve kendine özgü ezgisi.</li></ul>"
+    },
+    {
+     "title": "Varsağı",
+     "html": "<ul><li>Güneydoğu Anadolu'daki Varsak boyu ozanlarından; semai gibi 8'li.</li><li>Ayırt edici özellik: <b>“bre, hey, behey”</b> gibi seslenmeler, yiğitçe sert eda.</li></ul>"
+    },
+    {
+     "title": "Destan (nazım biçimi)",
+     "html": "<ul><li>Âşık şiirinin <b>en uzun</b> biçimi; dörtlük sayısı sınırsız, genelde 11'li.</li><li>Savaş, deprem, yangın, salgın gibi olaylar; mizahi destanlar da vardır. Örnek: Kayıkçı Kul Mustafa'nın <b>Genç Osman Destanı</b>.</li></ul>"
+    }
+   ]
+  },
+  {
+   "title": "Dinî-tasavvufi halk şiiri",
+   "children": [
+    {
+     "title": "Genel özellikler",
+     "html": "<ul><li>Tekke ve dergâhlarda derviş şairlerce söylendi.</li><li>İlahi aşk, peygamber sevgisi, tasavvuf, öğüt; didaktik.</li><li>Çoğunlukla hece, aruz da kullanıldı; divan mazmunlarından yararlanıldı.</li></ul>"
+    },
+    {
+     "title": "Türleri",
+     "html": "<ul><li><b>İlahi:</b> Allah aşkını anlatır, en yaygın tür; tarikat izi taşımaz. Usta: <b>Yunus Emre</b>.</li><li><b>Nefes:</b> Alevi-Bektaşi inançlarını anlatır. Usta: <b>Pir Sultan Abdal</b>.</li><li><b>Nutuk:</b> tarikata yeni girenlere yol yordam öğretir.</li><li><b>Devriye:</b> devir kuramını (ruhun Allah'tan gelip ona dönüşü) anlatır.</li><li><b>Şathiye:</b> tasavvufu alaycı, mizahi dille anlatır. Usta: <b>Kaygusuz Abdal</b>.</li><li><b>Deme:</b> Alevilerin cem ayinlerinde söylenir. <b>Methiye, mersiye, naat</b> de görülür.</li></ul>"
+    }
+   ]
+  },
+  {
+   "title": "Âşık edebiyatı sanatçıları",
+   "children": [
+    {
+     "title": "Köroğlu",
+     "html": "<p class=\"life\">16. yy</p><ul><li>Yiğitlik başta olmak üzere aşk ve doğa; coşkulu, yalın dil.</li><li>Yalnızca hece; divan şiirinden etkilenmedi.</li><li><b>Koçaklamalarıyla</b> ünlü; adına Köroğlu destanı/halk hikâyesi oluştu.</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Karacaoğlan",
+     "html": "<p class=\"life\">17. yy · Toroslar ve Güney Anadolu</p><ul><li>Âşık edebiyatının <b>en lirik</b> şairi; aşk ve doğa, gurbet, ölüm.</li><li>Tasavvufa yer vermez; gözleme dayalı somut benzetmeler, sade dil.</li><li>Divan şiirinden etkilenmedi; <b>güzellemeleriyle</b> ünlü.</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Âşık Ömer",
+     "html": "<p class=\"life\">17. yy</p><ul><li>Divan şiirinden etkilenen âşık; çoğu şiiri aruzla ama ünü hece şiirlerinden.</li><li>Derviş Nihani ve Adli mahlaslarını da kullandı; “üstat” sayıldı.</li><li>İstanbul destanı ve hayvan destanları ünlü.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Şairname</b> (105 şairden söz eden 58 dörtlük)</li><li>Divan</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Kayıkçı Kul Mustafa",
+     "html": "<p class=\"life\">17. yy · yeniçeri şairi</p><ul><li>Hece ve yalın dil; kahramanlık, koçaklama ve destan.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Genç Osman Destanı</b> (Bağdat kuşatmasında şehit düşen Genç Osman için)</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Ercişli Emrah",
+     "html": "<p class=\"life\">17. yy</p><ul><li>Yalnızca hece, sade dil; divan etkisi yok.</li><li>Aşk, doğa, gurbet; adına <b>Emrah ile Selvihan</b> hikâyesi oluştu.</li><li>Erzurumlu Emrah ile karıştırılmamalı.</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Gevheri",
+     "html": "<p class=\"life\">18. yy</p><ul><li>Medrese eğitimi; divan şiirinden etkilendi, aruz ve hece.</li><li>Arapça-Farsça sözcükler fazla; adıyla anılan Gevheri makamı var.</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Dadaloğlu",
+     "html": "<p class=\"life\">19. yy · Avşar boyu</p><ul><li>Asıl adı Veli; göçebe Avşarların sözcüsü.</li><li><b>Koçaklamalarıyla</b> ünlü; divan etkisi yok, yalnızca hece.</li><li>Avşarların zorla iskânına karşı çıktı: “Ferman padişahın dağlar bizimdir.”</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Dertli",
+     "html": "<p class=\"life\">19. yy · Gerede</p><ul><li>Asıl adı İbrahim; önce Lütfi, sonra Dertli mahlası.</li><li>Divan etkisi; aruz ve hece. <b>Taşlamalarıyla</b> tanınır.</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Erzurumlu Emrah",
+     "html": "<p class=\"life\">19. yy · Erzurum</p><ul><li>Divan şiirinden etkilendi; aruz şiirleri fazla ama asıl başarısı hece ile koşma ve semailerde.</li><li>Ercişli'den farklı olarak daha ağır bir dil.</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Seyrani",
+     "html": "<p class=\"life\">19. yy · Kayseri Develi</p><ul><li>Asıl adı Mehmet; medrese eğitimi, divan etkisi; aruz ve hece.</li><li>Gördüğü haksızlıkları cesaretle eleştiren <b>taşlamalarıyla</b> ünlü; tasavvufi şiirleri de var.</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Bayburtlu Zihni",
+     "html": "<p class=\"life\">19. yy</p><ul><li>Asıl adı Mehmet Emin; çoğunlukla aruz ama hece ile koşma ve destanlarıyla ünlendi.</li><li>Divanını saraya sunan ender halk şairlerinden; hicviyeleri ve sıla hasreti.</li><li>Rus istilasından sonra harap Bayburt'u anlatan koşması: “Vardım ki yurdundan ayağ götürmüş...”</li></ul><p class=\"wk\">Eserleri</p><ul><li>Divan</li><li><b>Sergüzeştname</b></li></ul>",
+     "author": true
+    },
+    {
+     "title": "Sümmani",
+     "html": "<p class=\"life\">19. yy · Erzurum Narman</p><ul><li>Şiirlerinin çoğu koşma; divan biçimleriyle yazdıkları da var.</li><li>Aşk, gurbet, doğa; adına <b>Sümmani ile Gülperi</b> hikâyesi oluştu.</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Ruhsati",
+     "html": "<p class=\"life\">19. yy · Sivas Kangal</p><ul><li>Saz çalamayan ama doğaçlama güzel şiirler söyleyen şair; istediği şöhrete kavuşamadı.</li><li>Sade dil; aşk, ölüm, yoksulluk, zamandan şikâyet. Hece ile söylediği koşmalarıyla güçlü.</li></ul>",
+     "author": true
+    }
+   ]
+  },
+  {
+   "title": "Dinî-tasavvufi halk sanatçıları",
+   "children": [
+    {
+     "title": "Hacı Bektaş Veli",
+     "html": "<p class=\"life\">13. yy · Horasan (Nişabur)</p><ul><li><b>Bektaşilik</b> tarikatının kurucusu; Ahilik ve yeniçeriler üzerinde etkili.</li><li>Allah aşkı, nefis terbiyesi, insan sevgisi, hoşgörü.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Makâlât</b> (Arapça)</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Yunus Emre",
+     "html": "<p class=\"life\">13-14. yy</p><ul><li>Dinî-tasavvufi halk şiirinin <b>en büyük</b> temsilcisi; <b>ilahinin</b> en güzel örnekleri.</li><li>Allah aşkı ve insan sevgisini sade, lirik bir dille anlattı; Türkçenin edebî dil olmasında büyük rolü var.</li><li><b>Sehl-i mümteni</b> (kolay görünen ama benzeri yazılamayan) söyleyiş.</li><li>Hem hece hem aruz kullandı.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Divan</li><li><b>Risaletü'n-Nushiyye</b> (600 beyitlik öğüt mesnevisi)</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Kaygusuz Abdal",
+     "html": "<p class=\"life\">14-15. yy · Alanya</p><ul><li>Asıl adı Alaaddin Gaybi, Alanya Beyi'nin oğlu.</li><li><b>Alevi-Bektaşi edebiyatının kurucusu</b> sayılır; <b>şathiyeleriyle</b> ünlü.</li><li>Atasözü ve deyimlerle dolu sade dil; şiir ve düzyazı.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Budalaname</li><li>Kitab-ı Miglate</li><li>Vücudname</li><li>Dilgüşa</li><li>Saraynâme</li><li>Gülistan</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Hacı Bayram Veli",
+     "html": "<p class=\"life\">15. yy · Ankara</p><ul><li>Asıl adı Numan; müderris iken tasavvufa yöneldi.</li><li>Kurduğu <b>Bayramiyye</b>, Anadolu'da Türk bir mutasavvıfın kurduğu ilk tarikat.</li><li>Şeyhi'ye mahlasını o verdi; günümüze 5 şiiri ulaştı.</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Eşrefoğlu Rumi",
+     "html": "<p class=\"life\">15. yy</p><ul><li>Hacı Bayram Veli'nin öğrencisi, <b>Eşrefiyye</b> tarikatının kurucusu.</li><li>Yunus Emre etkisi; hece ve aruz, lirik ve didaktik.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Divan</li><li><b>Müzekki'n-Nüfus</b> (düzyazı)</li><li>Tarikatname</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Pir Sultan Abdal",
+     "html": "<p class=\"life\">16. yy · Sivas Banaz</p><ul><li>Asıl adı Haydar; Alevi-Bektaşi inançlarını işledi.</li><li>Coşkulu dil, haksızlıklara karşı duruş; tüm şiirleri hece.</li><li><b>Nefesleriyle</b> ünlü.</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Aziz Mahmut Hüdai",
+     "html": "<p class=\"life\">16-17. yy · Koçhisar</p><ul><li>Medrese eğitimi; İstanbul'da tekke açtı.</li><li>Sade dille hikemî tarzda ilahiler; hece ve aruz. Eserlerinin çoğu Arapça.</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Niyazi-i Mısri",
+     "html": "<p class=\"life\">17. yy · Malatya</p><ul><li>Asıl adı Mehmet; didaktik tasavvufi şiirler.</li><li>Aruzda Nesimi ve Fuzuli, hecede Yunus Emre etkisi.</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Erzurumlu İbrahim Hakkı",
+     "html": "<p class=\"life\">18. yy · Erzurum</p><ul><li>Mutasavvıf, şair ve bilim insanı.</li><li>“Mevlam görelim neyler / Neylerse güzel eyler” nakaratlı şiiri ünlü.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Divan (İlahiname)</li><li><b>Marifetname</b> (astronomiden tıbba ansiklopedik eser)</li></ul>",
+     "author": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+[
+ {
+  "n": 93,
+  "year": "2020",
+  "stem": "Eser Adı\nEser Özelliği\nI. Divân-ı\nHikmet\nII. Muhakemetü’l\nLugateyn\nIII. Atabetü’l\nHakayık\nIV. Dede Korkut\nKitabı\nV. Divânu\nLugâti’t-Türk\n• Ahmet Yesevi ve dervişleri tarafından öne çıkarılan bir türe ait şiirlerin toplandığı eser olarak bilinir.\n• Kaşgarlı Mahmut tarafından yazılan bu eser,\nTürkçe-Arapça sözlük niteliğindedir.\n• Birçok hikâyeden oluşan bu eser, Oğuzların sosyokültürel hayatını kurgusal bir anlatımla ele alır.\nYukarıdaki eser adları ile özellikleri eşleştirildiğinde hangi iki eser adı dışta kalır?",
+  "opts": [
+   "I ve II",
+   "I ve IV",
+   "II ve III",
+   "III ve V",
+   "IV ve V"
+  ],
+  "ans": "C"
+ },
+ {
+  "n": 94,
+  "year": "2023",
+  "stem": "---- Anadolu’da Dinî Tasavvufi Türk Edebiyatı’nın temsilcilerinden olan Yunus Emre’nin önemli eserlerinden biridir. Bir mesnevi ile başlayan eser, mensur bölümle devam eder. Didaktik özellikler taşıyan bu eserde insanıkâmil olma yolunda yaşanan manevi yolculuk anlatılır. Eserin daha sonraki bölümlerinde ise akıl ve iman hakkında bilgi verilir.\nBu parçada boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+  "opts": [
+   "Divân-ı Hikmet",
+   "Kutadgu Bilig",
+   "Atabetü’l-Hakayık",
+   "Risaletü’n-Nushiye",
+   "Vesiletü’n Necât"
+  ],
+  "ans": "D"
+ },
+ {
+  "n": 95,
+  "year": "2024",
+  "stem": "Kutadgu Bilig, kendilerine sembolik isimler verilen dört temel kavram arasında olağanüstü bir soyutlama ve kişileştirme tekniğiyle hazırlanmıştır.\nBu dört kavram: adalet, saadet, akıl ve akıbet.\nEserde adalet, hakan rolündedir ve ---- adıyla yer alır. Saadet, vezir rolündedir ve ona ---- adı verilmiştir. Aklı temsil eden ve saadetten türeyen ---- ise bir bilge danışman rolündedir. ---- adı verilen akıbet, resmî görev alması konusunda hakanın ısrarlı tekliflerini sürekli geri çevirir.\nBu parçada boş bırakılan yerlere sırasıyla aşağıdakilerden hangisi getirilmelidir?",
+  "opts": [
+   "Kün Togdı - Odgurmış - Ay Toldı - Ögdülmiş",
+   "Kün Togdı - Ay Toldı - Ögdülmiş - Odgurmış",
+   "Odgurmış - Ögdülmiş - Ay Toldı - Kün Togdı",
+   "Odgurmış - Ögdülmiş - Kün Togdı - Ay Toldı",
+   "Kün Togdı - Ay Toldı - Odgurmış - Ögdülmiş"
+  ],
+  "ans": "B"
+ },
+ {
+  "n": 96,
+  "year": "2025",
+  "stem": "Eser, XII. yüzyılda kaleme alınan manzum bir ahlak kitabıdır. Allah’a, Hz. Muhammed’e, dört halifeye, eserin sunulduğu devlet büyüğüne övgü ve yazılış sürecinin anlatımı ile başlar. Giriş kısmı beyitlerden, asıl bölümü dörtlüklerden oluşan eserde zamanın bozukluğu, ilmin faydaları, cömertlik, alçak gönüllülük gibi konular ve değerler üzerinde durulur.\nBu parçada söz edilen eser aşağıdakilerden hangisidir?",
+  "opts": [
+   "Atabetü’l Hakâyık",
+   "Divân-ı Hikmet",
+   "Divânu Lugati’t-Türk",
+   "Mukaddimetü’l-Edep",
+   "Kutadgu Bilig"
+  ],
+  "ans": "A"
+ },
+ {
+  "n": 97,
+  "year": "2026",
+  "stem": "İslam uygarlığı çevresinde gelişen Türk edebiyatının ilk ürünlerinden birini mesnevi nazım şekliyle yazmıştır. Eserini sunduğu devlet büyüğü, verdiği değeri göstermek üzere onu saray işlerinde kritik öneme sahip bir görev olan başmâbeynciliğe atamıştır.\nBu parçada söz edilen şair aşağıdakilerden hangisidir?",
+  "opts": [
+   "Kaşgarlı Mahmut",
+   "Edip Ahmet Yükneki",
+   "Ahmet Yesevi",
+   "Yunus Emre",
+   "Yusuf Has Hacip\nHalk Edebiyatı"
+  ],
+  "ans": "E"
+ }
+]

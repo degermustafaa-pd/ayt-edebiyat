@@ -1,0 +1,62 @@
+[
+ {
+  "id": "siir",
+  "title": "Şiir bilgisi"
+ },
+ {
+  "id": "sanat",
+  "title": "Söz sanatları"
+ },
+ {
+  "id": "nesir",
+  "title": "Nesir bilgisi"
+ },
+ {
+  "id": "islam-oncesi",
+  "title": "İslamiyet öncesi ve geçiş dönemi"
+ },
+ {
+  "id": "halk",
+  "title": "Halk edebiyatı"
+ },
+ {
+  "id": "anlati",
+  "title": "Masal, fabl, destan, halk hikâyesi"
+ },
+ {
+  "id": "divan",
+  "title": "Divan edebiyatı"
+ },
+ {
+  "id": "tiyatro",
+  "title": "Geleneksel Türk tiyatrosu"
+ },
+ {
+  "id": "tanzimat",
+  "title": "Tanzimat dönemi"
+ },
+ {
+  "id": "servet",
+  "title": "Servetifünun ve Fecriati"
+ },
+ {
+  "id": "milli",
+  "title": "Millî Edebiyat dönemi"
+ },
+ {
+  "id": "cum-siir",
+  "title": "Cumhuriyet dönemi şiiri"
+ },
+ {
+  "id": "cum-nesir",
+  "title": "Cumhuriyet dönemi hikâye, roman, tiyatro"
+ },
+ {
+  "id": "akimlar",
+  "title": "Edebî akımlar ve dünya edebiyatı"
+ },
+ {
+  "id": "ezber",
+  "title": "Ezber bankası: yapıt–yazar, ilkler, dergiler"
+ }
+]

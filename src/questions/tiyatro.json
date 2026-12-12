@@ -1,0 +1,54 @@
+[
+ {
+  "n": 193,
+  "year": "2019",
+  "stem": "(I) Genellikle “gölge oyunu” olarak nitelendirilen\nKaragöz; çıra, mum, lamba gibi bir aydınlatma kaynağı ile yarı saydam bir perdeden yararlanılarak oynanır. (II) Karagöz ile Hacivat’ın başından geçen olayların anlatıldığı oyunda Çelebi, Bebe Ruhi,\nTuzsuz Deli Bekir gibi yardımcı tipler de vardır.\n(III) Karagöz oyunu; giriş, muhâvere, fasıl ve bitiş olarak adlandırılan dört bölümden meydana gelir. (IV) Karagöz şakacı, nüktedan, meraklı ve patavatsız bir tipi canlandırırken Hacivat medrese kültürüyle yetişmiş eğitimli bir tiptir. (V) Toplumun aksayan yönlerinin eleştirildiği oyunda Karagöz mendil, baston, sandalye gibi aksesuarları kullanırken Hacivat bu aksesuarları kullanmaz.\nBu parçadaki numaralanmış cümlelerin hangisinde bir bilgi yanlışı vardır?",
+  "opts": [
+   "I",
+   "II",
+   "III",
+   "IV",
+   "V"
+  ],
+  "ans": "E"
+ },
+ {
+  "n": 194,
+  "year": "2021",
+  "stem": "(I) Karagöz ve orta oyunu geleneksel Türk tiyatrosunun belli başlı türlerindendir. (II) Bunlar, önceden yazılmış ve ezberlenmiş metinlere dayanmaktan ziyade gösteriyi ön plana alır.\n(III) Orta oyununda asıl konunun işlendiği bölüme\n“fasıl” adı verilirken Karagöz’de bu bölümün adı\n“muhavere”dir. (IV) Zaman zaman her iki oyuna da müzik eşlik eder. (V) Kişiler açısından bir karşılaştırma yapılırsa Karagöz’deki Hacivat’ın orta oyunundaki karşılığı Pişekâr, Karagöz’ün karşılığı ise Kavuklu’dur.\nBu parçada numaralanmış cümlelerin hangisinde bir bilgi yanlışı vardır?",
+  "opts": [
+   "I",
+   "II",
+   "III",
+   "IV",
+   "V"
+  ],
+  "ans": "C"
+ },
+ {
+  "n": 195,
+  "year": "2022",
+  "stem": "Zurnacı, Pişekâr havasını çalar. Pişekâr meydana gelip iki eliyle seyirciyi selamladıktan sonra zurnacıyla şöyle konuşur:\nPişekâr: Amma benim pehlivanım!\nZurnacı: Buyur benim pehlivanım!\nPişekâr: Bu da hesap değildir.\nZurnacı: Nedir hesabın?\nPişekâr: Borcu sıkıyor kasabın?\n“Yazıcı oyununun taklidini aldım, çal da oyunumuz başlasın, tenezzülen teşrif buyurun zevât-ı kirâm zevk-yâb olsunlar.” der.\nİçerik özellikleri dikkate alındığında bu parça, orta oyununun hangi bölümünden alınmış olabilir?",
+  "opts": [
+   "Muhavere",
+   "Tekerleme",
+   "Fasıl",
+   "Bitiş",
+   "Giriş"
+  ],
+  "ans": "E"
+ },
+ {
+  "n": 196,
+  "year": "2025",
+  "stem": "Geleneksel Türk tiyatrosu türlerinden Karagöz ile ilgili aşağıdakilerin hangisi yanlıştır?",
+  "opts": [
+   "Kişi kadrosu, belirli bir özelliği ön plana çıkarılmış tiplerden oluşur.",
+   "Oyunda tef çalıp şarkı söyleyen, tasvirleri hayalîye veren bir yardımcı bulunur.",
+   "Güldürü unsuru genellikle yöresel konuşmalar ve yanlış anlamalarla sağlanır.",
+   "Gündelik hayatın aksayan yönlerini ele alan konulara yer verilir.",
+   "Hayalî, oyun bölümlerinin sırasını değiştirerek özgünlüğünü ortaya koyar.\nMasal/Fabl/Destan/Halk Hikâyesi"
+  ],
+  "ans": "E"
+ }
+]

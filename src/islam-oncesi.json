@@ -1,0 +1,78 @@
+{
+ "id": "islam-oncesi",
+ "intro": "Sözlü dönem (koşuk, sagu, sav, destan), Göktürk ve Uygur yazılı dönemi ile Kutadgu Bilig, Divanü Lügati't-Türk, Atabetü'l-Hakayık, Divan-ı Hikmet.",
+ "tree": [
+  {
+   "title": "İslamiyet öncesi Türk edebiyatı",
+   "children": [
+    {
+     "title": "Genel özellikler",
+     "html": "<ul><li>Şiirler <b>şölen</b> (kurban), <b>sığır</b> (av) ve <b>yuğ</b> (ölüm) törenlerinde söylendi.</li><li>Şairlere <b>kam, baksı, şaman, ozan</b> denir; şiirler <b>kopuz</b> eşliğinde söylenir.</li><li>Nazım birimi <b>dörtlük</b>, ölçü <b>hece</b>, genelde <b>yarım kafiye</b>; düz kafiye (aaab cccb).</li><li>Yabancı etkiden uzak arı dil; aşk, kahramanlık, doğa, ölüm temaları.</li><li>Sözlü dönem ürünlerinin ilk yazılı örnekleri Kaşgarlı Mahmut'un <b>Divanü Lügati't-Türk</b>'ünde yer alır.</li></ul>"
+    },
+    {
+     "title": "Sözlü dönem ürünleri",
+     "children": [
+      {
+       "title": "Koşuk",
+       "html": "<ul><li>Edebiyatımızın en eski nazım biçimi; sığır, şölen ve zafer eğlencelerinde söylenir.</li><li>Aşk, doğa, yiğitlik; 3-5 dörtlük, 7'li ya da 8'li hece, aaab cccb.</li><li>Halk şiirinde <b>koşmaya</b>, divan şiirinde <b>gazele</b> karşılık gelir.</li></ul>"
+      },
+      {
+       "title": "Sagu",
+       "html": "<ul><li>Yuğ (ölüm) törenlerinde ölenin ardından söylenen ağıt.</li><li>En ünlü örnek: <b>Alp Er Tunga Sagusu</b> (Divanü Lügati't-Türk).</li><li>Halk şiirinde <b>ağıt</b>, divan şiirinde <b>mersiye</b> karşılığıdır.</li></ul>"
+      },
+      {
+       "title": "Sav",
+       "html": "<ul><li>Bugünkü atasözünün karşılığı; kısa ve öğretici sözler.</li></ul>"
+      },
+      {
+       "title": "Destan",
+       "html": "<ul><li>Yiğitlik, savaş, göç gibi millî olayları anlatır.</li><li><b>Altay-Yakut:</b> Yaratılış Destanı</li><li><b>Saka:</b> Alp Er Tunga, Şu Destanı</li><li><b>Hun:</b> Oğuz Kağan Destanı</li><li><b>Göktürk:</b> Bozkurt, Ergenekon</li><li><b>Uygur:</b> Türeyiş, Göç Destanı</li><li>Ayrıntılar “Masal, fabl, destan, halk hikâyesi” konusunda.</li></ul>"
+      }
+     ]
+    },
+    {
+     "title": "Yazılı dönem",
+     "children": [
+      {
+       "title": "Göktürk (Orhun) Yazıtları",
+       "html": "<ul><li><b>Türk edebiyatının ilk yazılı eseri</b>; 8. yy. <b>Türk adının geçtiği ilk eser</b>, ilk <b>söylev (hitabet)</b> örneği.</li><li>Üç yazıt: <b>Tonyukuk</b>, <b>Kül Tigin</b>, <b>Bilge Kağan</b>. Bugün Moğolistan'da.</li><li>Göktürk alfabesiyle yazıldı; yazıtları taşa kazıyan <b>Yolluğ Tigin</b>.</li><li>İlk kez <b>V. Thomsen</b> okudu, <b>W. Radloff</b> yayımladı.</li><li>Konu: Türklerin Çin'e tutsaklığı ve kurtuluşu, Kül Tigin'in kahramanlıkları, öğütler.</li></ul>"
+      },
+      {
+       "title": "Uygur dönemi",
+       "html": "<ul><li>Eserler dinî içerikli: Maniheizm ve Budizm.</li><li>Uygur alfabesi kullanıldı; yerleşik hayata geçişle Arapça-Farsça değil Sanskritçe-Çince etkisi.</li><li>Eserler: <b>Altun Yaruk, Sekiz Yükmek, Kalyanamkara ve Papamkara</b> (masal özellikli ilk eser), <b>Irk Bitig</b> (fal kitabı).</li><li><b>Bilinen ilk Türk şairi: Aprınçur Tigin.</b></li></ul>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Geçiş dönemi (10-13. yy)",
+   "children": [
+    {
+     "title": "Genel özellikler",
+     "html": "<ul><li>Türklerin İslamiyet'i kabulünden İslami geleneğin oluşmasına kadarki eserler.</li><li>Uygur ve Arap alfabesi birlikte; İslam öncesi ve İslami kültür iç içe.</li><li>Hece ve aruz, dörtlük ve beyit birlikte kullanılır; Arap-Fars nazım biçimleri ilk kez görülür.</li><li>Dinî, ahlaki, didaktik konular; <b>Karahanlı (Hakaniye) Türkçesi</b>.</li></ul>"
+    },
+    {
+     "title": "Kutadgu Bilig (1069)",
+     "html": "<ul><li>Yazarı <b>Yusuf Has Hacip</b>; “mutluluk veren bilgi”. Karahanlı hükümdarı Tabgaç Buğra Han'a sunuldu.</li><li>Alegorik; dört sembolik kişi: <b>Kün Togdı</b> (hükümdar, adalet), <b>Ay Toldı</b> (vezir, saadet/kut), <b>Ögdülmiş</b> (vezirin oğlu, akıl), <b>Odgurmış</b> (derviş, akıbet/kanaat).</li><li>İlkleri: İslami etkili ilk eser, <b>ilk mesnevi</b>, <b>aruzla yazılan ilk eser</b>, <b>ilk siyasetname</b>, edebî nitelikli ilk eser. Didaktik.</li></ul>"
+    },
+    {
+     "title": "Divanü Lügati't-Türk (1074)",
+     "html": "<ul><li>Yazarı <b>Kaşgarlı Mahmut</b>; Araplara Türkçeyi öğretmek için yazıldı (Arapça açıklamalı).</li><li><b>Türkçenin ilk sözlüğü, ilk dil bilgisi kitabı, ilk antolojisi.</b></li><li>Koşuk, sagu ve savların ilk yazılı örnekleri burada; ilk Türk dünya haritası da içindedir.</li></ul>"
+    },
+    {
+     "title": "Atabetü'l-Hakayık",
+     "html": "<ul><li>Yazarı <b>Edip Ahmet Yükneki</b>; “hakikatlerin eşiği”. 12. yy.</li><li>Ahlak ve öğüt kitabı; aruzla, didaktik. Giriş bölümleri beyitle, asıl bölümler dörtlükle.</li><li>Bilginin faydası, dilin korunması, cömertlik, alçakgönüllülük gibi konular.</li></ul>"
+    },
+    {
+     "title": "Divan-ı Hikmet",
+     "html": "<ul><li><b>Hoca Ahmet Yesevi</b>'nin “hikmet” adlı dinî-tasavvufi şiirleri; öğrencileri topladı.</li><li>Çoğu dörtlük ve <b>hece</b> ölçüsüyle (7'li, 12'li); bir kısmı aruzla.</li><li>Sade dil, atasözleri. <b>Dinî-tasavvufi halk şiirinin öncü eseri.</b></li></ul>"
+    },
+    {
+     "title": "Diğer",
+     "html": "<ul><li><b>Dede Korkut Hikâyeleri</b>, <b>Oğuz Kağan Destanı</b> ve <b>Manas</b> da bu geçiş sürecinin sözlü ürünleridir.</li></ul>"
+    }
+   ]
+  }
+ ]
+}

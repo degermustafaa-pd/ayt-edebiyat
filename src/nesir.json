@@ -1,0 +1,72 @@
+{
+ "id": "nesir",
+ "intro": "Hikâye, roman ve tiyatronun yapısı ile öğretici metinler. Her yıl 1-3 soru.",
+ "tree": [
+  {
+   "title": "Olay çevresinde gelişen metinler",
+   "children": [
+    {
+     "title": "Anlatma ve gösterme",
+     "html": "<ul><li><b>Anlatmaya bağlı:</b> hikâye, roman, masal, fabl, destan, halk hikâyesi, mesnevi.</li><li><b>Göstermeye bağlı:</b> tiyatro (trajedi, komedi, dram) ve geleneksel tiyatro.</li></ul>"
+    },
+    {
+     "title": "Hikâye (öykü)",
+     "html": "<ul><li>Yaşanmış ya da yaşanabilir olayları kısa olarak anlatan türdür; tek bir olay, az kişi.</li><li>Yapı unsurları: <b>olay örgüsü, kişiler, zaman, mekân, anlatıcı ve bakış açısı</b>.</li><li>Olay örgüsü: <b>serim</b> (giriş), <b>düğüm</b> (gelişme), <b>çözüm</b> (sonuç).</li><li><b>Olay hikâyesi (Maupassant tarzı):</b> serim-düğüm-çözüm planlı, merak unsuru. Ömer Seyfettin, Refik Halit, Sabahattin Ali.</li><li><b>Durum hikâyesi (Çehov tarzı):</b> kesin bir olay örgüsü yok, bir kesit ya da durum anlatılır. Sait Faik, Memduh Şevket Esendal.</li><li><b>Modern hikâye:</b> bilinç akışı, iç monolog, parçalı anlatım. Haldun Taner, Bilge Karasu, Sevim Burak.</li><li>Türk edebiyatında ilk hikâye örneği: Ahmet Mithat <i>Letaif-i Rivayat</i>; ilk modern hikâye: Sami Paşazade Sezai <i>Küçük Şeyler</i>.</li></ul>"
+    },
+    {
+     "title": "Roman",
+     "html": "<ul><li>Uzun, ayrıntılı, çok kişili ve çok olaylı anlatı.</li><li>Konularına göre: tarihî, macera, psikolojik, aile, toplumsal, köy, polisiye, bilimkurgu.</li><li>Akımlarına göre: romantik, realist, natüralist, modernist, postmodernist.</li><li>İlk çeviri roman: <i>Telemak</i> (Yusuf Kâmil Paşa). İlk yerli roman: <i>Taaşşuk-ı Talat ve Fitnat</i> (Şemsettin Sami). İlk edebî roman: <i>İntibah</i> (Namık Kemal). İlk realist roman: <i>Araba Sevdası</i>. İlk natüralist roman: <i>Zehra</i>. İlk tarihî roman: <i>Cezmi</i>. İlk psikolojik roman: <i>Eylül</i> (Mehmet Rauf).</li></ul><p><b>Bakış açıları:</b></p><ul><li><b>İlahi (hâkim / tanrısal):</b> anlatıcı her şeyi bilir, kişilerin iç dünyasını da anlatır; 3. kişi.</li><li><b>Kahraman anlatıcı:</b> olayları yaşayan kişi anlatır; 1. kişi.</li><li><b>Gözlemci (müşahit):</b> anlatıcı yalnızca gördüğünü anlatır, iç dünyaya girmez; 3. kişi.</li><li><b>Çoğul bakış açısı:</b> olaylar farklı kişilerin gözünden anlatılır.</li></ul><p><b>Anlatım teknikleri:</b> iç monolog, bilinç akışı, geriye dönüş (flashback), leitmotiv, diyalog, montaj.</p>"
+    },
+    {
+     "title": "Tiyatro",
+     "html": "<ul><li>Sahnede canlandırılmak üzere yazılan, göstermeye dayalı tür.</li><li>Yapı: <b>perde, sahne, tablo</b>; diyalog ve monolog; <b>dramatik örgü</b> ve çatışma.</li><li><b>Trajedi:</b> soylu kişilerin acıklı hikâyesi, üç birlik kuralı (zaman, yer, olay), yüksek dil. Sophokles, Racine, Shakespeare.</li><li><b>Komedi:</b> insanların ve toplumun gülünç yönleri; amaç güldürürken düşündürmek. Aristophanes, Molière.</li><li><b>Dram:</b> romantizmle doğdu; trajik ve komik ögeler bir arada, üç birlik kuralı yok. Victor Hugo, Shakespeare.</li><li><b>Epik tiyatro:</b> Brecht; seyirciyi oyuna kaptırmadan düşündürmeyi amaçlar.</li><li><b>Absürt tiyatro:</b> Beckett, Ionesco; anlamsızlık, iletişimsizlik.</li><li>İlk yerli tiyatro: Şinasi <i>Şair Evlenmesi</i> (1860). İlk sahnelenen: Namık Kemal <i>Vatan yahut Silistre</i>.</li></ul>"
+    }
+   ]
+  },
+  {
+   "title": "Öğretici metinler",
+   "children": [
+    {
+     "title": "Makale",
+     "html": "<ul><li>Bir düşünceyi kanıtlarla, bilimsel ve nesnel bir dille savunur; ciddi ve öğretici.</li><li>İlk makale: Şinasi'nin <i>Tercüman-ı Ahval</i> mukaddimesi.</li></ul>"
+    },
+    {
+     "title": "Deneme",
+     "html": "<ul><li>Yazarın herhangi bir konudaki kişisel görüşlerini kanıtlama kaygısı olmadan, samimi bir dille anlatması.</li><li>Batı'da Montaigne; bizde Nurullah Ataç, Suut Kemal Yetkin, Sabahattin Eyüboğlu, Cemil Meriç.</li></ul>"
+    },
+    {
+     "title": "Fıkra (köşe yazısı)",
+     "html": "<ul><li>Gazete ve dergilerde güncel konuları kısa, sade ve esprili bir dille yorumlar.</li><li>Ahmet Rasim, Falih Rıfkı Atay, Refik Halit.</li></ul>"
+    },
+    {
+     "title": "Sohbet (söyleşi)",
+     "html": "<ul><li>Bir konuyu okurla karşılıklı konuşuyormuş gibi samimi bir dille anlatır.</li><li>Ahmet Rasim, Şevket Rado, Ahmet Haşim.</li></ul>"
+    },
+    {
+     "title": "Eleştiri",
+     "html": "<ul><li>Bir eseri olumlu ve olumsuz yönleriyle değerlendirir.</li><li>Bizde ilk örnekler Namık Kemal <i>Tahrib-i Harabat</i>; Cumhuriyet'te Nurullah Ataç.</li></ul>"
+    },
+    {
+     "title": "Biyografi ve otobiyografi",
+     "html": "<ul><li><b>Biyografi:</b> bir kişinin hayatını başkası anlatır (eski adı tezkire, menakıpname).</li><li><b>Otobiyografi:</b> kişi kendi hayatını anlatır.</li></ul>"
+    },
+    {
+     "title": "Anı (hatıra)",
+     "html": "<ul><li>Yazarın yaşadığı ya da tanık olduğu olayları anlatır. Falih Rıfkı <i>Çankaya</i>, Halide Edip <i>Mor Salkımlı Ev</i>.</li></ul>"
+    },
+    {
+     "title": "Gezi yazısı",
+     "html": "<ul><li>Gezilip görülen yerlerin izlenimleri. Evliya Çelebi <i>Seyahatname</i>, Ahmet Haşim <i>Frankfurt Seyahatnamesi</i>, Falih Rıfkı <i>Denizaşırı</i>.</li></ul>"
+    },
+    {
+     "title": "Mektup, günlük, röportaj",
+     "html": "<ul><li><b>Mektup:</b> özel, resmî, edebî mektuplar.</li><li><b>Günlük:</b> o gün yaşananların tarih atılarak yazılması (Salah Birsel, Nurullah Ataç).</li><li><b>Röportaj:</b> bir konuyu yerinde araştırıp gözlem ve görüşmelerle aktarma.</li><li><b>Mülakat:</b> bir kişiyle yapılan soru-cevap.</li></ul>"
+    }
+   ]
+  },
+  {
+   "title": "Sözlü anlatım türleri",
+   "html": "<ul><li>Nutuk (söylev), konferans, panel, açık oturum, sempozyum, münazara, forum.</li><li><b>Münazara:</b> iki grubun bir konuyu jüri önünde tartışması.</li><li><b>Panel:</b> uzmanların bir konuyu dinleyici önünde tartışması.</li><li><b>Sempozyum:</b> bilimsel bir konunun birkaç oturumda farklı uzmanlarca sunulması.</li></ul>"
+  }
+ ]
+}

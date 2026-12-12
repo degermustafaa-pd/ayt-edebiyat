@@ -1,0 +1,26 @@
+{
+ "id": "tiyatro",
+ "intro": "Karagöz, orta oyunu, meddah ve köy seyirlik oyunları.",
+ "tree": [
+  {
+   "title": "Karagöz",
+   "html": "<ul><li>Deriden kesilen <b>tasvir</b>lerin ışıklı beyaz perdeye yansıtıldığı <b>gölge oyunu</b>.</li><li>Oynatan kişi <b>hayalî (hayalbaz)</b>; yardımcısı tef çalıp şarkı okuyan <b>yardak</b>. Perdenin adı <b>küşteri meydanı</b>.</li><li>Doğaçlamaya dayanır, yazılı metni yoktur, halkın ortak malıdır.</li><li><b>Karagöz</b> okumamış halkı, <b>Hacivat</b> aydın ya da yarı aydını temsil eder.</li><li>Diğer tipler: Çelebi (züppe mirasyedi), Beberuhi (cüce), Tuzsuz Deli Bekir (zorba), Tiryaki, Zenne (kadın), Kastamonulu; çeşitli yöre ve ulustan kişiler ağızlarıyla konuşur.</li></ul><p><b>Bölümleri:</b> <b>mukaddime</b> (giriş; Hacivat'ın perde gazeli) → <b>muhavere</b> (Karagöz-Hacivat söyleşmesi) → <b>fasıl</b> (asıl oyun) → <b>bitiş</b> (“Her ne kadar sürç-i lisan ettikse affola”).</p>"
+  },
+  {
+   "title": "Orta oyunu",
+   "html": "<ul><li>Seyircilerle çevrili <b>palanga</b> denen açık alanda oynanır.</li><li>Doğaçlamaya (<b>tuluat</b>) dayanır; çalgı, şarkı, dans, taklit ve konuşmalardan oluşur.</li><li>Dekor: <b>yenidünya</b> (ev olarak kullanılan paravan) ve <b>dükkân</b> (iş yeri olarak tezgâh).</li><li>Baş kişiler <b>Pişekâr</b> (Hacivat'ın karşılığı) ve <b>Kavuklu</b> (Karagöz'ün karşılığı).</li><li>Pişekâr ile Kavuklu'nun birbirini ters anlamasından doğan gülmeceye <b>arzbar</b>, Kavuklu'nun olağanüstü bir olayı kendi başından geçmiş gibi anlatmasına <b>tekerleme</b> denir.</li></ul><p><b>Bölümleri:</b> mukaddime → muhavere → fasıl → bitiş.</p>"
+  },
+  {
+   "title": "Meddah",
+   "html": "<ul><li>Tek kişilik hikâye anlatma ve taklit sanatı; aksesuarı <b>mendil ve baston</b>.</li><li>Sandalyede oturup anlatır; kişileri kendi ağızlarıyla konuşturur.</li><li>Kalıp bitiş sözü: “Bu kıssadır, bir mecmua kenarında kaydolunmuş...”</li><li>Karagöz ve orta oyunu yalnız güldürürken meddahın repertuvarı daha çeşitlidir.</li></ul>"
+  },
+  {
+   "title": "Köy seyirlik oyunları ve kukla",
+   "html": "<ul><li>Düğün, bayram ve kış gecelerinde köylülerin oynadığı dram nitelikli anonim temsiller.</li><li>Güldürücü, acıklı, sessiz ve bebek (kukla) oyunları olarak gruplanır.</li><li><b>Kukla</b> da geleneksel tiyatronun bir koludur; Karagöz ve orta oyununa benzer konular.</li></ul>"
+  },
+  {
+   "title": "Karşılaştırma",
+   "html": "<ul><li>Hepsi doğaçlamadır, yazılı metni yoktur, anonimdir.</li><li>Karagöz = gölge oyunu (perde), orta oyunu = açık alan (palanga), meddah = tek kişi.</li><li>Karagöz ↔ Kavuklu, Hacivat ↔ Pişekâr.</li></ul>"
+  }
+ ]
+}

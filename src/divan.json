@@ -1,0 +1,679 @@
+{
+ "id": "divan",
+ "intro": "Türklerin İslamiyet'i kabulüyle başlayan, Arap-Fars geleneğine dayanan ve Anadolu'da yaklaşık 600 yıl süren saray ve aydın zümre edebiyatı. AYT'de her yıl ortalama 3-4 soru çıkıyor.",
+ "tree": [
+  {
+   "title": "Genel özellikler",
+   "html": "<ul><li>Türklerin İslamiyet'i kabulüyle başlayan, Arap-Fars geleneğine dayanan, Anadolu'da yaklaşık 600 yıl süren edebiyat.</li><li>Şiirler <b>divan</b> adı verilen defterlerde toplandığı için bu adı alır. Adı ilk kez <b>Ömer Seyfettin ve Ali Canip</b> kullandı.</li><li>Diğer adları: klasik Türk edebiyatı, saray / yüksek zümre / havas / Enderun edebiyatı, eski edebiyat, Osmanlı edebiyatı.</li><li>Şiir ön plandadır, nesir ikinci plandadır (eskiden “şiir ve inşa” denirdi).</li><li>Nazım birimi çoğunlukla <b>beyit</b>, ölçü <b>aruz</b>.</li><li>Tam ve zengin kafiye, redif; <b>göz için kafiye</b> anlayışı.</li><li>Şair mahlasını son beyitte söyler.</li><li><b>Konu değil, konunun işlenişi</b> önemlidir; <b>parça güzelliği</b> esastır.</li><li>Şiirlere başlık konmaz; redif, kafiye, tür ya da nazım biçimine göre adlandırılır.</li><li>Genelde <b>sanat için sanat</b>; aşk, doğa, din, tasavvuf, ölüm, şarap işlenir. Nabi ve Bağdatlı Ruhi toplumsal konulara da girer.</li><li>Dil: Arapça-Farsça sözcük ve tamlamalarla yüklü <b>Osmanlı Türkçesi</b>.</li><li>Duygular <b>mazmun</b>larla anlatılır; sevgili tipi ortaktır.</li><li>Üstatlar örnek alınır: <b>nazirecilik</b> geleneği.</li></ul><p><b>Kaynakları:</b> Kur'an, hadisler, kısas-ı enbiya, evliya menkıbeleri, tasavvuf, Firdevsi'nin <i>Şehnâme</i>'si, İslam tarihi, Hint-İran efsaneleri, çağın bilimleri, gelenekler, deyim ve atasözleri.</p><p><b>Bir divanın iç düzeni:</b> dibace (ön söz) → kasideler → tarihler → mesneviler → musammatlar → gazeller → mukattaat (kıta, rubai, tuyuğ).</p>"
+  },
+  {
+   "title": "Divan Şiiri",
+   "children": [
+    {
+     "title": "Kavramlar ve mazmunlar",
+     "html": "<ul><li><b>Âşık:</b> seven; derdinden hoşnuttur, vuslatı (kavuşmayı) bilmez.</li><li><b>Maşuk:</b> sevilen; vefasız, eziyet eden, merhametsiz. Sanem, peri, canan, saki gibi adları vardır.</li><li><b>Rakip:</b> âşıkla yarışan, sevgiliye ortak olan kişi.</li><li><b>Nazire:</b> bir şiire aynı ölçü, uyak ve redifle yazılan benzer şiir. Alay amaçlısına <b>tehzil</b> denir.</li><li><b>Mısra-ı azade:</b> bir şiire bağlı olmayan tek dize.</li><li><b>Mısra-ı berceste (şah mısra):</b> vecize gibi dillere düşmüş dize. “Hâlini bilmez perişanın perişan olmayan” (Ahmet Paşa), “O mâhîler ki derya içredir deryayı bilmezler” (Hayali).</li><li><b>Mazmun:</b> belli bir kavramı çağrıştıran kalıplaşmış söz; modern şiirdeki imgenin karşılığı.</li></ul><p><b>Sık görülen mazmunlar:</b></p><ul><li>servi, elif, tûbâ → boy</li><li>yay, keman, hilal → kaş</li><li>ok, mızrak, nâvek → kirpik</li><li>kılıç, hançer → gamze, yan bakış</li><li>gonca, nokta, mim → ağız</li><li>lâl, şeker, yakut → dudak</li><li>inci, dür → diş</li><li>gül → yüz</li><li>sümbül, yılan, halka → saç</li><li>nergis → göz</li><li>mum (şem) → sevgili, pervane → âşık</li><li>gül → sevgili, bülbül → âşık</li></ul>"
+    },
+    {
+     "title": "Nazım biçimleri",
+     "children": [
+      {
+       "title": "Beyitle yazılanlar",
+       "children": [
+        {
+         "title": "Gazel",
+         "html": "<ul><li>5-15 beyit; kafiye <b>aa ba ca da</b>. En yaygın nazım biçimi.</li><li>Aşk, şarap, güzellik başta olmak üzere felsefi, dinî konular da işlenir. Kaynağı Arap şiiri.</li><li>Beyitler arasında genelde konu bütünlüğü yoktur.</li><li>İlk beyit <b>matla</b>, ikinci <b>hüsn-i matla</b>, son beyit <b>makta</b>, sondan bir önceki <b>hüsn-i makta</b>; en güzel beyit <b>beytü'l-gazel / şah beyit</b>. Mahlas makta ya da hüsn-i maktada.</li><li>Bütün beyitlerde aynı konu → <b>yek-ahenk</b>; bütün beyitler aynı güzellikte → <b>yek-avaz</b>; iç uyaklı → <b>musammat gazel</b>.</li><li>Konusuna göre: âşıkane, rindane, şuhane, hakîmane (hikemî).</li><li>Gazel şairleri: Fuzuli, Baki, Nedim, Necati, Şeyhülislam Yahya, Naili, Şeyh Galip.</li></ul>"
+        },
+        {
+         "title": "Kaside",
+         "html": "<ul><li>33-99 beyit; kafiye gazel gibi: aa ba ca.</li><li>Birini övmek ya da yermek için yazılır.</li><li>Redifine göre (Su Kasidesi, Kerem Kasidesi) ya da konusuna göre (tevhit, münacat, naat, methiye) adlandırılır.</li><li>En güzel beyit <b>beytü'l-kasîd</b>, mahlas beyti <b>taç beyit</b>.</li><li>Kaside şairleri: Ahmet Paşa, Baki, Fuzuli, <b>Nef'i</b> (en büyüğü), Nedim.</li></ul><p><b>Bölümleri:</b></p><ol><li><b>Nesib / teşbib:</b> giriş; doğa ya da olay tasviri. Kaside adını buradan alır: bahariye, şitaiye, ıydiye, ramazaniye...</li><li><b>Girizgâh:</b> asıl konuya geçilen tek beyit</li><li><b>Methiye:</b> asıl bölüm, övgü</li><li><b>Tegazzül:</b> kaside içindeki gazel (her kasidede yok)</li><li><b>Fahriye:</b> şairin kendini övdüğü bölüm</li><li><b>Dua:</b> övülen kişiye dua</li></ol>"
+        },
+        {
+         "title": "Mesnevi",
+         "html": "<ul><li>Kafiye <b>aa bb cc</b>; her beyit kendi içinde kafiyeli, yazması kolay.</li><li>Beyit sayısı sınırsız; divan edebiyatının <b>en uzun</b> biçimi. İran edebiyatından alındı.</li><li>Aşk, savaş, din, tasavvuf, öğüt konularını işler; roman ve hikâyenin işlevini görür.</li><li><b>Hamse:</b> beş mesneviden oluşan eser grubu. İlk hamse <b>Ali Şir Nevai</b>, Anadolu'da ilk <b>Hamdullah Hamdi</b>. Diğer hamse sahipleri: Taşlıcalı Yahya, Nevizade Atai, Lamii Çelebi.</li></ul><p><b>Bölümleri:</b> dibace → tevhit → münacat → naat → miraciye → medh-i çihâr-yâr (dört halife) → methiye → sebeb-i telif → âğâz-ı dâstan (asıl hikâye) → hatime.</p><p><b>Konularına göre örnekler:</b></p><ul><li>Aşk: Leyla vü Mecnun, Hüsrev ü Şirin, Yusuf u Züleyha</li><li>Din-tasavvuf: Mesnevi (Mevlana), Vesiletü'n-Necat (Süleyman Çelebi), Hüsn ü Aşk</li><li>Öğretici: Kutadgu Bilig (ilk mesnevi), Hayriyye (Nabi)</li><li>Tören: Surname (Vehbi)</li><li>Destan: Şehnâme (Firdevsi)</li><li>Eleştiri: Harnâme (Şeyhi)</li></ul>"
+        },
+        {
+         "title": "Kıt'a",
+         "html": "<ul><li>Genelde 2 beyit (12 beyte kadar çıkabilir); kafiye <b>xa xa</b>.</li><li>Matla beyti yoktur, genelde mahlas kullanılmaz.</li><li>Beyitler arasında anlam bütünlüğü vardır.</li><li>Hikmet, nükte, eleştiri gibi konularda yazılır.</li></ul>"
+        },
+        {
+         "title": "Müstezat",
+         "html": "<ul><li>Gazelin özel biçimidir; konu bakımından gazelden farkı yoktur.</li><li>Uzun dizelere kısa bir dize eklenir; kısa dizelere <b>ziyade</b> denir.</li><li>Sözcük anlamı “artmış, çoğalmış”.</li></ul>"
+        }
+       ]
+      },
+      {
+       "title": "Dörtlükle yazılanlar",
+       "children": [
+        {
+         "title": "Rubai",
+         "html": "<ul><li>Tek dörtlük, kafiye <b>aaxa</b>; kendine özgü 24 aruz kalıbıyla yazılır.</li><li>İran edebiyatından alındı. Felsefi, tasavvufi konular; az sözle çok şey söylemek.</li><li>Genelde mahlassızdır, divanların sonunda “rubaiyat” başlığıyla yer alır.</li><li>Usta: <b>Ömer Hayyam</b>; Mevlana, Azmizade Haleti, Nabi, Nedim; Cumhuriyet'te Yahya Kemal ve Arif Nihat Asya.</li></ul>"
+        },
+        {
+         "title": "Tuyuğ",
+         "html": "<ul><li><b>Türklerin divan şiirine kazandırdığı</b> biçim; tek dörtlük, aaxa.</li><li>Maniye benzer, <b>cinaslı kafiye</b> kullanılır. Aruzun özel bir kalıbıyla yazılır.</li><li>16. yüzyıldan sonra neredeyse hiç yazılmadı.</li><li>Usta: <b>Kadı Burhaneddin</b>; Nesimi, Ali Şir Nevai.</li></ul>"
+        },
+        {
+         "title": "Şarkı",
+         "html": "<ul><li><b>Türklerin bulduğu</b> biçim; bestelenmek için yazılır, 3-5 bent.</li><li>Tekrarlanan dizeye <b>nakarat</b>, her bendin 3. dizesine <b>miyan</b> denir.</li><li>Kafiye: aAaA, bbbA, cccA... Koşmaya benzer.</li><li>Usta: <b>Nedim</b>; Enderunlu Vasıf, Yahya Kemal.</li></ul>"
+        },
+        {
+         "title": "Murabba",
+         "html": "<ul><li>Dörder dizelik <b>3-7 bent</b>; kafiye aaaa, bbba, ccca.</li><li>Her konuda yazılır; bazen 4. dizeler nakarat olur.</li><li>Murabba bir nazım <b>biçimidir</b>, tür değildir (2026 sorusu).</li><li>Şairleri: Nedim, Fuzuli, Namık Kemal.</li></ul>"
+        }
+       ]
+      },
+      {
+       "title": "Bentle yazılanlar",
+       "children": [
+        {
+         "title": "Terkibibent",
+         "html": "<ul><li>5-10 bent, her bent 5-10 beyit.</li><li>Bentlerin sonundaki <b>vasıta beyitleri her bentte değişir</b>.</li><li>Dinî, felsefi, sosyal eleştiri ve mersiye konuları.</li><li>Ünlü örnekler: <b>Baki'nin Kanuni Mersiyesi</b>, <b>Bağdatlı Ruhi'nin Terkib-i Bendi</b>, Ziya Paşa'nın Terkib-i Bendi, Taşlıcalı Yahya'nın Şehzade Mustafa Mersiyesi.</li></ul>"
+        },
+        {
+         "title": "Terciibent",
+         "html": "<ul><li>Biçimce terkibibente benzer; farkı <b>vasıta beytinin aynen tekrarlanmasıdır</b>.</li><li>Allah'ın kudreti, evrenin sonsuzluğu gibi dinî-tasavvufi konular.</li><li>En güzel örnek: <b>Ziya Paşa'nın Terci-i Bendi</b>.</li></ul>"
+        },
+        {
+         "title": "Diğer musammatlar",
+         "html": "<ul><li>3 dizelik bent: müselles</li><li>4: terbi, tastir</li><li>5: muhammes, tahmis, tardiyye</li><li>6: müseddes</li><li>7: müsebba</li><li>8: müsemmen</li><li>9: mütessa</li><li>10: muaşşer</li></ul>"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Nazım türleri",
+     "html": "<ul><li><b>Tevhit:</b> Allah'ın birliğini anlatır.</li><li><b>Münacat:</b> Allah'a yalvarış, yakarış.</li><li><b>Naat:</b> Hz. Muhammed'i över (Fuzuli'nin Su Kasidesi).</li><li><b>Methiye:</b> devlet büyüklerini över.</li><li><b>Hicviye:</b> bir kişiyi ya da kurumu yerer (Nef'i).</li><li><b>Mersiye:</b> ölüm üzerine ağıt (Baki'nin Kanuni Mersiyesi).</li><li>Diğerleri: bahariye, ıydiye, şitaiye, ramazaniye.</li></ul><p>Tevhit, münacat ve naat divanların başında yer alır, genellikle kaside biçimiyle yazılır. Mersiyeler genelde terkibibenttir.</p><p><b>İpucu:</b> Allah'ın sıfatları anlatılıyorsa tevhit, “beni bağışla, yardım et” diye yalvarılıyorsa münacat.</p><p><b>Divana özgü diğer eserler:</b></p><ul><li><b>Şehrengiz:</b> bir şehrin güzellerini anlatır; ilk örnek Mesihi (Edirne).</li><li><b>Surname:</b> düğün, sünnet şenlikleri (Vehbi, Nabi).</li><li><b>Sakiname:</b> içki meclisi.</li><li><b>Hilye:</b> Peygamber'in dış görünüşü (Hakani Mehmet Bey).</li><li><b>Mevlit:</b> Peygamber'in doğumu (Süleyman Çelebi).</li><li><b>Siyer:</b> Peygamber'in hayatı.</li></ul>"
+    },
+    {
+     "title": "Akımlar ve tarzlar",
+     "children": [
+      {
+       "title": "Türkî-i Basit",
+       "html": "<ul><li>15-16. yy. Arapça-Farsçadan kaçınıp sade Türkçe kullanma.</li><li>Mazmunlar yerine halk şiirinin deyim ve benzetmeleri; aruz ve divan biçimleri korunur.</li><li>Öncü <b>Aydınlı Visali</b>; en güçlü temsilciler <b>Edirneli Nazmi, Tatavlalı Mahremi</b>.</li><li>Büyük şairlerden ilgi görmedi, güçlü eser veremedi.</li></ul>"
+      },
+      {
+       "title": "Sebk-i Hindi",
+       "html": "<ul><li>17-18. yy. Hint üslubu; Hindistan'a giden İranlı şairlerin açtığı çığır.</li><li>Kısa ve özlü ama <b>kapalı, girift</b> anlam; geniş hayal, <b>yeni mazmunlar</b>, mantığı zorlayan abartı.</li><li>Temsilciler: <b>Neşati, Naili, Fehim, Şeyh Galip</b>. Nef'i ve Nedim kısmen etkilendi.</li></ul>"
+      },
+      {
+       "title": "Hikemî tarz",
+       "html": "<ul><li>17. yy. Nabi ekolü de denir. Düşünce, öğüt ve hikmet ön planda; okuru aydınlatmak amaç.</li><li>Kurucusu ve en güçlüsü <b>Nabi</b>; sonra <b>Koca Ragıp Paşa</b>.</li><li>Tanzimat'ta Ziya Paşa ve Namık Kemal'i etkiledi.</li></ul>"
+      },
+      {
+       "title": "Mahallîleşme",
+       "html": "<ul><li>16. yy sonrası, 18. yy'da zirve. Divan şiirinin soyut dünyasına tepki.</li><li>Yerli hayat, halk deyimleri, İstanbul'un semtleri, eğlenceleri; sade Türkçe.</li><li>Habercisi <b>Baki</b>, zirvesi <b>Nedim</b>, sonra <b>Enderunlu Vasıf</b>.</li><li>Âşık tarzı ile divan şiirinin birleşimi gibidir.</li></ul>"
+      },
+      {
+       "title": "Üçünü ayırt etme (2026 sorusu)",
+       "html": "<ul><li>Anlamı, düşünceyi önceleyen → <b>hikemî</b></li><li>Anlam ön planda ama kapalı, yeni mazmunlu → <b>sebk-i hindi</b></li><li>Konuşma diline yaslanan, açık → <b>mahallîleşme</b></li></ul>"
+      }
+     ]
+    },
+    {
+     "title": "Şairler",
+     "children": [
+      {
+       "title": "13. yüzyıl",
+       "children": [
+        {
+         "title": "Hoca Dehhani",
+         "html": "<p class=\"life\">13. yy · Horasan'dan Anadolu'ya geldi</p><ul><li><b>Bilinen ilk divan şairi.</b></li><li>İran etkisiyle din dışı, lirik şiirler yazdı; ana teması aşk.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Divan</li><li>Selçuk Şehnamesi (Farsça, III. Alaattin Keykubat için)</li></ul>",
+         "author": true
+        },
+        {
+         "title": "Mevlana Celaleddin Rumi",
+         "html": "<p class=\"life\">1207-1273 · Belh'te doğdu, Konya'da yaşadı</p><ul><li>Tasavvuf edebiyatının en etkili isimlerinden; Mevlevilik onun anlayışına dayanır.</li><li>Şems-i Tebrizi'nin etkisiyle tasavvufa yöneldi.</li><li>Allah aşkını ve engin hoşgörüyü işledi. Eserlerini birkaç Türkçe beyit dışında <b>Farsça</b> yazdı.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Mesnevi</b> (26.000 beyit, Farsça)</li><li>Divan-ı Kebir (Farsça)</li></ul>",
+         "author": true
+        },
+        {
+         "title": "Sultan Veled",
+         "html": "<p class=\"life\">1224-1312</p><ul><li>Mevlana'nın oğlu, <b>Mevlevi tarikatının kurucusu</b>.</li><li>Farsça yazdı ama tasavvufu yaymak için sade Türkçe şiirler de söyledi.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Divan (gazellerin çoğu Mevlana'ya nazire)</li><li><b>Velednâme</b> (İbtidânâme)</li><li>Rebâbnâme</li><li>İntihânâme</li></ul>",
+         "author": true
+        }
+       ]
+      },
+      {
+       "title": "14. yüzyıl",
+       "children": [
+        {
+         "title": "Şeyyad Hamza",
+         "html": "<p class=\"life\">13-14. yy</p><ul><li>Dinî-tasavvufi ve lirik şiirler; Yunus tarzının habercisi.</li><li>Hem aruz hem hece kullandı.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Yusuf u Züleyha</b> (divan edebiyatının ilk Yusuf u Züleyha mesnevisi)</li></ul>",
+         "author": true
+        },
+        {
+         "title": "Gülşehri",
+         "html": "<p class=\"life\">1250-1335</p><ul><li>Farsça ve Arapça bildiği hâlde <b>Türkçe</b> yazdı; Türkçenin üstünlüğünü savundu.</li><li>Ahi Evran'dan sonra Ahilik postuna oturdu.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Mantıku't-Tayr</b>: Feridüddin Attar'dan serbest çeviri mesnevi; otuz kuşun Hüdhüd rehberliğinde Simurg'u (Allah'ı) arayışı. Kelile ve Dimne ile Mesnevi'den eklemeler yaptı.</li><li>Feleknâme (Farsça mesnevi)</li></ul>",
+         "author": true
+        },
+        {
+         "title": "Kadı Burhaneddin",
+         "html": "<p class=\"life\">1344-1398 · Sivas hükümdarı</p><ul><li>Kadı, vezir, sonra Sivas'ta sultan oldu.</li><li>Azerbaycan Türkçesiyle yazdı; aruz ve hece kullandı.</li><li><b>Tuyuğun en önemli şairi.</b></li></ul><p class=\"wk\">Eserleri</p><ul><li>Türkçe Divan</li></ul>",
+         "author": true
+        },
+        {
+         "title": "Ahmedi",
+         "html": "<p class=\"life\">1334?-1413</p><ul><li>Bilim insanı olarak yetişti (tıp, astronomi...).</li><li>Devrinin en çok eser veren şairi; <b>divan şiirinin ilk başarılı şairi</b>.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Divan</li><li><b>İskendernâme</b> (din, tıp, siyaset, astronomi içeren mesnevi)</li><li><b>Cemşid ü Hurşid</b></li></ul>",
+         "author": true
+        },
+        {
+         "title": "Seyyid Nesimi",
+         "html": "<p class=\"life\">?-1404?</p><ul><li>Azerbaycan sahası; dili sade.</li><li><b>Hurufi</b>; bu inancı yüzünden Halep'te derisi yüzülerek öldürüldü.</li><li>Tuyuğlarıyla da ünlü; Bektaşi şairlerini etkiledi.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Türkçe Divan</li><li>Farsça Divan</li></ul>",
+         "author": true
+        },
+        {
+         "title": "Âşık Paşa",
+         "html": "<p class=\"life\">1272-1333</p><ul><li>Yunus Emre etkisi; hem hece hem aruz.</li><li>Edebî dilin Türkçe olması için bilinçli çaba gösterdi.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Garipnâme</b>: Türklere tasavvufu öğretmek için yazılmış mesnevi</li></ul>",
+         "author": true
+        }
+       ]
+      },
+      {
+       "title": "15. yüzyıl",
+       "children": [
+        {
+         "title": "Ali Şir Nevai",
+         "html": "<p class=\"life\">1441-1501 · Çağatay sahası</p><ul><li><b>Çağatay edebiyatının en büyük şairi</b>; Hüseyin Baykara'nın veziri.</li><li>Bilinçli dil milliyetçisi; 30'a yakın eser.</li><li><b>Türk edebiyatında ilk hamse sahibi.</b></li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Muhakemetü'l-Lugateyn</b>: Türkçeyi Farsçayla karşılaştırıp üstün tutar</li><li><b>Mecalisü'n-Nefais</b>: ilk şairler tezkiresi</li><li>Dört divan (3 Türkçe, 1 Farsça)</li><li>Hamse</li></ul>",
+         "author": true
+        },
+        {
+         "title": "Şeyhi",
+         "html": "<p class=\"life\">?-1431? · asıl adı Sinan, hekim</p><ul><li>İran'da tasavvuf ve tıp okudu; Hacı Bayram Veli'ye bağlanıp Şeyhi mahlasını aldı.</li><li>Anadolu'da divan edebiyatının kurucularından.</li><li>Çelebi Sultan Mehmet'i tedavi edince Tokuzlu köyü tımar verildi; yolda soyulunca <b>Harnâme</b>'yi yazdı.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Hüsrev ü Şirin</b> (mesnevi)</li><li><b>Harnâme</b> (126 beyitlik hiciv mesnevisi; olmayacak umutlara kapılıp elindekini yitirenleri yerer)</li><li>Divan</li></ul>",
+         "author": true
+        },
+        {
+         "title": "Ahmet Paşa",
+         "html": "<p class=\"life\">?-1497</p><ul><li>Fatih'in hocası, veziri, sohbet arkadaşı.</li><li>Fatih'in öfkesinden <b>“Kerem” redifli kasidesiyle</b> kurtuldu.</li><li>Nazireleriyle ünlü; şiirleri Herat'ta bile okundu. Ebced ile tarih düşürmede usta.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Divan (tek eseri)</li></ul>",
+         "author": true
+        },
+        {
+         "title": "Necati",
+         "html": "<p class=\"life\">?-1509</p><ul><li>Kastamonu'da nakkaşken şiirleriyle tanınıp saraya alındı.</li><li>Sade halk Türkçesi, <b>deyim ve atasözleri</b>; “döne döne” redifli gazeli ünlü.</li><li>“Hüsrev-i Rum” (Anadolu şairlerinin sultanı) denir; Fuzuli ve Baki'yi etkiledi.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Divan (tek eseri)</li></ul>",
+         "author": true
+        },
+        {
+         "title": "Süleyman Çelebi",
+         "html": "<p class=\"life\">1351-1422</p><ul><li>Bursa Ulu Camii imamı.</li><li>İranlı bir vaizin Hz. Muhammed ile Hz. İsa arasında fark olmadığını söylemesine karşılık eserini yazdı.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Vesiletü'n-Necat</b> (Mevlit); mevlit geleneğini başlattı</li></ul>",
+         "author": true
+        },
+        {
+         "title": "Ahmed-i Dai",
+         "html": "<p class=\"life\">15. yy</p><ul><li>Çelebi Mehmet ve II. Murat döneminde yaşadı.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Çengnâme</b> (tasavvufi mesnevi)</li></ul>",
+         "tag": "ek",
+         "author": true
+        },
+        {
+         "title": "Hamdullah Hamdi",
+         "html": "<p class=\"life\">15. yy · Akşemseddin'in oğlu</p><ul><li><b>Anadolu sahasının ilk hamse sahibi.</b></li><li>Molla Cami'den etkilenip millî ve mahallî ögelerle yeniden kurguladı.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Yusuf u Züleyha</b> (en tanınmış eseri)</li></ul>",
+         "tag": "ek",
+         "author": true
+        },
+        {
+         "title": "Mesihi",
+         "html": "<p class=\"life\">15-16. yy</p><ul><li>Lirik, zarif şiirleriyle tanınır.</li></ul><p class=\"wk\">Eserleri</p><ul><li>İlk <b>şehrengiz</b> (Edirne)</li><li>Bahariye kasidesi</li></ul>",
+         "tag": "ek",
+         "author": true
+        }
+       ]
+      },
+      {
+       "title": "16. yüzyıl",
+       "children": [
+        {
+         "title": "Fuzuli",
+         "html": "<p class=\"life\">1495-1556 · Kerbela/Bağdat</p><ul><li>Azerbaycan Türkçesiyle yazdı; Arapça ve Farsça da biliyordu.</li><li><b>Divan şiirinin en lirik şairi.</b> “İlimsiz şiir temelsiz duvar gibidir.”</li><li>Aşk acısından hoşnuttur, vuslatı istemez; mecazi aşktan hakiki aşka.</li><li>Halk şairlerini de etkiledi. Leyla vü Mecnun'u Taşlıcalı Yahya'nın teşvikiyle yazdı.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Leyla vü Mecnun</b> (en ünlü mesnevi)</li><li><b>Su Kasidesi</b> (naat)</li><li><b>Beng ü Bade</b> (afyon ile şarabın münazarası)</li><li><b>Hadikatü's-Süeda</b> (mensur, Kerbela olayı)</li><li><b>Şikâyetname</b> (mensur mektup)</li><li>Rind ü Zahid, Sıhhat ü Maraz (Farsça)</li><li>Türkçe, Farsça ve Arapça divanlar</li></ul>",
+         "author": true
+        },
+        {
+         "title": "Baki",
+         "html": "<p class=\"life\">1526-1600</p><ul><li>Kanuni döneminde kadılık, kazaskerlik yaptı; şeyhülislam olamadı.</li><li><b>Sultanü'ş-şuara</b> (şairler sultanı).</li><li>Tasavvufa yer vermez; aşk, doğa, eğlence, devrin ihtişamı. Söyleyiş güzelliği ve ahenk.</li><li>Mahallîleşmenin habercisi.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Divan (rindane gazeller)</li><li><b>Kanuni Mersiyesi</b> (terkibibent)</li></ul>",
+         "author": true
+        },
+        {
+         "title": "Bağdatlı Ruhi",
+         "html": "<p class=\"life\">?-1605</p><ul><li>Fuzuli etkisinde; sade dil, rindane ve âşıkane hava.</li><li>Sosyal aksaklıkları eleştirdi; Ziya Paşa ve Muallim Naci ona nazire yazdı.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Divan</li><li><b>Terkib-i Bent</b> (en önemli eseri)</li></ul>",
+         "author": true
+        },
+        {
+         "title": "Taşlıcalı Yahya",
+         "html": "<p class=\"life\">?-1582</p><ul><li>Mesnevileriyle tanınır; <b>hamse sahibi</b>.</li><li>Fuzuli'yi Leyla vü Mecnun'u yazmaya teşvik etti.</li><li>Şehzade Mustafa'nın idamı üzerine padişahı ve Rüstem Paşa'yı eleştirdi.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Şehzade Mustafa Mersiyesi</b> (terkibibent)</li><li><b>Şah u Geda</b> (özgün konu)</li><li>Yusuf u Züleyha</li><li>Gencine-i Raz, Gülşen-i Envar</li></ul>",
+         "author": true
+        },
+        {
+         "title": "Hayali",
+         "html": "<p class=\"life\">?-1557</p><ul><li>Tasavvufi, lirik gazeller.</li><li>Mısra-ı berceste: “O mâhîler ki derya içredir deryayı bilmezler.”</li></ul><p class=\"wk\">Eserleri</p><ul><li>Divan</li></ul>",
+         "tag": "ek",
+         "author": true
+        },
+        {
+         "title": "Zati",
+         "html": "<p class=\"life\">1471-1546</p><ul><li>Kanuni dönemi; kelime oyunları ve nükteleriyle tanınır.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Divan</li><li>Şem ü Pervane</li></ul>",
+         "tag": "ek",
+         "author": true
+        },
+        {
+         "title": "Lamii Çelebi",
+         "html": "<p class=\"life\">?-1532</p><ul><li>Bursalı; çok eser veren şair, hamse sahibi sayılır.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Bursa şehrengizi</li><li>Vamık u Azra, Vis ü Ramin</li></ul>",
+         "tag": "ek",
+         "author": true
+        }
+       ]
+      },
+      {
+       "title": "17. yüzyıl",
+       "children": [
+        {
+         "title": "Nef'i",
+         "html": "<p class=\"life\">1575-1633</p><ul><li><b>Kasidenin ve hicvin en büyük şairi.</b></li><li>Överken göklere çıkaran, yererken yerin dibine batıran abartılı üslup; ağır dil, ses unsuruna önem.</li><li>Hicivleri yüzünden IV. Murat döneminde öldürüldü.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Türkçe Divan</li><li>Farsça Divan</li><li><b>Siham-ı Kaza</b> (Kaza Okları; hicivleri)</li></ul>",
+         "author": true
+        },
+        {
+         "title": "Nabi",
+         "html": "<p class=\"life\">1642-1712</p><ul><li><b>Hikemî tarzın kurucusu.</b> Atasözü ve hikmetli sözler; sade ve öğretici.</li><li>Altı padişah dönemi gördü, toplumsal aksaklıkları eleştirdi.</li><li>Güzelden çok doğrunun peşinde.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Divan</li><li><b>Hayriyye</b> (oğlu Ebulhayr'a öğütler)</li><li><b>Hayrabad</b> (mesnevi)</li><li><b>Tuhfetü'l-Harameyn</b> (hac yolculuğu)</li><li>Surname</li></ul>",
+         "author": true
+        },
+        {
+         "title": "Şeyhülislam Yahya",
+         "html": "<p class=\"life\">1561-1644</p><ul><li>Rindane gazelleriyle tanınır; Baki'nin yolunu sürdürdü.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Divan</li></ul>",
+         "tag": "ek",
+         "author": true
+        },
+        {
+         "title": "Naili",
+         "html": "<p class=\"life\">?-1666</p><ul><li><b>Sebk-i hindi</b>nin önemli temsilcisi; kapalı, derin anlamlı gazeller.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Divan</li></ul>",
+         "tag": "ek",
+         "author": true
+        },
+        {
+         "title": "Neşati",
+         "html": "<p class=\"life\">?-1674</p><ul><li>Mevlevi şair; <b>sebk-i hindi</b> temsilcisi.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Divan</li></ul>",
+         "tag": "ek",
+         "author": true
+        }
+       ]
+      },
+      {
+       "title": "18. yüzyıl",
+       "children": [
+        {
+         "title": "Nedim",
+         "html": "<p class=\"life\">1680-1730 · İstanbul</p><ul><li><b>Lale Devri</b>nin şairi; III. Ahmet ve Damat İbrahim Paşa'nın gözdesi, Patrona Halil İsyanı sırasında öldü.</li><li>Dinî konulara yer vermez; İstanbul, eğlence, Sadabad.</li><li><b>Mahallîleşme</b>nin zirvesi; İstanbul Türkçesi, halk deyimleri.</li><li>Gazel ve <b>şarkının</b> ustası; hece ölçüsüyle bir türkü yazdı.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Divan</li><li>Sahaifü'l-Ahbar ve Ayni Tarihi (çeviri)</li></ul>",
+         "author": true
+        },
+        {
+         "title": "Şeyh Galip",
+         "html": "<p class=\"life\">1757-1799 · Galata Mevlevihanesi şeyhi</p><ul><li>24 yaşında divan sahibi, 26 yaşında Hüsn ü Aşk'ı tamamladı.</li><li><b>Sebk-i hindi</b> temsilcisi; özgün ve zengin hayaller.</li><li><b>Divan şiirinin son büyük üstadı.</b></li></ul><p class=\"wk\">Eserleri</p><ul><li>Divan</li><li><b>Hüsn ü Aşk</b>: alegorik, tasavvufi mesnevi. Sevgioğulları kabilesinden Hüsn ile Aşk; Aşk, Kalp ülkesinden kimyayı getirmek için yola çıkar, kuyuya düşer, cadılarla karşılaşır, Sühan (söz) ona yardım eder; sonunda aradığının kendi içinde olduğunu anlar. Nabi'nin Hayrabad'ını övenlere cevap olarak yazıldı.</li></ul>",
+         "author": true
+        },
+        {
+         "title": "Koca Ragıp Paşa",
+         "html": "<p class=\"life\">1699-1763 · sadrazam</p><ul><li><b>Hikemî tarz</b>ın Nabi'den sonraki en önemli temsilcisi.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Divan</li><li>Sefinetü'r-Ragıb</li></ul>",
+         "tag": "ek",
+         "author": true
+        },
+        {
+         "title": "Sünbülzade Vehbi",
+         "html": "<p class=\"life\">1719-1809</p><ul><li>Öğretici ve mizahi eserler.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Lütfiyye</b> (oğluna öğütler)</li><li>Surname</li><li>Tuhfe-i Vehbi (Farsça-Türkçe sözlük)</li></ul>",
+         "tag": "ek",
+         "author": true
+        }
+       ]
+      },
+      {
+       "title": "19. yüzyıl",
+       "children": [
+        {
+         "title": "Keçecizade İzzet Molla",
+         "html": "<p class=\"life\">1785-1829</p><ul><li>Divan şiirinin Tanzimat'tan önceki son üstadı.</li><li>Nef'i, Nedim, Şeyh Galip ve Fuzuli etkisi; hece ile türküler de yazdı.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Mihnet-i Keşan</b> (Keşan'a sürgününü anlatan mesnevi)</li><li>Gülşen-i Aşk</li></ul>",
+         "author": true
+        },
+        {
+         "title": "Enderunlu Vasıf",
+         "html": "<p class=\"life\">1759-1824</p><ul><li>Halk ağzı, hatta kadınlara özgü söyleyiş kullandı.</li><li><b>Mahallîleşme</b>yi genişletti; çok sevilen şarkıları var. Tekniği kusurlu sayılır.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Divan</li></ul>",
+         "author": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Divan Nesri",
+   "children": [
+    {
+     "title": "Özellikler",
+     "html": "<ul><li>Konudan çok söyleyiş güzelliği önemlidir.</li><li>Cümleler uzun; noktalama ve paragraf yok.</li><li>Arapça-Farsça sözcük ve tamlamalar, söz sanatları yoğun.</li><li><b>Seci</b> (düzyazıda iç uyak) sık kullanılır.</li></ul>"
+    },
+    {
+     "title": "Nesir çeşitleri",
+     "children": [
+      {
+       "title": "Sade nesir",
+       "html": "<ul><li>Halkın konuşma diline yakın, süssüz.</li><li>Dinî eserler, menkıbeler, halk hikâyeleri, anonim tarihler.</li><li>Örnek: Mercimek Ahmet <i>Kabusname</i> çevirisi, Âşıkpaşazade Tarihi, Dede Korkut.</li></ul>"
+      },
+      {
+       "title": "Orta nesir",
+       "html": "<ul><li>Hem halk diline hem süslü dile yakın; bilgi vermek amaçlı.</li><li>Tarih, coğrafya, biyografi, ahlak eserleri.</li><li>Örnek: Evliya Çelebi, Kâtip Çelebi, Naima.</li></ul>"
+      },
+      {
+       "title": "Süslü nesir (inşa)",
+       "html": "<ul><li>Sanat amaçlı; Arapça-Farsça yoğun, seci ve sanatlarla dolu.</li><li>Kurucusu <b>Sinan Paşa</b> (Tazarruname); diğer temsilciler <b>Nergisi ve Veysi</b>.</li></ul>"
+      }
+     ]
+    },
+    {
+     "title": "Nesir türleri",
+     "html": "<ul><li><b>Tezkire:</b> şairlerin biyografileri. İlk: Nevai <i>Mecalisü'n-Nefais</i>; Anadolu'da ilk: Sehi Bey <i>Heşt Bihişt</i>; Latifi, Âşık Çelebi.</li><li><b>Siyasetname:</b> devlet yönetimi öğütleri. İlk örnek <i>Kutadgu Bilig</i> (manzum).</li><li><b>Seyahatname:</b> gezi yazısı (Evliya Çelebi, Seydi Ali Reis <i>Mir'atü'l-Memalik</i>).</li><li><b>Sefaretname:</b> elçilik raporu (Yirmisekiz Çelebi Mehmet, <i>Paris Sefaretnamesi</i>).</li><li><b>Münşeat:</b> mektup örnekleri.</li><li><b>Tarih ve vakayiname:</b> Naima, Âşıkpaşazade.</li><li><b>Menakıpname:</b> din büyüklerinin hayatları.</li></ul>"
+    },
+    {
+     "title": "Yazarlar",
+     "children": [
+      {
+       "title": "Sinan Paşa",
+       "html": "<p class=\"life\">15. yy</p><ul><li><b>Süslü nesrin kurucusu.</b></li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Tazarruname</b> (Allah'a yakarış)</li><li>Maarifname</li></ul>",
+       "author": true
+      },
+      {
+       "title": "Mercimek Ahmet",
+       "html": "<p class=\"life\">15. yy</p><ul><li>Sade nesrin örneği.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Kabusname</b> (Farsçadan çeviri, öğüt kitabı)</li></ul>",
+       "author": true
+      },
+      {
+       "title": "Sehi Bey",
+       "html": "<p class=\"life\">16. yy</p><ul><li>Anadolu'da ilk tezkireyi yazdı.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Heşt Bihişt</b></li></ul>",
+       "author": true
+      },
+      {
+       "title": "Latifi",
+       "html": "<p class=\"life\">16. yy</p><ul><li>Tezkire yazarı.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Tezkiretü'ş-Şuara</li></ul>",
+       "author": true
+      },
+      {
+       "title": "Âşık Çelebi",
+       "html": "<p class=\"life\">16. yy</p><ul><li>Tezkire yazarı.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Meşairü'ş-Şuara</li></ul>",
+       "author": true
+      },
+      {
+       "title": "Fuzuli (nesir)",
+       "html": "<p class=\"life\">16. yy</p><ul><li>Mensur eserleri de önemlidir.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Hadikatü's-Süeda</b> (Kerbela olayı)</li><li><b>Şikâyetname</b> (Kanuni'nin bağladığı maaşı alamayışını anlatan mektup)</li></ul>",
+       "author": true
+      },
+      {
+       "title": "Evliya Çelebi",
+       "html": "<p class=\"life\">17. yy</p><ul><li>Orta-sade nesir; konuşma diline yakın, renkli anlatım.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Seyahatname</b> (10 cilt)</li></ul>",
+       "author": true
+      },
+      {
+       "title": "Kâtip Çelebi",
+       "html": "<p class=\"life\">17. yy</p><ul><li>Orta nesir; bilim insanı.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Keşfü'z-Zünun</b> (kitaplar bibliyografyası)</li><li><b>Cihannüma</b> (coğrafya)</li><li><b>Mizanü'l-Hak</b></li><li>Takvimü't-Tevarih</li></ul>",
+       "author": true
+      },
+      {
+       "title": "Naima",
+       "html": "<p class=\"life\">17-18. yy</p><ul><li>İlk resmî vakanüvis; orta nesir.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Naima Tarihi</b></li></ul>",
+       "author": true
+      },
+      {
+       "title": "Veysi",
+       "html": "<p class=\"life\">17. yy</p><ul><li>Süslü nesir temsilcisi.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Habname</b></li><li>Siyer-i Nebi</li></ul>",
+       "author": true
+      },
+      {
+       "title": "Nergisi",
+       "html": "<p class=\"life\">17. yy</p><ul><li>Süslü nesir temsilcisi; ağır dil.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Hamse-i Nergisi</b></li></ul>",
+       "author": true
+      },
+      {
+       "title": "Yirmisekiz Çelebi Mehmet",
+       "html": "<p class=\"life\">18. yy</p><ul><li>Lale Devri'nde Paris elçisi.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Paris Sefaretnamesi</b></li></ul>",
+       "author": true
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cards": [
+  [
+   "Divan edebiyatında nazım birimi ve ölçü nedir?",
+   "Nazım birimi beyit, ölçü aruz."
+  ],
+  [
+   "“Divan edebiyatı” adını ilk kullananlar kimlerdir?",
+   "Ömer Seyfettin ve Ali Canip Yöntem."
+  ],
+  [
+   "Nazire nedir? Alay amaçlı olanına ne denir?",
+   "Bir şiire aynı ölçü, uyak ve redifle yazılan benzer şiir. Alay amaçlısı: tehzil."
+  ],
+  [
+   "Mısra-ı berceste nedir?",
+   "Vecize gibi dillere düşmüş, tek başına anlamlı dize (şah mısra)."
+  ],
+  [
+   "Mazmun nedir?",
+   "Belli bir kavramı çağrıştıran kalıplaşmış söz (ör. servi → boy, yay → kaş)."
+  ],
+  [
+   "Gazelin ilk, ikinci, sondan bir önceki ve son beyitlerinin adları?",
+   "Matla, hüsn-i matla, hüsn-i makta, makta."
+  ],
+  [
+   "Gazelin en güzel beytine ne denir?",
+   "Beytü'l-gazel / şah beyit."
+  ],
+  [
+   "Bütün beyitleri aynı konuyu işleyen gazele ne denir?",
+   "Yek-ahenk gazel."
+  ],
+  [
+   "Bütün beyitleri aynı güzellikte olan gazel?",
+   "Yek-avaz gazel."
+  ],
+  [
+   "Gazel ve kasidenin kafiye düzeni?",
+   "aa ba ca da..."
+  ],
+  [
+   "Mesnevinin kafiye düzeni?",
+   "aa bb cc dd... (her beyit kendi içinde kafiyeli)."
+  ],
+  [
+   "Divan edebiyatının en uzun nazım biçimi?",
+   "Mesnevi."
+  ],
+  [
+   "Kasidenin bölümlerini sırayla say.",
+   "Nesib (teşbib) → girizgâh → methiye → tegazzül → fahriye → dua."
+  ],
+  [
+   "Kasidede şairin kendini övdüğü bölüm?",
+   "Fahriye."
+  ],
+  [
+   "Kasidenin içindeki gazele ne denir?",
+   "Tegazzül."
+  ],
+  [
+   "Kasidenin mahlas beytine ne denir?",
+   "Taç beyit."
+  ],
+  [
+   "Müstezatta uzun dizelere eklenen kısa dizelere ne denir?",
+   "Ziyade."
+  ],
+  [
+   "Türklerin divan şiirine kazandırdığı iki nazım biçimi?",
+   "Tuyuğ ve şarkı."
+  ],
+  [
+   "Tuyuğun en önemli şairi?",
+   "Kadı Burhaneddin."
+  ],
+  [
+   "Rubai ve tuyuğun kafiye düzeni?",
+   "aaxa."
+  ],
+  [
+   "Şarkıda her bendin üçüncü dizesine ne denir?",
+   "Miyan (miyanhane)."
+  ],
+  [
+   "Terkibibent ile terciibent arasındaki fark?",
+   "Terkibibentte vasıta beyitleri değişir; terciibentte aynen tekrarlanır."
+  ],
+  [
+   "En ünlü terciibent kimindir?",
+   "Ziya Paşa'nın Terci-i Bendi."
+  ],
+  [
+   "Allah'ın birliğini anlatan tür?",
+   "Tevhit."
+  ],
+  [
+   "Allah'a yalvarış ve yakarış türü?",
+   "Münacat."
+  ],
+  [
+   "Hz. Muhammed'i öven tür? Ünlü örneği?",
+   "Naat. Fuzuli'nin Su Kasidesi."
+  ],
+  [
+   "Ölüm üzerine yazılan tür? Ünlü örneği?",
+   "Mersiye. Baki'nin Kanuni Mersiyesi (terkibibent)."
+  ],
+  [
+   "Hamse nedir? İlk hamse sahibi kim?",
+   "Beş mesneviden oluşan eser grubu. İlk: Ali Şir Nevai."
+  ],
+  [
+   "Anadolu'da ilk hamse sahibi?",
+   "Hamdullah Hamdi."
+  ],
+  [
+   "Sebk-i hindinin temsilcileri?",
+   "Neşati, Naili, Fehim, Şeyh Galip."
+  ],
+  [
+   "Hikemî tarzın kurucusu?",
+   "Nabi (sonra Koca Ragıp Paşa)."
+  ],
+  [
+   "Mahallîleşme akımının zirvesi?",
+   "Nedim (habercisi Baki, sonra Enderunlu Vasıf)."
+  ],
+  [
+   "Türkî-i Basit akımının öncüsü ve temsilcileri?",
+   "Öncü Aydınlı Visali; Edirneli Nazmi, Tatavlalı Mahremi."
+  ],
+  [
+   "Süslü nesrin kurucusu? Eseri?",
+   "Sinan Paşa, Tazarruname."
+  ],
+  [
+   "Harnâme kimin eseridir, konusu nedir?",
+   "Şeyhi. Olmayacak umutlara kapılıp elindekini de yitirenleri yeren hiciv mesnevisi."
+  ],
+  [
+   "Hüsrev ü Şirin (Anadolu, 15. yy) kimin?",
+   "Şeyhi."
+  ],
+  [
+   "Mantıku't-Tayr'ı Türkçeye kim çevirdi? Aslı kimin?",
+   "Gülşehri; aslı Feridüddin Attar'ın."
+  ],
+  [
+   "Garipnâme kimin?",
+   "Âşık Paşa."
+  ],
+  [
+   "İskendernâme ve Cemşid ü Hurşid kimin?",
+   "Ahmedi."
+  ],
+  [
+   "Vesiletü'n-Necat (Mevlit) kimin?",
+   "Süleyman Çelebi."
+  ],
+  [
+   "Çengnâme kimin?",
+   "Ahmed-i Dai."
+  ],
+  [
+   "Muhakemetü'l-Lugateyn ve Mecalisü'n-Nefais kimin?",
+   "Ali Şir Nevai."
+  ],
+  [
+   "Heşt Bihişt (Anadolu'daki ilk tezkire) kimin?",
+   "Sehi Bey."
+  ],
+  [
+   "Leyla vü Mecnun, Su Kasidesi, Beng ü Bade kimin?",
+   "Fuzuli."
+  ],
+  [
+   "Fuzuli'nin mensur Türkçe eserleri?",
+   "Hadikatü's-Süeda (Kerbela) ve Şikâyetname (mektup)."
+  ],
+  [
+   "Kanuni Mersiyesi kimin?",
+   "Baki."
+  ],
+  [
+   "Şah u Geda ve Şehzade Mustafa Mersiyesi kimin?",
+   "Taşlıcalı Yahya."
+  ],
+  [
+   "Sosyal eleştirili ünlü Terkib-i Bent (16-17. yy) kimin?",
+   "Bağdatlı Ruhi."
+  ],
+  [
+   "Siham-ı Kaza kimin, nedir?",
+   "Nef'i'nin hicivlerini topladığı eser."
+  ],
+  [
+   "Hayriyye, Hayrabad, Tuhfetü'l-Harameyn kimin?",
+   "Nabi."
+  ],
+  [
+   "Hüsn ü Aşk kimin, türü nedir?",
+   "Şeyh Galip; alegorik, tasavvufi mesnevi."
+  ],
+  [
+   "Lale Devri şairi, şarkı ustası, hece ile türkü yazan divan şairi?",
+   "Nedim."
+  ],
+  [
+   "“Kerem” redifli kasidesiyle bilinen şair?",
+   "Ahmet Paşa."
+  ],
+  [
+   "“Döne döne” redifli gazeliyle bilinen, “Hüsrev-i Rum” denen şair?",
+   "Necati."
+  ],
+  [
+   "“O mâhîler ki derya içredir deryayı bilmezler” kimin?",
+   "Hayali."
+  ],
+  [
+   "Mihnet-i Keşan kimin?",
+   "Keçecizade İzzet Molla."
+  ],
+  [
+   "Bilinen ilk divan şairi?",
+   "Hoca Dehhani."
+  ],
+  [
+   "Divan edebiyatının ilk Yusuf u Züleyha mesnevisi?",
+   "Şeyyad Hamza."
+  ],
+  [
+   "İlk şehrengiz kimin?",
+   "Mesihi (Edirne şehrengizi)."
+  ],
+  [
+   "Surname nedir?",
+   "Düğün ve şenlikleri anlatan eser (Vehbi, Nabi)."
+  ]
+ ]
+}

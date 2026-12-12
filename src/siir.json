@@ -1,0 +1,72 @@
+{
+ "id": "siir",
+ "intro": "Şiirin yapısı, ahenk unsurları ve türleri. AYT'de her yıl 2-3 soru: ölçü, kafiye-redif, nazım biçimi tanıma ve şiir türleri.",
+ "tree": [
+  {
+   "title": "Temel kavramlar",
+   "html": "<ul><li><b>Şiir (nazım):</b> imge, ritim ve ahenge dayanan, düş gücüyle oluşturulan edebî anlatım.</li><li><b>Şiir geleneği:</b> ortak zevk ve dil anlayışındaki şairlerin ortak biçim, ahenk ve imge kullanımı.</li><li><b>Söyleyici (şiir öznesi):</b> şiirde konuşan kişi ya da varlık; şairle aynı olmak zorunda değil.</li><li><b>Mahlas:</b> divan şairinin takma adı. Halk şiirinde mahlasın son dörtlükte söylenmesine <b>tapşırma</b> denir.</li><li><b>Tema (izlek):</b> şiirin ana duygu ya da düşüncesi. <b>Konu:</b> şiirde anlatılan şey.</li><li><b>İmge:</b> şairin zihninde canlandırdığı, duyulara seslenen yeni ve özgün hayal.</li><li><b>Manzume:</b> ölçülü, uyaklı ama sanat değeri zayıf metin; şiirden farkı sanat değeridir.</li></ul>"
+  },
+  {
+   "title": "Nazım birimi",
+   "html": "<ul><li>Şiirde anlam bütünlüğü taşıyan en küçük dize topluluğu.</li><li><b>Dize (mısra):</b> şiirin her bir satırı. Tek başına anlamlı bağımsız dize <b>mısra-ı azade</b>, öz ve güzel dize <b>mısra-ı berceste</b>.</li><li><b>Beyit:</b> iki dize; divan şiirinde yaygın.</li><li><b>Dörtlük:</b> dört dize; halk şiirinde yaygın.</li><li><b>Bent:</b> üç ya da daha fazla dizeden oluşan bölüm.</li></ul>"
+  },
+  {
+   "title": "Ahenk unsurları",
+   "children": [
+    {
+     "title": "Ölçü (vezin)",
+     "html": "<ul><li><b>Hece ölçüsü:</b> dizelerdeki hece sayısının eşitliği. Millî ölçümüz. En çok 7, 8, 11, 14'lü kullanılır. İslamiyet öncesi, halk şiiri, Millî Edebiyat ve Beş Hececiler.</li><li><b>Durak:</b> hece ölçüsünde okurken durulan yer; sözcük bölünmez. 4+3 (7), 4+4 / 5+3 (8), 6+5 / 4+4+3 (11), 7+7 (14).</li><li><b>Aruz ölçüsü:</b> hecelerin açık (.) ya da kapalı (–) oluşuna dayanır. Divan, Tanzimat, Servetifünun, Fecriati. Aruzla yazılan ilk eser <b>Kutadgu Bilig</b>.</li><li><b>Serbest ölçü:</b> hece sayısı ve uzunluk kuralı yok; ahenk vurgu, tonlama, aliterasyon, asonansla sağlanır. Garip'ten sonra yaygınlaştı.</li></ul>"
+    },
+    {
+     "title": "Kafiye (uyak) ve redif",
+     "html": "<ul><li><b>Redif:</b> dize sonlarında görevi ve anlamı aynı olan ek, sözcük ya da söz grubu. Önce redif ayrılır, kalan ses benzerliği kafiyedir.</li><li><b>Yarım kafiye:</b> tek ses benzerliği.</li><li><b>Tam kafiye:</b> iki ses benzerliği.</li><li><b>Zengin kafiye:</b> ikiden fazla ses benzerliği.</li><li><b>Cinaslı kafiye:</b> yazılışı aynı, anlamı farklı (sesteş) sözcüklerle; mani ve tuyuğda.</li></ul>"
+    },
+    {
+     "title": "Kafiye düzeni",
+     "html": "<ul><li><b>Düz:</b> aaaa / bbba (koşma, divan)</li><li><b>Mani tipi:</b> aaxa (mani, rubai, tuyuğ)</li><li><b>Örüşük:</b> abab</li><li><b>Çapraz:</b> abba</li><li><b>Sarmal:</b> aba bcb cdc (terza rima)</li></ul>"
+    },
+    {
+     "title": "Diğer ahenk unsurları",
+     "html": "<ul><li><b>Asonans:</b> aynı ünlülerin tekrarı.</li><li><b>Aliterasyon:</b> aynı ünsüzlerin tekrarı.</li><li><b>Nakarat:</b> her bölümün sonunda aynen tekrarlanan dize(ler).</li><li>Sözcük ve söz gruplarının tekrarı da ahenk sağlar.</li></ul>"
+    }
+   ]
+  },
+  {
+   "title": "Nazım biçimleri (genel tablo)",
+   "html": "<ul><li><b>İslamiyet öncesi:</b> koşuk, sagu, destan (dörtlük, hece).</li><li><b>Anonim halk şiiri:</b> mani, türkü, ninni, ağıt.</li><li><b>Âşık tarzı:</b> koşma, semai, varsağı, destan.</li><li><b>Aruzla halk şiiri:</b> divan, kalenderi, selis, semai, vezn-i aher.</li><li><b>Divan şiiri:</b> gazel, kaside, mesnevi, kıta, müstezat (beyit); rubai, tuyuğ, şarkı, murabba (dörtlük); terkibibent, terciibent, muhammes (bent).</li><li><b>Batı etkisinde:</b> sone, terza rima, triyole, balad, serbest nazım.</li></ul><p>Ayrıntılar ilgili konuların içinde (Halk edebiyatı, Divan edebiyatı, Edebî akımlar).</p>"
+  },
+  {
+   "title": "Konularına göre şiir türleri",
+   "children": [
+    {
+     "title": "Lirik şiir",
+     "html": "<ul><li>Aşk, doğa, özlem, ölüm gibi duyguları coşkulu bir dille anlatır. Adı “lir” çalgısından gelir.</li><li>Örnek biçim ve türler: koşma, semai, gazel, ağıt, mersiye, ilahi, münacat.</li><li>Fuzuli, Baki, Nedim, Yunus Emre, Yahya Kemal, Cahit Sıtkı.</li></ul>"
+    },
+    {
+     "title": "Epik şiir",
+     "html": "<ul><li>Savaş ve kahramanlık konularını coşkuyla anlatır; destani, hamasi şiir de denir (Batı'da <b>epope</b>).</li><li>Koçaklama, destan, varsağı epik özelliktedir.</li><li>Dadaloğlu, Köroğlu, Mehmet Akif (Çanakkale Şehitlerine), Fazıl Hüsnü Dağlarca.</li></ul>"
+    },
+    {
+     "title": "Didaktik şiir",
+     "html": "<ul><li>Bilgi, öğüt, düşünce vermek için yazılır.</li><li>Manzum hikâyeler ve fabllar didaktiktir. İlk örnek <b>Kutadgu Bilig</b>.</li><li>Yunus Emre, Ziya Paşa, Tevfik Fikret, Ziya Gökalp.</li></ul>"
+    },
+    {
+     "title": "Pastoral şiir",
+     "html": "<ul><li>Doğa güzelliklerini, kır ve çoban hayatını sade bir dille anlatır.</li><li>Monolog biçimindekine <b>idil</b>, karşılıklı konuşma biçimindekine <b>eglog</b> denir.</li><li>Faruk Nafiz, Kemalettin Kamu, Ömer Bedrettin Uşaklı, Cahit Külebi.</li></ul>"
+    },
+    {
+     "title": "Satirik şiir",
+     "html": "<ul><li>Kişi ya da toplumun aksaklıklarını alaylı, iğneleyici dille eleştirir.</li><li>Halk şiirinde <b>taşlama</b>, divan şiirinde <b>hicviye</b>, günümüzde <b>yergi</b>.</li><li>Şeyhi, Nef'i, Bağdatlı Ruhi, Pir Sultan Abdal, Ruhsati, Neyzen Tevfik.</li></ul>"
+    },
+    {
+     "title": "Dramatik şiir",
+     "html": "<ul><li>Eski tiyatroda kullanılan, sahnede söylenmek üzere yazılmış manzum oyunlar.</li><li>Namık Kemal, Abdülhak Hamit, Faruk Nafiz.</li></ul>"
+    }
+   ]
+  },
+  {
+   "title": "Şiir çözümleme ipuçları",
+   "html": "<ul><li>Ölçüyü bulmak için hece say; dizeler eşitse hece, hece sayısı farklıysa serbest ya da aruz.</li><li>Kafiye bulurken önce rediften başla: dizelerin sonundaki aynı görevli ek ve sözcükleri ayır.</li><li>Dörtlük + hece + aaab / cccb → koşma; beyit + aruz + aa ba ca → gazel.</li><li>Son dörtlükte şair adı → tapşırma, halk şiiri; son beyitte mahlas → divan şiiri.</li></ul>"
+  }
+ ]
+}

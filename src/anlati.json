@@ -1,0 +1,60 @@
+{
+ "id": "anlati",
+ "intro": "Destan, efsane, masal, fabl ve halk hikâyesi. Her yıl 1-2 soru.",
+ "tree": [
+  {
+   "title": "Destan",
+   "children": [
+    {
+     "title": "Özellikler",
+     "html": "<ul><li>Bir milleti derinden etkileyen savaş, göç, kıtlık gibi olayları olağanüstü ögelerle anlatan, nazım ya da nazım-nesir karışık eserler.</li><li>Millîdir; kahramanlar olağanüstü güçlüdür; yer az çok bellidir, zaman belirsizdir.</li><li>Destan âşık şiirinde bir <b>nazım biçimi</b>nin de adıdır; ikisini karıştırma.</li></ul>"
+    },
+    {
+     "title": "Doğal ve yapma destan",
+     "html": "<ul><li><b>Doğal destan</b> üç aşamada oluşur: <b>çekirdek (doğuş)</b> → <b>yayılma</b> → <b>derleme (yazıya geçirme)</b>.</li><li><b>Yapma destan:</b> yakın zamandaki bir olayın bir şairce yazılması. Örnek: Nazım Hikmet <i>Kuvayı Milliye Destanı</i>, Fazıl Hüsnü Dağlarca <i>Çanakkale Destanı</i>, Mehmet Akif <i>Çanakkale Şehitlerine</i>; dünyada Vergilius <i>Aeneis</i>, Milton <i>Kaybolmuş Cennet</i>.</li></ul>"
+    },
+    {
+     "title": "Türk destanları",
+     "html": "<ul><li><b>İslamiyet öncesi:</b> Yaratılış (Altay-Yakut), Alp Er Tunga ve Şu (Saka), Oğuz Kağan (Hun), Bozkurt ve Ergenekon (Göktürk), Türeyiş ve Göç (Uygur).</li><li><b>İslami dönem:</b> Satuk Buğra Han, Manas (Kırgız; dünyanın en uzun destanlarından), Battal Gazi, Danişmend Gazi, Köroğlu, Cengiz Han destanı.</li></ul>"
+    },
+    {
+     "title": "Dünya destanları",
+     "html": "<ul><li>Yunan: <b>İlyada ve Odysseia</b> (Homeros)</li><li>İran: <b>Şehname</b> (Firdevsi)</li><li>Hint: <b>Mahabharata, Ramayana</b></li><li>Sümer: <b>Gılgamış</b> (en eski destan)</li><li>Fin: <b>Kalevala</b></li><li>Alman: <b>Nibelungen</b></li><li>Fransız: <b>Roland Destanı</b></li><li>İngiliz: <b>Beowulf</b></li><li>İspanyol: <b>Cid</b></li><li>Rus: <b>İgor Destanı</b></li><li>Japon: <b>Şinto</b></li></ul>"
+    }
+   ]
+  },
+  {
+   "title": "Efsane",
+   "html": "<ul><li>Olağanüstü olayları gerçekmiş gibi anlatan, inanç ve yer adlarıyla ilgili kısa anlatı.</li><li>Destandan farkı: millî değil, yerel ve kısa; kahramanlar sıradan insanlar olabilir.</li><li>Örnek: Kız Kulesi, Ağrı Dağı, Ağlayan Kaya efsaneleri.</li></ul>"
+  },
+  {
+   "title": "Masal",
+   "html": "<ul><li>Olağanüstü kişi ve varlıkların, belirsiz yer ve zamanda başından geçenleri anlatan anonim anlatı.</li><li>Tekerlemeyle başlar; dil yalın; evrensel değerler, dinî ve millî öge yok.</li><li>Bölümleri: <b>döşeme</b> (tekerleme) → serim → düğüm → çözüm → <b>dilek</b> (“Onlar ermiş muradına...”).</li><li>İyilik sembolleri: Hızır, derviş, Keloğlan; kötülük: dev, cadı, vezir.</li><li>Türk edebiyatında masal özellikli ilk eser: <b>Kalyanamkara ve Papamkara</b> (Uygur). İlk derleme: <b>Billur Köşk</b>.</li><li>Cumhuriyet'te masal derleyenler: Pertev Naili Boratav, Eflatun Cem Güney, Naki Tezel.</li></ul><p><b>Dünya masalları:</b> Ezop (en eski), Pançatantra / Kelile ve Dimne (Hint), Binbir Gece (Arap), Binbir Gündüz (İran), Grimm (Alman), Perrault (Fransız), Andersen (Danimarka).</p>"
+  },
+  {
+   "title": "Fabl",
+   "html": "<ul><li>Kahramanları çoğunlukla hayvan olan, insanı anlatan ve <b>ders veren</b> kısa anlatı.</li><li>Teşhis ve intak kullanılır; yer ve zaman belirsiz; sonunda <b>öğüt</b> bölümü (atasözü/özdeyiş).</li><li>Plan: serim → düğüm → çözüm → öğüt.</li><li>Dünyada: <b>Ezop</b>, <b>Beydeba</b> (Kelile ve Dimne), <b>La Fontaine</b> (17. yy).</li><li>Türk edebiyatında <b>ilk fabl örneği: Şeyhi'nin Harnâme'si</b>. Mevlana'nın Mesnevi'si, Gülşehri'nin Mantıku't-Tayr'ı ve Sadi'nin Gülistan'ı fabl özellikli bölümler içerir.</li><li>La Fontaine'i Türkçeye çevirenler: <b>Şinasi</b>, <b>Orhan Veli</b>.</li></ul><p><b>Masal ile farkı:</b> masal ders vermeyi amaçlamaz, anonimdir, uzundur, tekerleme ve dilek bölümü vardır; fabl ders verir, yazarı bellidir, kısadır, sonunda öğüt vardır.</p>"
+  },
+  {
+   "title": "Halk hikâyesi",
+   "children": [
+    {
+     "title": "Özellikler",
+     "html": "<ul><li>Âşık, meddah ve kıssahanlarca anlatılan, <b>nazım-nesir karışık</b> anonim hikâyeler.</li><li>Nesir kısımlarında olaylar ve tasvirler, nazım kısımlarında duygular.</li><li>Kalıplaşmış ifadeler; anlatıcılar ekleme yaptığı için varyantları oluşur.</li><li>İki türü: <b>destan tipi</b> (kahramanlık: Köroğlu, Battal Gazi) ve <b>aşk hikâyeleri</b>.</li><li>Modern hikâyeden önce hikâye işlevini gördü.</li></ul>"
+    },
+    {
+     "title": "Önemli halk hikâyeleri",
+     "html": "<ul><li><b>Kerem ile Aslı</b> (Ahmet Mirza/Kerem ile Keşiş'in kızı Kara Sultan/Aslı)</li><li>Arzu ile Kamber, Tahir ile Zühre, Ferhat ile Şirin, Leyla ile Mecnun (Arap-İran kökenli)</li><li>Âşık Garip (Garip ile Şahsenem), Emrah ile Selvihan, Asuman ile Zeycan, Sümmani ile Gülperi</li><li>Köroğlu, Battal Gazi, Danişmend Gazi (destan tipi)</li></ul>"
+    },
+    {
+     "title": "Dede Korkut Hikâyeleri",
+     "html": "<ul><li>Destandan halk hikâyesine <b>geçiş</b> örneği.</li><li>9-11. yy'da oluştu, 15. yy sonunda yazıya geçirildi.</li><li>Bir mukaddime ve <b>13 hikâye</b> (Dresden nüshasında 12; 13. hikâye Türkistan nüshasında bulundu).</li><li>Beş nüshası var: Dresden, Vatikan, Türkistan, Kazan, Bursa (Günbed).</li><li>Oğuzların iç çekişmeleri ve düşmanlarla mücadelesi.</li></ul>"
+    },
+    {
+     "title": "Cenkname ve mesnevi",
+     "html": "<ul><li><b>Cenkname:</b> Müslüman kahramanların savaşlarını olağanüstü ögelerle anlatan eser (Hz. Ali, Hz. Hamza, Battal Gazi; <i>Hayber Kalesi</i>, <i>Kan Kalesi</i>).</li><li><b>Mesnevi:</b> divan edebiyatında hikâye işlevi gören biçim. Ayrıntılar Divan edebiyatı konusunda.</li></ul>"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "id": "sanat",
+ "intro": "Teşbihten hüsn-i talile kadar söz sanatları. Her yıl 1-2 soru; özellikle teşbih-istiare ayrımı ve hüsn-i talil soruluyor.",
+ "tree": [
+  {
+   "title": "Anlamla ilgili temel sanatlar",
+   "children": [
+    {
+     "title": "Teşbih (benzetme)",
+     "html": "<ul><li>Aralarında ortak yön bulunan iki şeyden zayıfı güçlüye benzetmek.</li><li>Öğeler: <b>benzeyen</b>, <b>kendisine benzetilen</b> (asıl öğeler), <b>benzetme yönü</b>, <b>benzetme edatı</b> (gibi, kadar, sanki...).</li><li>Dört öğe de varsa ayrıntılı teşbih; yalnız asıl öğeler varsa <b>teşbih-i beliğ</b> (güzel benzetme): “aslan asker”.</li><li>“Kar gibi beyaz eller” → eller (benzeyen), kar (benzetilen), beyaz (yön), gibi (edat).</li></ul>"
+    },
+    {
+     "title": "İstiare (eğretileme)",
+     "html": "<ul><li>Benzetmenin asıl öğelerinden yalnızca biriyle yapılan benzetme.</li><li><b>Açık istiare:</b> yalnızca kendisine benzetilen söylenir. “Ağlıyor <i>yıldızlar</i> (gözler)”.</li><li><b>Kapalı istiare:</b> yalnızca benzeyen söylenir, benzetilenin bir özelliği verilir. “Rüzgâr <i>öfkeyle</i> kükredi” (rüzgâr aslana benzetilmiş).</li><li>Kişileştirme çoğu zaman kapalı istiare içerir.</li></ul>"
+    },
+    {
+     "title": "Mecaz-ı mürsel (ad aktarması)",
+     "html": "<ul><li>Benzetme amacı olmadan bir sözü başka bir söz yerine kullanmak.</li><li>Parça-bütün, iç-dış, yer-insan, sanatçı-eser ilgisi: “Sobayı yaktık” (odunu), “Fuzuli'yi okudum” (eserini), “Ankara açıklama yaptı” (hükûmet).</li></ul>"
+    },
+    {
+     "title": "Teşhis ve intak",
+     "html": "<ul><li><b>Teşhis (kişileştirme):</b> insan dışındaki varlıklara insan özelliği vermek.</li><li><b>İntak (konuşturma):</b> insan dışındaki varlıkları konuşturmak. İntak varsa teşhis de vardır.</li><li>Fabllarda ikisi birlikte görülür.</li></ul>"
+    },
+    {
+     "title": "Kinaye (değinmece)",
+     "html": "<ul><li>Bir sözü hem gerçek hem mecaz anlamı düşünülecek şekilde kullanmak; asıl kastedilen mecaz anlamdır.</li><li>“Kapısı herkese açıktır” (konuksever).</li></ul>"
+    },
+    {
+     "title": "Tariz (iğneleme)",
+     "html": "<ul><li>Bir sözü tam tersini kastederek, alaylı biçimde söylemek.</li><li>“Ne kadar çalışkansın, bütün gün yattın!”</li></ul>"
+    }
+   ]
+  },
+  {
+   "title": "Diğer söz sanatları",
+   "children": [
+    {
+     "title": "Mübalağa (abartma)",
+     "html": "<ul><li>Bir şeyi olduğundan çok büyük ya da küçük göstermek.</li><li>“Bir ah çeksem dağı taşı eritir.”</li></ul>"
+    },
+    {
+     "title": "Hüsn-i talil (güzel nedene bağlama)",
+     "html": "<ul><li>Bir olayı gerçek nedeninin dışında, güzel ve hayalî bir nedene bağlamak.</li><li>“Güneş, senin yüzünü görünce utancından bulutlara saklandı.”</li></ul>"
+    },
+    {
+     "title": "Tezat (karşıtlık)",
+     "html": "<ul><li>Karşıt kavram ya da durumları bir arada kullanmak.</li><li>“Ağlarım hatıra geldikçe gülüştüklerimiz.”</li></ul>"
+    },
+    {
+     "title": "Tenasüp (uygunluk)",
+     "html": "<ul><li>Anlamca birbiriyle ilgili sözcükleri bir arada kullanmak (benzetme amacı olmadan).</li><li>gül-bülbül-bahçe, yay-ok-kirpik.</li></ul>"
+    },
+    {
+     "title": "Telmih (hatırlatma)",
+     "html": "<ul><li>Herkesçe bilinen bir olaya, kişiye, hikâyeye, ayete ya da atasözüne gönderme yapmak.</li><li>Leyla ile Mecnun, Ferhat ile Şirin, Hz. Yusuf, Çanakkale...</li></ul>"
+    },
+    {
+     "title": "İrsal-i mesel",
+     "html": "<ul><li>Bir düşünceyi atasözü ya da özdeyişle kanıtlamak; genelde ikinci dizede atasözü olur.</li></ul>"
+    },
+    {
+     "title": "Tecahül-i arif (bilmezden gelme)",
+     "html": "<ul><li>Bilinen bir şeyi bilmiyormuş gibi soru sorarak anlatmak.</li><li>“Bu kız mı, yoksa bir peri mi?”</li></ul>"
+    },
+    {
+     "title": "Tevriye",
+     "html": "<ul><li>Birden fazla anlamı olan bir sözcüğü, uzak anlamı kastedecek şekilde kullanmak.</li></ul>"
+    },
+    {
+     "title": "Cinas",
+     "html": "<ul><li>Yazılışı aynı, anlamı farklı sözcükleri bir arada kullanmak (sesteşlik). Cinaslı kafiye mani ve tuyuğda.</li></ul>"
+    },
+    {
+     "title": "Seci",
+     "html": "<ul><li>Düzyazıda (nesirde) iç kafiye. Divan nesrinde ve dinî metinlerde sık görülür.</li></ul>"
+    },
+    {
+     "title": "Aliterasyon ve asonans",
+     "html": "<ul><li>Aliterasyon: ünsüz tekrarı. Asonans: ünlü tekrarı. Ahenk sağlar.</li></ul>"
+    },
+    {
+     "title": "Nida, istifham, rücu",
+     "html": "<ul><li><b>Nida:</b> coşkuyla seslenme (Ey, ah). <b>İstifham:</b> cevap beklemeden soru sorma. <b>Rücu:</b> söylenen sözden vazgeçip daha güçlüsünü söyleme.</li></ul>"
+    }
+   ]
+  },
+  {
+   "title": "Ayırt etme ipuçları",
+   "html": "<ul><li>Benzetme edatı (gibi) varsa önce teşbihe bak; benzetilen tek başına kaldıysa açık istiare.</li><li>Benzetme yoksa ama sözcük başka bir şeyin yerine kullanılmışsa mecaz-ı mürsel.</li><li>Gerçek anlamı da mümkünse kinaye; yalnızca alay varsa tariz.</li><li>Gerçek nedeni bilinen bir olaya hayalî neden veriliyorsa hüsn-i talil.</li></ul>"
+  }
+ ]
+}
