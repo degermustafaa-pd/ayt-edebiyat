@@ -124,6 +124,11 @@ body.vs .scr.cur{display:block;margin-top:4px}
 body.vs .scr.cur>.hd{display:none}
 body.vs .scr.cur>.body{display:block;padding-top:14px}
 body.vs .review.cur>.body{border-radius:22px}
+.sign{margin:34px auto 0;text-align:center;color:#c9d1ff;display:flex;flex-direction:column;gap:2px}
+.sign span{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;opacity:.8}
+.sign b{color:#fff;font-size:20px;font-weight:900;letter-spacing:-.01em}
+.sign i{font-style:normal;font-size:14px;font-weight:600}
+body.vs .sign{display:none}
 .hl{animation:hl 2s}
 @keyframes hl{0%{background:var(--gold)}100%{background:transparent}}
 </style>
@@ -136,6 +141,7 @@ body.vs .review.cur>.body{border-radius:22px}
 <div class="grid" id="heroCards"></div>
 <div class="sbar"><input class="search" id="q" type="search" placeholder="Ara: yazar, eser, kavram… (ör. Harnâme)" autocomplete="off"></div>
 <div id="results"></div><div id="main"></div>
+<footer class="sign"><span>Hazırlayan</span><b>Mustafa Değer</b><i>Doktorant Psikolojik Danışman</i></footer>
 </main>
 <script>
 var TOPICS=/*TOPICS*/[];
