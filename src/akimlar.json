@@ -1,0 +1,197 @@
+{
+ "id": "akimlar",
+ "intro": "Akım soruları bir akımın ilkesini anlatan paragraftan akımı bulmanı ister. Anahtar kelimeleri ve Türk edebiyatındaki temsilcileri bil.",
+ "tree": [
+  {
+   "title": "Nasıl çalışılır?",
+   "html": "<ul><li>Sorular genellikle bir akımın ilkesini anlatan paragraf verip akımın adını ister. Anahtar kelimeleri ezberle:</li><li><b>Akıl, sağduyu, eskiler, insan doğası, evrensellik</b> → Klasisizm</li><li><b>Duygu, hayal, özgürlük, Orta Çağ, millî kaynak</b> → Romantizm</li><li><b>Gözlem, nesnellik, gerçeği olduğu gibi</b> → Realizm</li><li><b>Deney, bilim, kalıtım, çevre, mizaç</b> → Natüralizm</li><li><b>Nesnel şiir, tablo, biçim mükemmelliği, antik çağ</b> → Parnasizm</li><li><b>Sezdirme, müzik, kapalılık, imge</b> → Sembolizm</li><li><b>Hız, makine, dinamizm, geleceğe yönelme</b> → Fütürizm</li><li><b>Bilinçaltı, rüya, otomatik yazı, aklı reddetme</b> → Sürrealizm</li><li><b>Varlık özden önce gelir, özgürlük, sorumluluk, bunaltı</b> → Egzistansiyalizm</li></ul>"
+  },
+  {
+   "title": "Edebî akımlar (kronolojik)",
+   "children": [
+    {
+     "title": "Klasisizm",
+     "html": "<p class=\"life\">17. yüzyıl, Fransa</p><ul><li><b>Akıl ve sağduyu</b> esas; sanatçı ideal güzelliği, evrensel ve değişmeyen değerleri arar.</li><li><b>Eski Yunan ve Latin</b> eserleri örnek alınır; insan doğası (karakter) evrensel olarak işlenir.</li><li>Kurallara bağlılık; tiyatroda <b>üç birlik kuralı</b> (zaman, yer, olay); trajedi ve komedi ayrımı; soylular trajedide.</li><li>Sanatçı eserinde kişiliğini gizler; ahlaki ve öğretici amaç.</li><li>Kaba, çirkin sahneler sahnede gösterilmez; dil özenli, ağırbaşlı.</li><li><b>Boileau</b>'nun <i>Sanat-ı Şiir</i>'i kuramsal kitabıdır.</li></ul><p class=\"wk\">Batı'daki temsilciler</p><ul><li>Racine (Andromak), Corneille (Le Cid), Molière (Cimri, Tartuffe, Hastalık Hastası), La Fontaine (Fablar), Boileau, La Bruyère (Karakterler), Madame de La Fayette, Fénelon (Telemak)</li></ul><p class=\"wk\">Türk edebiyatındaki yansıması</p><ul><li>Tanzimat'ta etkili oldu: <b>Şinasi</b> (La Fontaine çevirileri), <b>Ahmet Vefik Paşa</b> (Molière uyarlamaları), Yusuf Kâmil Paşa (Telemak çevirisi).</li></ul>"
+    },
+    {
+     "title": "Romantizm",
+     "html": "<p class=\"life\">18. yüzyıl sonu - 19. yüzyıl, Almanya, İngiltere, Fransa</p><ul><li>Klasisizme tepki; <b>duygu, hayal, coşku</b> ön planda.</li><li>Kural tanımaz, özgürlük; tiyatroda üç birlik kuralı yıkıldı, trajedi ve komedi birleşti (<b>dram</b>).</li><li>Konular <b>millî tarih</b>, Orta Çağ, Hristiyanlık, halk ve folklor; doğa ve kır hayatı.</li><li>Sanatçı eserinde kendini gösterir, araya girer; iyi-kötü kişiler kesin çizgilerle ayrılır.</li><li>Kişiler halktan; ezilenler, düşkünler; acıma duygusu.</li><li>Fransız romantizminin bildirisi: Victor Hugo'nun <b>Cromwell Önsözü</b>.</li></ul><p class=\"wk\">Batı'daki temsilciler</p><ul><li>Victor Hugo (Sefiller, Notre Dame'ın Kamburu), Lamartine, Alfred de Musset, Alexandre Dumas (Üç Silahşörler, Monte Kristo Kontu), Chateaubriand (Atala), Goethe (Genç Werther'in Acıları, Faust), Schiller, Byron, Walter Scott (Ivanhoe), Puşkin</li></ul><p class=\"wk\">Türk edebiyatındaki yansıması</p><ul><li>Tanzimat'ın birinci ve ikinci dönemi: <b>Namık Kemal, Ahmet Mithat, Abdülhak Hamit, Recaizade Mahmut Ekrem, Sami Paşazade Sezai</b>.</li></ul>"
+    },
+    {
+     "title": "Realizm (gerçekçilik)",
+     "html": "<p class=\"life\">19. yüzyıl ortası, Fransa</p><ul><li>Romantizme tepki; <b>gözlem</b> ve belgeye dayanır; gerçeği olduğu gibi yansıtma.</li><li>Sanatçı <b>nesnel</b>; eserde kendini gizler, araya girmez.</li><li>Ayrıntılı ve gerçekçi tasvirler; kişiler sıradan insanlardan, iyi-kötü özellikleri bir arada.</li><li>Roman ve hikâye en çok gelişen türler.</li><li>Toplumsal sorunlar, çevre ve insan ilişkileri.</li></ul><p class=\"wk\">Batı'daki temsilciler</p><ul><li>Balzac (Goriot Baba, İnsanlık Komedyası), Stendhal (Kırmızı ve Siyah), Flaubert (Madam Bovary), Tolstoy (Savaş ve Barış, Anna Karenina), Dostoyevski (Suç ve Ceza, Karamazov Kardeşler), Turgenyev (Babalar ve Oğullar), Gogol (Ölü Canlar), Dickens</li></ul><p class=\"wk\">Türk edebiyatındaki yansıması</p><ul><li>Tanzimat'ın ikinci döneminde başladı (<b>Araba Sevdası</b>, Sergüzeşt); <b>Servetifünun</b> roman ve hikâyesinde (Halit Ziya, Mehmet Rauf); Cumhuriyet'te Reşat Nuri, Sabahattin Ali vb.</li></ul>"
+    },
+    {
+     "title": "Natüralizm (doğalcılık)",
+     "html": "<p class=\"life\">19. yüzyıl sonu, Fransa</p><ul><li>Realizmin bilimsel ve aşırı biçimi; <b>deney</b> yöntemi edebiyata uygulanır (Claude Bernard'ın <i>Deneysel Tıp</i>'ı etkili).</li><li>İnsan; <b>kalıtım (soya çekim)</b> ve <b>çevre</b> şartlarının ürünüdür; olaylar sebep-sonuç ilişkisi içinde.</li><li>Yazar eserine laboratuvardaki bilim insanı gibi yaklaşır; karakter değil <b>mizaç</b> inceler.</li><li>Toplumun alt tabakaları, çirkinlikler, hastalıklar, ahlaki bozukluklar gizlenmeden anlatılır.</li><li>Kuramcısı <b>Émile Zola</b>: “Deneysel Roman”; <b>Therese Raquin</b> önsözünde “karakterleri değil mizaçları inceledim” der.</li></ul><p class=\"wk\">Batı'daki temsilciler</p><ul><li>Émile Zola (Therese Raquin, Meyhane, Germinal, Nana), Goncourt Kardeşler, Alphonse Daudet, Maupassant (bazı eserleri)</li></ul><p class=\"wk\">Türk edebiyatındaki yansıması</p><ul><li>Tanzimat'ta <b>Nabizade Nazım</b> (Zehra); Servetifünun dışında <b>Hüseyin Rahmi Gürpınar</b>; Servetifünun hikâyelerinde de izleri.</li></ul>"
+    },
+    {
+     "title": "Parnasizm",
+     "html": "<p class=\"life\">19. yüzyıl ikinci yarısı, Fransa (şiir akımı)</p><ul><li>Adını <b>Parnas Dağı</b>'ndan ve <i>Le Parnasse Contemporain</i> antolojisinden alır.</li><li>Şiirde realizm: <b>nesnel şiir</b>, sanatçı duygularını gizler.</li><li><b>“Sanat sanat içindir”</b>; biçim mükemmelliği, ölçü ve uyağa önem.</li><li>Dış dünyanın tablo gibi tasviri; eski Yunan ve Latin mitolojisi, Doğu'nun egzotik dünyası.</li><li>Kuramcısı <b>Théophile Gautier</b>.</li></ul><p class=\"wk\">Batı'daki temsilciler</p><ul><li>Leconte de Lisle, Théophile Gautier, José-Maria de Heredia, Sully Prudhomme, François Coppée</li></ul><p class=\"wk\">Türk edebiyatındaki yansıması</p><ul><li><b>Tevfik Fikret</b> (Servetifünun), <b>Yahya Kemal Beyatlı</b> (şiirde biçim mükemmelliği), Cenap Şehabettin'in bazı şiirleri.</li></ul>"
+    },
+    {
+     "title": "Sembolizm",
+     "html": "<p class=\"life\">19. yüzyıl sonu, Fransa (şiir akımı)</p><ul><li>Parnasizme tepki; gerçeği açıklamaz, <b>sezdirir, telkin eder</b>.</li><li>Şiir <b>müzik</b>tir: ses, ahenk ve çağrışım; kapalı ve imgeli anlatım.</li><li>İnsanın iç dünyası, bilinçaltı, ölüm, hüzün; somut dünya simgelerle anlatılır.</li><li><b>Serbest nazım</b> denendi; <b>saf şiir</b> anlayışının kaynağı.</li><li>Bildirisi: Jean Moréas'ın Sembolizm Manifestosu (1886).</li></ul><p class=\"wk\">Batı'daki temsilciler</p><ul><li>Charles Baudelaire (Kötülük Çiçekleri; öncü), Paul Verlaine, Arthur Rimbaud, Stéphane Mallarmé, Paul Valéry (saf şiir), Rainer Maria Rilke</li></ul><p class=\"wk\">Türk edebiyatındaki yansıması</p><ul><li>Servetifünun'da <b>Cenap Şehabettin</b>; Fecriati'de <b>Ahmet Haşim</b>; Cumhuriyet'te Ahmet Muhip Dıranas, Cahit Sıtkı, Tanpınar, Necip Fazıl, Yedi Meşaleciler.</li></ul>"
+    },
+    {
+     "title": "Empresyonizm (izlenimcilik)",
+     "html": "<p class=\"life\">19. yüzyıl sonu, resimden edebiyata</p><ul><li>Nesnelerin kendisi değil, sanatçıda bıraktığı <b>izlenim</b> anlatılır.</li><li>Işık, renk, an; kişisel ve öznel algı.</li><li>Resimde Monet'nin <i>İzlenim, Gün Doğumu</i> tablosu adını verdi.</li></ul><p class=\"wk\">Batı'daki temsilciler</p><ul><li>Ressamlar: Monet, Manet, Renoir. Edebiyatta: Goncourt Kardeşler, Verlaine (kısmen)</li></ul><p class=\"wk\">Türk edebiyatındaki yansıması</p><ul><li><b>Ahmet Haşim</b> şiirlerinde (akşam, gurup tasvirleri).</li></ul>"
+    },
+    {
+     "title": "Ekspresyonizm (dışavurumculuk)",
+     "html": "<p class=\"life\">20. yüzyıl başı, Almanya</p><ul><li>Empresyonizme tepki; dış dünyanın sanatçıdaki izlenimi değil, sanatçının <b>iç dünyasının dışa vurumu</b>.</li><li>Nesneleri olduğu gibi değil, <b>olması gerektiği gibi</b>, anlamlarıyla verir; soyutlama ve çarpıtma.</li><li>Bunalım, korku, kaygı; toplumsal eleştiri.</li></ul><p class=\"wk\">Batı'daki temsilciler</p><ul><li>Franz Kafka (Dönüşüm, Dava), August Strindberg; ressamlar Van Gogh, Edvard Munch (Çığlık)</li></ul><p class=\"wk\">Türk edebiyatındaki yansıması</p><ul><li>Bazı Cumhuriyet dönemi şair ve tiyatro yazarlarında; Haldun Taner, Sevim Burak gibi deneysel yazarlarda izler.</li></ul>"
+    },
+    {
+     "title": "Fütürizm (gelecekçilik)",
+     "html": "<p class=\"life\">1909, İtalya</p><ul><li>Kurucusu <b>Marinetti</b> (Fütürist Manifesto, 1909).</li><li>Geçmişin bütün sanat kurallarını reddeder; <b>hız, makine, dinamizm</b>, savaş ve teknoloji yüceltilir.</li><li>Serbest kelimeler, kuralsız sözdizimi, noktalama kaldırılır.</li></ul><p class=\"wk\">Batı'daki temsilciler</p><ul><li>Marinetti (İtalya); Rusya'da <b>Mayakovski</b></li></ul><p class=\"wk\">Türk edebiyatındaki yansıması</p><ul><li><b>Nâzım Hikmet</b> (Mayakovski etkisi, basamaklı dizeler), Ercüment Behzat Lav.</li></ul>"
+    },
+    {
+     "title": "Dadaizm",
+     "html": "<p class=\"life\">1916, İsviçre (Zürih)</p><ul><li>Kurucusu <b>Tristan Tzara</b>; I. Dünya Savaşı'nın yarattığı umutsuzluk.</li><li>Mantığı, kuralları, sanatın bütün geleneklerini reddeder; anlamsızlık, rastlantı.</li><li>Sürrealizmin hazırlayıcısı.</li></ul><p class=\"wk\">Batı'daki temsilciler</p><ul><li>Tristan Tzara, Hugo Ball, Hans Arp</li></ul><p class=\"wk\">Türk edebiyatındaki yansıması</p><ul><li>Ercüment Behzat Lav; İkinci Yeni şairlerinde izler.</li></ul>"
+    },
+    {
+     "title": "Sürrealizm (gerçeküstücülük)",
+     "html": "<p class=\"life\">1924, Fransa</p><ul><li>Kurucusu <b>André Breton</b> (Gerçeküstücülük Manifestosu, 1924); <b>Freud</b>'un psikanalizinden etkilendi.</li><li><b>Aklı reddeder</b>; bilinçaltı, rüya, hayal; <b>otomatik yazı</b>.</li><li>I. Dünya Savaşı'nın travmasına tepki; mantık dışı imgeler.</li></ul><p class=\"wk\">Batı'daki temsilciler</p><ul><li>André Breton, Paul Éluard, Louis Aragon; ressam Salvador Dalí</li></ul><p class=\"wk\">Türk edebiyatındaki yansıması</p><ul><li><b>Garip</b> (bilinçaltına inme isteği), <b>İkinci Yeni</b> şairleri, Asaf Halet Çelebi, Sezai Karakoç, Latife Tekin'in romanlarında gerçeküstü ögeler.</li></ul>"
+    },
+    {
+     "title": "Egzistansiyalizm (varoluşçuluk)",
+     "html": "<p class=\"life\">II. Dünya Savaşı sonrası, Fransa</p><ul><li><b>“Varoluş özden önce gelir.”</b> İnsan kendini kendi seçimleriyle yaratır.</li><li>Özgürlük, sorumluluk, kaygı (bunaltı), <b>saçma (absürt)</b>, yalnızlık, ölüm.</li><li>Kuramcıları: Kierkegaard (öncü), <b>Jean-Paul Sartre</b> (Bulantı), Heidegger.</li><li>Absürt tiyatronun felsefi temeli.</li></ul><p class=\"wk\">Batı'daki temsilciler</p><ul><li>Jean-Paul Sartre (Bulantı, Duvar), Albert Camus (Yabancı, Veba, Sisifos Söyleni), Simone de Beauvoir, Kafka (öncü)</li></ul><p class=\"wk\">Türk edebiyatındaki yansıması</p><ul><li>Yusuf Atılgan (Aylak Adam), Oğuz Atay, Demir Özlü (Bunaltı), Ferit Edgü, Vüs'at O. Bener, Orhan Duru; İkinci Yeni şiiri.</li></ul>"
+    },
+    {
+     "title": "Toplumcu gerçekçilik (sosyalist realizm)",
+     "html": "<p class=\"life\">1930'lar, Sovyet Rusya</p><ul><li>Marksist dünya görüşü; sanat <b>toplumu değiştirme aracı</b>dır.</li><li>İşçi, köylü, emekçi sınıfının sorunları; sınıf çatışması; iyimserlik.</li><li>Öncüsü <b>Maksim Gorki</b> (Ana).</li></ul><p class=\"wk\">Batı'daki temsilciler</p><ul><li>Maksim Gorki, Mayakovski, Mihail Şolohov (Durgun Don), Louis Aragon, Pablo Neruda, John Steinbeck (Gazap Üzümleri)</li></ul><p class=\"wk\">Türk edebiyatındaki yansıması</p><ul><li>Nâzım Hikmet, Sadri Ertem, Sabahattin Ali, Orhan Kemal, Kemal Tahir, Yaşar Kemal, Fakir Baykurt, Rıfat Ilgaz, Attilâ İlhan.</li></ul>"
+    },
+    {
+     "title": "Kübizm",
+     "html": "<p class=\"life\">20. yüzyıl başı, resimden edebiyata</p><ul><li>Nesneleri geometrik biçimlere ayırıp farklı açılardan aynı anda gösterme.</li><li>Edebiyatta: parçalı anlatım, çok bakış açısı.</li></ul><p class=\"wk\">Batı'daki temsilciler</p><ul><li>Ressamlar Picasso, Braque; edebiyatta Guillaume Apollinaire (kaligram şiirler)</li></ul><p class=\"wk\">Türk edebiyatındaki yansıması</p><ul><li>Ercüment Behzat Lav.</li></ul>"
+    },
+    {
+     "title": "Modernizm",
+     "html": "<p class=\"life\">19. yüzyıl sonu - 20. yüzyıl</p><ul><li>Yaşamın kavranması zor, çok boyutlu gerçeklerden oluştuğunu savunur; gelenekten kopuş.</li><li><b>Bilinç akışı</b>, iç monolog, kronolojiyi bozma; bireyin bunalımı, yabancılaşma.</li></ul><p class=\"wk\">Batı'daki temsilciler</p><ul><li>James Joyce (Ulysses), Virginia Woolf (Mrs. Dalloway), Marcel Proust (Kayıp Zamanın İzinde), William Faulkner, T. S. Eliot</li></ul><p class=\"wk\">Türk edebiyatındaki yansıması</p><ul><li>Yusuf Atılgan, Oğuz Atay, Bilge Karasu, Adalet Ağaoğlu, Nezihe Meriç, Ferit Edgü (1970'lerden itibaren etkili).</li></ul>"
+    },
+    {
+     "title": "Postmodernizm",
+     "html": "<p class=\"life\">II. Dünya Savaşı sonrası, özellikle 1960 sonrası</p><ul><li>Modernizmden sonra gelen; karamsarlığı yarı alaycı bir oyunbazlığa çevirir.</li><li>Tek ve kesin gerçek yoktur; büyük anlatılara güvensizlik.</li><li>Teknikler: <b>üst kurmaca</b>, metinlerarasılık, kolaj, pastiş, parodi, okurla oyun.</li></ul><p class=\"wk\">Batı'daki temsilciler</p><ul><li>Umberto Eco (Gülün Adı), Italo Calvino, Jorge Luis Borges, Thomas Pynchon, Milan Kundera, Salman Rushdie</li></ul><p class=\"wk\">Türk edebiyatındaki yansıması</p><ul><li>Orhan Pamuk, İhsan Oktay Anar, Hasan Ali Toptaş, Latife Tekin, Nedim Gürsel, Pınar Kür, Buket Uzuner, Oğuz Atay (Tutunamayanlar'da öncü izler).</li></ul>"
+    },
+    {
+     "title": "Büyülü gerçekçilik",
+     "html": "<p class=\"life\">20. yüzyıl, Latin Amerika</p><ul><li>Gerçek ile fantastik, olağanüstü olanın sıradanmış gibi iç içe anlatılması.</li><li>Mit, efsane ve yerel inançlar.</li></ul><p class=\"wk\">Batı'daki temsilciler</p><ul><li>Gabriel García Márquez (Yüzyıllık Yalnızlık), Jorge Luis Borges, Isabel Allende, Juan Rulfo</li></ul><p class=\"wk\">Türk edebiyatındaki yansıması</p><ul><li>Latife Tekin (Sevgili Arsız Ölüm), Nazlı Eray, Hasan Ali Toptaş.</li></ul>"
+    }
+   ]
+  },
+  {
+   "title": "Dünya edebiyatı: önemli yazar ve eserler",
+   "children": [
+    {
+     "title": "İlk ve klasik eserler",
+     "html": "<ul><li><b>Gılgamış Destanı</b>: bilinen en eski destan (Sümer).</li><li><b>Homeros</b>: İlyada ve Odysseia (Yunan destanları).</li><li><b>Vergilius</b>: Aeneis (Roma destanı). <b>Firdevsi</b>: Şehname (İran).</li><li><b>Dante</b>: İlahi Komedya (Cehennem, Araf, Cennet). <b>Boccaccio</b>: Decameron (hikâyenin ilk örneği). <b>Petrarca</b>: sone türünün ustası.</li><li>Tiyatro: Aiskhylos, Sophokles (Kral Oidipus, Antigone), Euripides (trajedi); Aristophanes (komedi).</li><li>Fabl: Ezop (Yunan), Beydaba (Kelile ve Dimne, Hint), La Fontaine (Fransız).</li></ul>"
+    },
+    {
+     "title": "Miguel de Cervantes",
+     "html": "<p class=\"life\">1547-1616, İspanya</p><ul><li>Romanın kurucusu sayılır; şövalye romanlarıyla alay eder.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Don Kişot</b> (ilk modern roman)</li></ul>",
+     "author": true
+    },
+    {
+     "title": "William Shakespeare",
+     "html": "<p class=\"life\">1564-1616, İngiltere</p><ul><li>Dünya tiyatrosunun en büyük ismi; trajedi, komedi, tarih oyunları, soneler.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Hamlet</b>, <b>Romeo ve Juliet</b>, <b>Othello</b>, <b>Macbeth</b>, <b>Kral Lear</b>, Venedik Taciri, Bir Yaz Gecesi Rüyası, Hırçın Kız</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Molière",
+     "html": "<p class=\"life\">1622-1673, Fransa</p><ul><li>Klasisizmin komedi ustası; karakter komedisi.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Cimri</b>, <b>Tartuffe</b>, Hastalık Hastası, Kibarlık Budalası, Zoraki Tabip, Kadınlar Mektebi</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Johann Wolfgang von Goethe",
+     "html": "<p class=\"life\">1749-1832, Almanya</p><ul><li>Romantizmin öncülerinden (Fırtına ve Coşku dönemi); Doğu ilgisi (Batı-Doğu Divanı).</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Faust</b>, <b>Genç Werther'in Acıları</b></li><li>Batı-Doğu Divanı</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Victor Hugo",
+     "html": "<p class=\"life\">1802-1885, Fransa</p><ul><li>Fransız romantizminin lideri; Cromwell Önsözü romantizmin bildirisi.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Sefiller</b>, <b>Notre Dame'ın Kamburu</b>, Hernani, Cromwell</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Honoré de Balzac",
+     "html": "<p class=\"life\">1799-1850, Fransa</p><ul><li>Realizmin kurucusu; 90 civarında eserden oluşan <b>İnsanlık Komedyası</b>.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Goriot Baba</b>, Eugénie Grandet, Vadideki Zambak</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Gustave Flaubert",
+     "html": "<p class=\"life\">1821-1880, Fransa</p><ul><li>Realizmin en büyük ustası; nesnel anlatım, kusursuz üslup.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Madam Bovary</b>, Duygusal Eğitim, Salambo</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Fyodor Dostoyevski",
+     "html": "<p class=\"life\">1821-1881, Rusya</p><ul><li>Psikolojik romanın ustası; vicdan, suç, inanç.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Suç ve Ceza</b>, <b>Karamazov Kardeşler</b>, Budala, Ecinniler, Yeraltından Notlar, Kumarbaz</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Lev Tolstoy",
+     "html": "<p class=\"life\">1828-1910, Rusya</p><ul><li>Realizm; savaş, aile, ahlak.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Savaş ve Barış</b>, <b>Anna Karenina</b>, Diriliş, İvan İlyiç'in Ölümü</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Anton Çehov",
+     "html": "<p class=\"life\">1860-1904, Rusya</p><ul><li><b>Durum (kesit) hikâyesinin</b> kurucusu; tiyatro yazarı.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Hikâye: Altıncı Koğuş, Köpekli Kadın</li><li>Tiyatro: Martı, Vişne Bahçesi, Üç Kız Kardeş, Vanya Dayı</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Guy de Maupassant",
+     "html": "<p class=\"life\">1850-1893, Fransa</p><ul><li><b>Olay hikâyesinin</b> ustası (Maupassant tarzı); realist-natüralist.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Hikâye: Gerdanlık, Tombalak (Boule de Suif)</li><li>Roman: Bel Ami, Bir Hayat</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Franz Kafka",
+     "html": "<p class=\"life\">1883-1924, Çekya (Almanca)</p><ul><li>Modern insanın yabancılaşması, bürokrasi; absürt ve ekspresyonist; “Kafkaesk”.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Dönüşüm</b>, <b>Dava</b>, Şato, Amerika</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Albert Camus",
+     "html": "<p class=\"life\">1913-1960, Fransa</p><ul><li>Absürt felsefesi, varoluşçuluk; Nobel 1957.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Yabancı</b>, <b>Veba</b>, Düşüş, Sisifos Söyleni, Caligula</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Samuel Beckett",
+     "html": "<p class=\"life\">1906-1989, İrlanda</p><ul><li>Absürt tiyatronun en önemli ismi; Nobel 1969.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Godot'yu Beklerken</b>, Oyun Sonu</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Bertolt Brecht",
+     "html": "<p class=\"life\">1898-1956, Almanya</p><ul><li><b>Epik tiyatronun</b> kurucusu; yabancılaştırma efekti.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Cesaret Ana ve Çocukları, Kafkas Tebeşir Dairesi, Üç Kuruşluk Opera, Sezuan'ın İyi İnsanı</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Gabriel García Márquez",
+     "html": "<p class=\"life\">1927-2014, Kolombiya</p><ul><li><b>Büyülü gerçekçiliğin</b> ustası; Nobel 1982.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Yüzyıllık Yalnızlık</b>, Kolera Günlerinde Aşk, Kırmızı Pazartesi, Albaya Mektup Yok</li></ul>",
+     "author": true
+    },
+    {
+     "title": "Ernest Hemingway",
+     "html": "<p class=\"life\">1899-1961, ABD</p><ul><li>Yalın üslup, “buzdağı” tekniği; Nobel 1954.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Yaşlı Adam ve Deniz</b>, Silahlara Veda, Çanlar Kimin İçin Çalıyor</li></ul>",
+     "author": true
+    },
+    {
+     "title": "John Steinbeck",
+     "html": "<p class=\"life\">1902-1968, ABD</p><ul><li>Toplumcu gerçekçi; ekonomik bunalım ve göçmen işçiler; Nobel 1962.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Gazap Üzümleri</b>, Fareler ve İnsanlar, Doğu Cenneti</li></ul>",
+     "author": true
+    },
+    {
+     "title": "James Joyce",
+     "html": "<p class=\"life\">1882-1941, İrlanda</p><ul><li>Modernizm, bilinç akışı tekniğinin ustası.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Ulysses</b>, Dublinliler, Sanatçının Bir Genç Adam Olarak Portresi</li></ul>",
+     "author": true
+    },
+    {
+     "title": "George Orwell",
+     "html": "<p class=\"life\">1903-1950, İngiltere</p><ul><li>Totalitarizm eleştirisi, distopya.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>1984</b>, <b>Hayvan Çiftliği</b></li></ul>",
+     "author": true
+    },
+    {
+     "title": "Antoine de Saint-Exupéry",
+     "html": "<p class=\"life\">1900-1944, Fransa</p><ul><li>Pilot yazar; dostluk, sorumluluk.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>Küçük Prens</b>, Gece Uçuşu, İnsanların Dünyası</li></ul>",
+     "author": true
+    }
+   ]
+  }
+ ]
+}

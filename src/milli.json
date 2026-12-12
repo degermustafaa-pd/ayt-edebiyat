@@ -23,7 +23,7 @@
     },
     {
      "title": "Tiyatro",
-     "html": "<ul><li><b>Darülbedayi</b> (1914, İstanbul Şehir Tiyatroları'nın temeli) kuruldu.</li><li>Bu kurumda sahnelenen ilk oyun: Hüseyin Suat Yalçın'ın uyarlaması <b>Çürük Temel</b>; ilk yerli oyun: Halit Fahri Ozansoy'un <b>Baykuş</b>'u.</li><li><b>Musahipzade Celal</b>: Osmanlı tarihinden mizahi komediler (İstanbul Efendisi, Aynaroz Kadısı).</li><li><b>İbnürrefik Ahmet Nuri</b>: Ceza Kanunu, Hepsi Birden; Halit Fahri (Baykuş), Yusuf Ziya (Binnaz), Faruk Nafiz (Canavar) manzum oyunlar yazdı.</li></ul>"
+     "html": "<ul><li><b>Darülbedayi</b> (1914, İstanbul Şehir Tiyatroları'nın temeli) kuruldu.</li><li>Bu kurumda sahnelenen ilk oyun: Hüseyin Suat Yalçın'ın uyarlaması <b>Çürük Temel</b>; ilk yerli oyun: Halit Fahri Ozansoy'un <b>Baykuş</b>'u.</li><li><b>Musahipzade Celal</b>: Osmanlı tarihinden mizahi komediler (İstanbul Efendisi, Aynaroz Kadısı).</li><li><b>İbnürrefik Ahmet Nuri</b>: Ceza Kanunu, Hisse-i Şâyia. Halide Edip (Kenan Çobanları), Yakup Kadri (Nirvana, Veda), Refik Halit (Deli) de oyun yazdı; Halit Fahri (Baykuş), Yusuf Ziya (Binnaz), Faruk Nafiz (Canavar) manzum oyunlar yazdı.</li></ul>"
     }
    ]
   },
@@ -59,27 +59,27 @@
        "children": [
         {
          "title": "Faruk Nafiz Çamlıbel",
-         "html": "<p class=\"life\">1898-1973</p><ul><li>Beş Hececilerin en önemlisi; <b>memleket edebiyatı</b>nın öncüsü.</li><li><b>“Sanat”</b> şiiri (Ey şair, bu duygular hayalin içinde gizli…) memleket edebiyatının bildirisi sayılır.</li><li><b>Han Duvarları</b>: Anadolu yolculuğu, gurbet.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Şiir: <b>Han Duvarları</b> (şiir), <b>Çoban Çeşmesi</b>, Dinle Neyden, Şarkın Sultanları, Gönülden Gönüle, Suda Halkalar, <b>Zindan Duvarları</b>, Akarsu</li><li>Tiyatro: <b>Akın</b>, Canavar, Özyurt, Kahraman (manzum), Yayla Kartalı (mensur)</li></ul>",
+         "html": "<p class=\"life\">1898-1973</p><ul><li>Beş Hececilerin en önemlisi; <b>memleket edebiyatı</b>nın öncüsü.</li><li><b>“Sanat”</b> şiiri (Ey şair, bu duygular hayalin içinde gizli…) memleket edebiyatının bildirisi sayılır.</li><li><b>Han Duvarları</b>: Anadolu yolculuğu, gurbet.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Şiir: <b>Han Duvarları</b> (şiir), <b>Çoban Çeşmesi</b>, Dinle Neyden, Şarkın Sultanları, Gönülden Gönüle, Suda Halkalar, Bir Ömür Böyle Geçti, Akıncı Türküleri, Heyecan ve Sükûn, <b>Zindan Duvarları</b></li><li>Tiyatro: <b>Akın</b>, Canavar, Özyurt, Kahraman (manzum), Yayla Kartalı (mensur)</li></ul>",
          "author": true
         },
         {
          "title": "Halit Fahri Ozansoy",
-         "html": "<p class=\"life\">1891-1971</p><ul><li>Önce Fecriati, sonra Beş Hececiler.</li><li>Tiyatro ve anı türünde de eser verdi.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Şiir: Rüya Yolları, Cenk Duyguları, Bulutlara Ninni, Paravan Arkasında</li><li>Tiyatro: <b>Baykuş</b> (Darülbedayi'de sahnelenen ilk yerli oyun), İlk Şair, Sönen Kandiller, Hayalet, Bir Dolaptır Dönüyor</li></ul>",
+         "html": "<p class=\"life\">1891-1971</p><ul><li>Önce Fecriati, sonra Beş Hececiler.</li><li>Tiyatro ve anı türünde de eser verdi.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Şiir: Rüya, Cenk Duyguları, Gülistanlar ve Harabeler</li><li><b>Aruza Veda</b> şiiri (aruzdan heceye geçiş)</li><li>Tiyatro: <b>Baykuş</b> (Darülbedayi'de sahnelenen ilk yerli oyun), İlk Şair, Sönen Kandiller, Hayalet, Bir Dolaptır Dönüyor</li></ul>",
          "author": true
         },
         {
          "title": "Enis Behiç Koryürek",
-         "html": "<p class=\"life\">1891-1949</p><ul><li>Denizcilik, akıncılık, tarih ve tasavvuf konuları.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Miras, Güneşin Ölümü</li></ul>",
+         "html": "<p class=\"life\">1891-1949</p><ul><li>Denizcilik, akıncılık, tarih ve tasavvuf konuları.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Miras, Varidat-ı Süleyman</li><li>Eski Korsan Hikâyeleri (manzum), Gemiciler şiiri</li></ul>",
          "author": true
         },
         {
          "title": "Yusuf Ziya Ortaç",
-         "html": "<p class=\"life\">1895-1967</p><ul><li>Mizah dergisi <b>Akbaba</b>'yı çıkardı; sade dil ve hece.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Şiir: Akından Akına, Cen Kuşları, Yanardağ, Bir Selvi Gölgesi</li><li>Tiyatro: <b>Binnaz</b> (manzum), Nikâhta Keramet</li><li>Roman: Üç Katlı Ev, Göç</li></ul>",
+         "html": "<p class=\"life\">1895-1967</p><ul><li>Mizah dergisi <b>Akbaba</b>'yı çıkardı; sade dil ve hece.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Şiir: Akından Akına, Cenk Ufukları, Bir Rüzgâr Esti</li><li>Tiyatro: <b>Binnaz</b> (manzum; ilk başarılı manzum piyes), Nikâhta Keramet</li></ul>",
          "author": true
         },
         {
          "title": "Orhan Seyfi Orhon",
-         "html": "<p class=\"life\">1890-1972</p><ul><li>Lirik aşk şiirleri; mizah dergisi Akbaba'yı Yusuf Ziya ile çıkardı.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Fırtına ve Kar, Peri Kızı ile Çoban Hikâyesi, Gönülden Sesler, O Beyaz Bir Kuştu</li></ul>",
+         "html": "<p class=\"life\">1890-1972</p><ul><li>Lirik aşk şiirleri; mizah dergisi Akbaba'yı Yusuf Ziya ile çıkardı.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Fırtına ve Kar, Peri Kızı ile Çoban Hikâyesi, Gönülden Sesler</li></ul>",
          "author": true
         }
        ]
@@ -116,17 +116,17 @@
       },
       {
        "title": "Aka Gündüz",
-       "html": "<p class=\"life\">1885-1958</p><ul><li>Hikâye, roman, tiyatro; Kurtuluş Savaşı ve Anadolu konuları; sade, abartılı-coşkulu üslup.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Roman: <b>Dikmen Yıldızı</b>, Odun Kökü, Yayla Kızı, Yaşamak Hakkı, Bir Şoförün Gizli Defteri</li><li>Tiyatro: Yarın Yine Gel, Mümin ve Kâfir, Bir Ölü Var</li><li>Hikâye: Bir Şoförün Gizli Defteri</li></ul>",
+       "html": "<p class=\"life\">1885-1958</p><ul><li>Hikâye, roman, tiyatro; Kurtuluş Savaşı ve Anadolu konuları; sade, abartılı-coşkulu üslup.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Roman: <b>Dikmen Yıldızı</b>, <b>İki Süngü Arasında</b>, Odun Kökü</li><li>Hikâye: Bir Şoförün Gizli Defteri</li></ul>",
        "author": true
       },
       {
        "title": "Musahipzade Celal",
-       "html": "<p class=\"life\">1868-1959</p><ul><li>Osmanlı tarihinden konu alan <b>mizahi tiyatrolar</b>; geleneksel tiyatro (ortaoyunu) ögeleri.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>İstanbul Efendisi</b>, <b>Aynaroz Kadısı</b>, <b>Bir Kavuk Devrildi</b>, Mum Söndü, Kafes Arkasında, Lale Devri, Fermanlı Deli Hazretleri</li></ul>",
+       "html": "<p class=\"life\">1868-1959</p><ul><li>Osmanlı tarihinden konu alan <b>mizahi tiyatrolar</b>; geleneksel tiyatro (ortaoyunu) ögeleri.</li></ul><p class=\"wk\">Eserleri</p><ul><li><b>İstanbul Efendisi</b>, <b>Aynaroz Kadısı</b>, <b>Bir Kavuk Devrildi</b>, Köprülüler, Lale Devri, Yedekçi, Fermanlı Deli Hazretleri</li></ul>",
        "author": true
       },
       {
        "title": "İbnürrefik Ahmet Nuri Sekizinci",
-       "html": "<p class=\"life\">1874-1935</p><ul><li>Komedi ve vodvil yazarı; Darülbedayi'de çalıştı.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Ceza Kanunu, Hepsi Birden, Mirasyediler, Tamam Oldu</li></ul>",
+       "html": "<p class=\"life\">1874-1935</p><ul><li>Komedi ve vodvil yazarı; Darülbedayi'de çalıştı.</li></ul><p class=\"wk\">Eserleri</p><ul><li>Ceza Kanunu, Dört Cihar, Hisse-i Şâyia, Sekizinci</li><li>Cumhuriyet döneminde: Şeriye Mahkemesinde, Belkıs</li></ul>",
        "author": true
       }
      ]
